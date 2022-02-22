@@ -9,7 +9,7 @@ import Paper from '@mui/material/Paper';
 import Button from '@mui/material/Button';
 
 
-function Paragraph(props) {
+const Paragraph = (props) => {
   const { paragraph, onChange } = props;
 
   return (
@@ -79,6 +79,6 @@ function Paragraph(props) {
       </Paper>
     </Grid>
   );
-}
+};
 
 export default Paragraph;

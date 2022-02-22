@@ -27,6 +27,7 @@ const App = () => {
   const onChange = (id) => {
     const newParagraph = getParagraphById(id);
     setParagraph(newParagraph);
+    window.scrollTo(0, 0)
   };
 
   if (!paragraph) {
