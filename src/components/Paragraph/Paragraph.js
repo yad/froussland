@@ -1,47 +1,25 @@
 import * as React from 'react';
-import Paper from '@mui/material/Paper';
 import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
+import Card from '@mui/material/Card';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
+import CardMedia from '@mui/material/CardMedia';
 import Button from '@mui/material/Button';
-import Box from '@mui/material/Box';
+
 
 function Paragraph(props) {
   const { paragraph, onChange } = props;
 
+  console.log(paragraph.image)
+
   return (
-    <Paper
-      sx={{
-        position: 'relative',
-        // backgroundColor: 'grey.800',
-        // color: '#fff',
-        mb: 4,
-        backgroundSize: 'cover',
-        backgroundRepeat: 'no-repeat',
-        backgroundPosition: 'center',
-        // backgroundImage: `url(${paragraph.image})`,
-      }}
-    >
-      {/* Increase the priority of the hero background image */}
-      {/* {<img style={{ display: 'none' }} src={paragraph.image} alt="" />} */}
-      <Box
-        sx={{
-          position: 'absolute',
-          top: 0,
-          bottom: 0,
-          right: 0,
-          left: 0,
-          // backgroundColor: 'rgba(0,0,0,.3)',
-        }}
-      />
-      <Grid container>
-        <Grid item md={6}>
-          <Box
-            sx={{
-              position: 'relative',
-              p: { xs: 3, md: 6 },
-              pr: { md: 0 },
-            }}
-          >
+
+    <Grid item xs={12} md={12}>
+      <CardActionArea component="a" href="#">
+        <Card sx={{ display: 'flex' }}>
+          <CardContent sx={{ flex: 1 }}>
+
             <Typography component="h1" variant="h3" color="inherit" gutterBottom>
               {paragraph.title}
             </Typography>
@@ -57,10 +35,17 @@ function Paragraph(props) {
                 {next}
               </Button>)
             )}
-          </Box>
-        </Grid>
-      </Grid>
-    </Paper>
+
+          </CardContent>
+          <CardMedia
+            component="img"
+            sx={{ width: 320, display: { xs: 'none', sm: 'block' } }}
+            image={paragraph.image}
+            alt={paragraph.legend}
+          />
+        </Card>
+      </CardActionArea>
+    </Grid>
   );
 }
 
