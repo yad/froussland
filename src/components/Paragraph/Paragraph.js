@@ -23,7 +23,7 @@ const Paragraph = (props) => {
         backgroundColor: "#CECDC8",
         marginBottom: "64px",
         minHeight: window.innerHeight - 80,
-        marginTop: "5px"
+        marginTop: "5px",
       }}>
         <CardContent sx={{ flex: 1 }}>
 
@@ -51,13 +51,12 @@ const Paragraph = (props) => {
           width: {
             xs: "100%",
             sm: "50%"
-          },
-          maxHeight: window.innerHeight - 80
+          }
         }}>
           <CardMedia
             component="img"
             sx={{
-
+              maxHeight: window.innerHeight - 100
             }}
             image={paragraph.image}
             alt={paragraph.legend}
@@ -66,8 +65,8 @@ const Paragraph = (props) => {
             {paragraph.legend}
           </Typography>
         </CardContent>
-
       </Card>
+
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <BottomNavigation>
           {paragraph.next.map((next, id) =>
