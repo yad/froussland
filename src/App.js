@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import CssBaseline from '@mui/material/CssBaseline';
 import Container from '@mui/material/Container';
 import { createTheme, ThemeProvider } from '@mui/material/styles';
-
+import { useSearchParams, useNavigate } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Paragraph from './components/Paragraph';
 import book from "./core/books/Week-End d'Enfer - Reflets Mortels.json";
 import './App.css';
@@ -24,14 +25,19 @@ const App = () => {
 
   const [paragraph, setParagraph] = useState();
 
+  const navigate = useNavigate();
+  let [params] = useSearchParams();
+
   const onChange = (id) => {
     const newParagraph = getParagraphById(id);
     setParagraph(newParagraph);
+    navigate(`/paragraph?id=${id}`);
     window.scrollTo(0, 0)
   };
 
   if (!paragraph) {
-    onChange("1");
+    const id = params.get("id") || 1;
+    onChange(id.toString());
   }
 
   return (
@@ -40,7 +46,15 @@ const App = () => {
       <Container maxWidth="lg">
         {/* <Header title="Blog" /> */}
         <main className="App">
-          <Paragraph paragraph={paragraph} onChange={onChange}></Paragraph>
+        <Routes>
+        <Route path="/" element={<Paragraph paragraph={paragraph} onChange={onChange}></Paragraph>}>
+          {/* <Route index element={<Home />} /> */}
+          <Route path="paragraph" element={<Paragraph paragraph={paragraph} onChange={onChange}></Paragraph>} />
+          {/* <Route path="dashboard" element={<Dashboard />} /> */}
+          {/* <Route path="*" element={<NoMatch />} /> */}
+        </Route>
+      </Routes>
+
         </main>
       </Container>
       {/* <Footer

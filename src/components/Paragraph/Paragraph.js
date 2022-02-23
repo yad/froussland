@@ -8,7 +8,6 @@ import BottomNavigation from '@mui/material/BottomNavigation';
 import Paper from '@mui/material/Paper';
 import Button from '@mui/material/Button';
 
-
 const Paragraph = (props) => {
   const { paragraph, onChange } = props;
 
