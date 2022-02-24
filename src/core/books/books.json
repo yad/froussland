@@ -1,0 +1,76 @@
+[
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Voix sans issue",
+        "description": "Un à un, les ténors de l'opéra perdent la voix dans des circonstances mystérieuses. Et si le boys band de la ville y était pour quelque chose ?",
+        "image": "/covers/weekend1.jpg"
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Reflets mortels",
+        "description": "Derrière les miroirs, nos reflets rêvent de prendre notre place. Seuls Mimi et Eric peuvent encore déjouer les plans diaboliques de la reine de coeur...",
+        "image": "/covers/weekend2.jpg",
+        "path": "./core/books/Week-End d'Enfer/Reflets mortels.json",
+        "enabled": true
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Le Cauchemar de mme Henry",
+        "description": "Mme Henry, le prof de physique de Mimi et Eric, a disparu du jours au lendemain. Est-elle tombée dans les griffes du monstre qui terrorise la ville ?",
+        "image": "/covers/weekend3.jpg"
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Permission de minuit",
+        "description": "Bienvenue à la boum d'Alex...Quelle ambiance dans le vieux manoir, prés du cimetière abandonné ! Une vrai fête à réveiller les morts !",
+        "image": "/covers/weekend4.jpg"
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Le Jardin des supplices",
+        "description": "Quand des nains de jardin bêtes et méchants prennent vie et sèment la panique dans toute la ville, qui appelle-t-on à la rescousse? Mimi et Eric, bien sûr !",
+        "image": "/covers/weekend5.jpg"
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Prise de tête",
+        "description": "Eric a la tête ailleurs... Comment lui en vouloir d'avoir succombé au charme mystérieux de Léa, la jolie nouvelle de la classe ? Est-ce sa faute si la mission tourne au cauchemar ?",
+        "image": "/covers/weekend6.jpg"
+    },
+    {
+        "series": "Week-End d'Enfer",
+        "title": "Le Fantôme du 7e étage",
+        "description": "Une étrange rumeur court dans la ville : un spectre aurait élu domicile au septième étage de la tour Millénium. Terrorisés, les habitants désertent un à un leur appartement...",
+        "image": "/covers/weekend7.jpg"
+    },
+    {
+        "series": "Timothy Maclean",
+        "title": "Le Monstre de la Tamise",
+        "description": "Deux cadavres horriblement mutilés sont repêchés dans la Tamise par la brigade fluviale. Et si un monstre marin avait élu domicile dans les profondeurs du fleuve ?",
+        "image": "/covers/timothy1.jpg"
+    },
+    {
+        "series": "Timothy Maclean",
+        "title": "Les Cloches de la mort",
+        "description": "Des révélations surprenantes, un rendez-vous manqué dans un pub, un tueur redoutable... Pour résoudre ce nouveau mystère, Timothy devra se rendre dans son pays natal, l'Ecosse.",
+        "image": "/covers/timothy2.jpg"
+    },
+    {
+        "series": "Timothy Maclean",
+        "title": "Le Messie de l'ombre",
+        "description": "Un curieux assassinat, un mystérieux fantôme, d'étranges séances de spiritisme, un inspecteur de police vraiment louche... Pour Timothy, voilà une enquête qui démarre sur les chapeaux de roue !",
+        "image": "/covers/timothy3.jpg"
+    },
+    {
+        "series": "Timothy Maclean",
+        "title": "Les Serviteurs de l'enfer",
+        "description": "Pauvre Timothy ! Son domestique Shivanãntã se met en grève. Il faut à tout prix qu'il retrouve le chien d'une lady, et voilà que la princesse indienne qu'il doit protéger est enlevée... Quel week-end d'enfer !",
+        "image": "/covers/timothy4.jpg"
+    },
+    {
+        "series": "Timothy Maclean",
+        "title": "Les Tableaux de sang",
+        "description": "Qui assassine les membres de l'Académie Royale de peinture ? c'est ce que Timothy va s'efforcer de découvrir en explorant l'oeuvre de deux jeunes artistes au talent prometteur...",
+        "image": "/covers/timothy5.jpg"
+    }
+]
