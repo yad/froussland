@@ -1,4 +1,5 @@
-import * as React from 'react';
+import { useParams, useSearchParams, useNavigate } from "react-router-dom";
+
 import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
@@ -8,8 +9,32 @@ import BottomNavigation from '@mui/material/BottomNavigation';
 import Paper from '@mui/material/Paper';
 import Button from '@mui/material/Button';
 
-const Paragraph = (props) => {
-  const { paragraph, onChange } = props;
+const getParagraphById = (book, id) => {
+  for (let chapter of book.chapters) {
+    for (let paragraph of chapter.paragraphs) {
+      if (paragraph.identifier === id.toString()) {
+        const title = chapter.paragraphs.indexOf(paragraph) === 0 ? chapter.title : null;
+        return { title, ...paragraph };
+      }
+    }
+  }
+};
+
+const Paragraph = () => {
+
+  const { series, title } = useParams();
+  const [params] = useSearchParams();
+  const navigate = useNavigate();
+
+  const book = require(`../../core/books/${series}/${title}.json`);
+
+  const id = params.get("id");
+  const paragraph = getParagraphById(book, id);
+
+  const selectParagraph = (newId) => {
+    navigate(`/${series}/${title}?id=${newId}`);
+    window.scrollTo(0, 0);
+  };
 
   return (
     <Grid item xs={12} md={12}>
@@ -69,7 +94,7 @@ const Paragraph = (props) => {
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <BottomNavigation>
           {paragraph.next.map((next, id) =>
-          (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => onChange(next)}>
+          (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(next)}>
             {next}
           </Button>)
           )}
