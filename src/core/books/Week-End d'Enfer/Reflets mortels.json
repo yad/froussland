@@ -1,5 +1,5 @@
 ﻿{
-  "title": "Week-End d'Enfer - Reflets Mortels",
+  "title": "Week-End d'Enfer - Reflets mortels",
   "chapters": [
     {
       "title": "Vendredi 17h27 : Mémé fait du solex",
@@ -91,7 +91,7 @@
         },
         {
           "identifier": "7",
-          "image": "images/e9782014613377_i0020.jpg",
+          "image": "/images/e9782014613377_i0020.jpg",
           "texts": [
             "Tu pénètres dans le garage plongé dans la pénombre.",
             "« Hé, ho ! Y’a quelqu’un ? »",
@@ -110,7 +110,7 @@
         },
         {
           "identifier": "8",
-          "image": "images/e9782014613377_i0014.jpg",
+          "image": "/images/e9782014613377_i0014.jpg",
           "legend": "8 • « Ce que vous êtes aigris, vous, les jeunes... »",
           "texts": [
             "Tandis que tu traverses prudemment un passage clouté, une grand-mère en solex lancée à toute allure te frôle, exécute un dérapage digne d’un cascadeur chevronné et s’arrête en travers de ton chemin.",
@@ -126,7 +126,7 @@
         },
         {
           "identifier": "9",
-          "image": "images/e9782014613377_i0020.jpg",
+          "image": "/images/e9782014613377_i0020.jpg",
           "texts": [
             "Tu pénètres dans le garage plongé dans la pénombre.",
             "« Hé, ho ! Y’a quelqu’un ? »",
@@ -224,7 +224,7 @@
         },
         {
           "identifier": "14",
-          "image": "images/e9782014613377_i0015.jpg",
+          "image": "/images/e9782014613377_i0015.jpg",
           "legend": "14 • Il parcourt le salon, ballon eh main.",
           "texts": [
             "Furibond, tu rejoins ton immeuble au pas de course. Lorsque tu pénètres dans l’appartement, tu surprends ton père dans un état de surexcitation indescriptible. Coiffé d’une casquette de supporteur, il parcourt le salon, ballon de basket en main, en driblant et slalomant entre les meubles de la pièce. À son âge, tout de même...",
@@ -398,7 +398,7 @@
         },
         {
           "identifier": "27",
-          "image": "images/e9782014613377_i0016.jpg",
+          "image": "/images/e9782014613377_i0016.jpg",
           "legend": "27 • « Je n’ai pas vu son reflet ! »",
           "texts": [
             "L’adresse correspond à une grande propriété entourée d’un haut mur. Vous garez vos scooters devant la grille d’entrée et appuyez sur le bouton de l’interphone.",
@@ -511,7 +511,7 @@
         },
         {
           "identifier": "35",
-          "image": "images/e9782014613377_i0017.jpg",
+          "image": "/images/e9782014613377_i0017.jpg",
           "texts": [
             "Tu découvres une étiquette cousue sur la doublure, près du col de la veste. Tu déchiffres avec difficulté l’inscription suivante :",
             "Qu’est-ce que c’est que cet alphabet incompréhensible ? — Mimi, va au 20. Éric, va au 22."
@@ -566,7 +566,7 @@
         },
         {
           "identifier": "39",
-          "image": "images/e9782014613377_i0019.jpg",
+          "image": "/images/e9782014613377_i0019.jpg",
           "legend": "39 • « Je crois que vous lui avez fait peur ! »",
           "texts": [
             "En regardant par la fenêtre, tu bénéficies d’une superbe vue sur le jardin luxuriant et impeccablement entretenu de M. Lépine. En scrutant ce paysage, tu remarques au loin un objet de forme étrange suspendu dans un massif de roses.",
@@ -584,7 +584,7 @@
         },
         {
           "identifier": "40",
-          "image": "images/e9782014613377_i0018.jpg",
+          "image": "/images/e9782014613377_i0018.jpg",
           "texts": [
             "Dans une des poches, tu découvres une lettre rédigée dans un alphabet absolument incompréhensible.",
             "Il doit bien avoir un moyen de la déchiffrer...",
@@ -649,7 +649,7 @@
         },
         {
           "identifier": "44",
-          "image": "images/e9782014613377_i0020.jpg",
+          "image": "/images/e9782014613377_i0020.jpg",
           "texts": [
             "La nuit commence à tomber... Vous rejoignez le garage pour faire le point sur votre enquête. Après le repas léger cuisiné par vos soins (raviolis aux raviolis sur son lit de raviolis), la fatigue de la semaine se fait rapidement sentir et vous ne tardez pas à vous écrouler sur vos couchettes. En quelques secondes, vous sombrez dans un sommeil profond. Dites, vous l’avez fait exprès de ne pas mettre le réveil ? Après tout, vous avez bien besoin de vous reposer... Si vous saviez ce qui vous attend dès demain !",
             " — Réveille-toi en pleine forme au 45 (p. 50)."
@@ -665,7 +665,7 @@
       "paragraphs": [
         {
           "identifier": "45",
-          "image": "images/e9782014613377_i0030.jpg",
+          "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Vous êtes tirés du sommeil par la sonnerie stridente du téléphone. Un peu dans le cirage, tu te lèves et te traînes comme un robot jusqu’au téléphone.",
             "« Allô ?",
@@ -684,7 +684,7 @@
         },
         {
           "identifier": "46",
-          "image": "images/e9782014613377_i0021.jpg",
+          "image": "/images/e9782014613377_i0021.jpg",
           "texts": [
             "Vous garez vos scooters devant l’immeuble de Mme Henry et gravissez quatre à quatre les trois étages menant à son appartement. Vous frappez à la porte avec insistance et votre professeur en personne vient vous ouvrir.",
             "« Mimi ! Éric ! C’est gentil d’être passés me voir !",
@@ -704,7 +704,7 @@
         },
         {
           "identifier": "47",
-          "image": "images/e9782014613377_i0022.jpg",
+          "image": "/images/e9782014613377_i0022.jpg",
           "legend": "47 •... un horrible petit pavillon de béton gris.",
           "texts": [
             "À l’adresse trouvée sur l’ordinateur s’élève un horrible petit pavillon de béton gris. Une antenne de télévision rouillée se dresse sur le toit comme une fourche diabolique. Vous garez vos scooters sur le trottoir et approchez prudemment de la maison. Aucune lumière, aucun son ne filtre à travers les volets clos. Apparemment, vous allez pouvoir mener votre petite perquisition en toute tranquillité...",
@@ -727,7 +727,7 @@
         },
         {
           "identifier": "49",
-          "image": "images/e9782014613377_i0023.jpg",
+          "image": "/images/e9782014613377_i0023.jpg",
           "legend": "49 • « Moi, je passe par la porte ! »",
           "texts": [
             "En deux temps, trois mouvements, tu te hisses sur le toit de la maison. Pour toi qui a l’habitude de monter à la corde lisse, ce petit exercice a été une vraie partie de plaisir. Tu tends la main à Éric pour l’inviter à te rejoindre.",
@@ -813,7 +813,7 @@
         },
         {
           "identifier": "55",
-          "image": "images/e9782014613377_i0024.jpg",
+          "image": "/images/e9782014613377_i0024.jpg",
           "legend": "55 • « Allez cambrioler ailleurs ! »",
           "texts": [
             "Pour qui te prend-t-elle, celle-là ? Ça va pas la tête ? Tu n’as pas l’intention de te laisser traiter de la sorte ! Tu sonnes à nouveau. Aussitôt, la porte s’ouvre à la volée et une horrible femme aux traits haineux apparaît sur le seuil. Horreur ! Elle braque sur vous un énorme fusil de chasse !",
@@ -1048,7 +1048,7 @@
         },
         {
           "identifier": "74",
-          "image": "images/e9782014613377_i0030.jpg",
+          "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Dans la pénombre du garage, vous examinez les nouvelles pistes mises à votre disposition.",
             " — Consulte l’ordinateur p. 99 et choisis un nom ou un \nlieu figurant sur ta fiche d’enquête. Si tu as épuisé toutes tes pistes et que tu es bloqué, va au 133."
@@ -1171,7 +1171,7 @@
         },
         {
           "identifier": "83",
-          "image": "images/e9782014613377_i0025.jpg",
+          "image": "/images/e9782014613377_i0025.jpg",
           "legend": "83 • Tu te trouves dans un couloir sinistre...",
           "texts": [
             "Tu introduis l’électropass dans la serrure et appuies sur le bouton de déverrouillage. L’appareil clignote quelques instants puis tu entends un cliquetis métallique. Tu tournes la poignée. Cette fois, la porte s’ouvre sans difficulté et tu pénètres prudemment dans la maison. Tu te trouves dans un couloir sinistre plongé dans l’obscurité. Au plafond, une ampoule électrique pend lamentablement au bout d’un câble. Mieux vaut ne pas actionner l’interrupteur... Après avoir allumé ta lampe de poche, tu remarques en face de toi un escalier qui monte au premier, sur ta gauche une porte fermée et sur ta droite une porte à deux battants semblable à celles qui équipent l’entrée des saloons dans les westerns. — Mimi, va au 107. Éric, va au 67."
@@ -1234,7 +1234,7 @@
         },
         {
           "identifier": "88",
-          "image": "images/e9782014613377_i0026.jpg",
+          "image": "/images/e9782014613377_i0026.jpg",
           "legend": "88 • Vous rouler à vive allure...",
           "texts": [
             "Vous roulez à vive allure vers un large carrefour. Malédiction ! Le feu est rouge ! Qu’est-ce que tu préfères ? Risquer de finir à l’hôpital ou t’expliquer avec l’homme en gris ? — Si tu essaies de franchir le carrefour en brûlant le feu rouge, va au 103. Si tu laisses passer le véhicule avant de t’engager, va au 95."
@@ -1485,7 +1485,7 @@
         },
         {
           "identifier": "109",
-          "image": "images/e9782014613377_i0027.jpg",
+          "image": "/images/e9782014613377_i0027.jpg",
           "legend": "109 • Un personnage inconnu apparaît...",
           "texts": [
             "Tu contemples le reflet dans la glace : ils ne sont pas très beaux à voir ces deux agents du Phœnix ! L’anxiété et la fatigue se lisent sur vos visages. Tout à coup, un personnage inconnu apparaît à vos côtés dans le miroir : c’est un petit homme vêtu d’un horrible costume et portant un chapeau. Il tient un livre à reliure de cuir sous le bras. Tu te retournes mais tu constates que vous êtes seuls dans la pièce ! En regardant à nouveau le miroir, tu aperçois l’homme en gris qui traverse la surface de verre et surgit en chair et en os dans la pièce ! — Si tu fuis, va au 127. Si tu essaies de neutraliser l’inconnu, va au 51."
@@ -1507,7 +1507,7 @@
         },
         {
           "identifier": "111",
-          "image": "images/e9782014613377_i0028.jpg",
+          "image": "/images/e9782014613377_i0028.jpg",
           "legend": "111 • Vous êtes éjectés sur le bord de la route.",
           "texts": [
             "À la sortie de la ville, la route s’élargit et le trafic se fait moins dense. Confiants, vous accélérez pour tâcher de semer votre poursuivant. Hélas ! Vos moteurs montent à plein régime et l’homme continue à gagner du terrain ! Soudain, la voiture blanche vous percute de plein fouet. Vos scooters sont littéralement réduits en pièces et vous êtes éjectés sur le bord de la route, vivants, par miracle. Mais vous n’êtes pas indemnes, loin de là. Dieu sait combien de fractures vous avez bien pu récolter ! Incapables de faire un geste, vous assistez impuissants à la fin de votre carrière au sein du Phœnix : la voiture blanche s’arrête près de vous, l’homme vêtu de gris en descend calmement puis récupère son livre parmi les débris de vos véhicules. Votre mission s’achève ici, dans la douleur et l’amertume.",
@@ -1632,7 +1632,7 @@
         },
         {
           "identifier": "122",
-          "image": "images/e9782014613377_i0030.jpg",
+          "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Bizarre ce message caché dans la couverture... Qu’est-ce que c’est que ce poème, Jabberwocky ? Peut-être Mme Laforge pourrait-elle vous renseigner à ce sujet... Hélas ! Il est probable qu’elle soit partie en week-end. Après tout, ça ne coûte rien d’essayer ! Tu ouvres le livre et lis la page de titre :",
             "Propriétés non euclidiennes des miroirs par Charles Lutwidge Dodgson  — 1873 — ",
@@ -1746,7 +1746,7 @@
         },
         {
           "identifier": "132",
-          "image": "images/e9782014613377_i0029.jpg",
+          "image": "/images/e9782014613377_i0029.jpg",
           "texts": [
             "Vous vous arrêtez devant une maison moderne et sans charme. Vous garez vos scooters sur le trottoir et sonnez à la porte de la demeure. Quelques instants plus tard, une petit homme roux entrouvre la porte.",
             "« Monsieur Ledantec ?",
@@ -1764,7 +1764,7 @@
         },
         {
           "identifier": "133",
-          "image": "images/e9782014613377_i0030.jpg",
+          "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Qu’est-ce que vous avez bien pu oublier ? En tout cas, une chose est sûre : vous êtes passés à côté d’un indice important... La mort dans l’âme, tu composes le numéro de Fred.",
             "« Allô, Fred ? C’est moi.",
@@ -1784,7 +1784,7 @@
       "paragraphs": [
         {
           "identifier": "134",
-          "image": "images/e9782014613377_i0031.jpg",
+          "image": "/images/e9782014613377_i0031.jpg",
           "texts": [
             "Sans grand espoir, vous tambourinez à la porte de l’appartement de Mme Laforge. Pour votre plus grande surprise, votre professeur de français ouvre la porte en personne.",
             "« Mais... Madame Laforge ! Vous n’êtes pas partie en week-end ! t’exclames-tu.",
@@ -1945,7 +1945,7 @@
         },
         {
           "identifier": "147",
-          "image": "images/e9782014613377_i0032.jpg",
+          "image": "/images/e9782014613377_i0032.jpg",
           "legend": "147 • « Un livre de Charles L. Dodgson ? »",
           "texts": [
             "Mme Laforge a les yeux qui lui sortent de la tête. Elle se jette littéralement sur le livre de Lépine.",
@@ -1985,7 +1985,7 @@
       "paragraphs": [
         {
           "identifier": "150",
-          "image": "images/e9782014613377_i0033.jpg",
+          "image": "/images/e9782014613377_i0033.jpg",
           "legend": "150 • Mais où est passé le mode d’emploi ?",
           "texts": [
             "Vous observez avec circonspection le miroir dressé au centre de la cave. Dire que Robert Rollin l’a franchi il y a plus de cinquante ans et qu’il n’est jamais revenu ! Tout ça n’est pas très rassurant ! Vous dégagez les malles et les livres qui entourent l’étrange appareil afin de l’observer attentivement... Mais où est passé le mode d’emploi ? Dans la structure de métal qui soutient la glace, tu remarques une manette...",
@@ -2159,7 +2159,7 @@
         },
         {
           "identifier": "165",
-          "image": "images/e9782014613377_i0034.jpg",
+          "image": "/images/e9782014613377_i0034.jpg",
           "legend": "165 • Vos reflets font n’importe quoi !",
           "texts": [
             "Tu pousses la manette sur la droite puis tu entends un curieux coup de klaxon. Aussitôt, la surface du miroir se met à onduler... Soudain, une voix résonne dans votre dos :",
@@ -2226,7 +2226,7 @@
         },
         {
           "identifier": "170",
-          "image": "images/e9782014613377_i0036.jpg",
+          "image": "/images/e9782014613377_i0036.jpg",
           "legend": "170 • Effrayé, il laisse tomber sa brosse à dents..",
           "texts": [
             "Vous poussez une porte au hasard. À peine avez-vous pénétré dans la pièce que vous êtes contraints de vous pincer pour vous assurer que vous n’êtes pas en train de rêver : vous êtes à l’entrée d’une salle de bains où un homme est en train de se brosser les dents au-dessus d’un lavabo, face à un petit miroir. À l’arrière de sa tête, vous distinguez des agrafes, comme s’il portait un masque. Sous son pyjama, il porte de grosses chaussures de ville. Le mur contre lequel repose le lavabo ne ressemble pas à une paroi de salle de bains. Une grosse lampe rouge y est fixée et vous remarquez une pancarte sur laquelle on peut lire : \n",
@@ -2376,7 +2376,7 @@
       "paragraphs": [
         {
           "identifier": "182",
-          "image": "images/e9782014613377_i0039.jpg",
+          "image": "/images/e9782014613377_i0039.jpg",
           "texts": [
             "Vous franchissez une large porte et débouchez à l’extérieur du bâtiment. En te retournant, tu lis sur son fronton l’inscription «  ». Vous vous trouvez à présent dans une rue étroite où déambulent des milliers de passants aux mines tristes et maladives. Tous portent au bras gauche un brassard représentant un trèfle noir. Les immeubles qui bordent la ruelle sont incroyablement élevés. Comparés à ces constructions démesurées, les gratte-ciel de New York font figure de maisonnettes ! Au-dessus de ta tête, tu n’aperçois qu’une étroite bande de ciel entre les immeubles. Quelle ville sinistre ! Sous un portrait géant en forme de cœur représentant une reine à l’air sévère, tu aperçois un petit magasin. Tu lis l’inscription peinte en lettres dorées sur la vitrine : \n",
             "Sur un trottoir, tu remarques un poteau indicateur de couleur rouge où tu déchiffres les mots : \n \n",
@@ -2444,7 +2444,7 @@
         },
         {
           "identifier": "188",
-          "image": "images/e9782014613377_i0040.jpg",
+          "image": "/images/e9782014613377_i0040.jpg",
           "legend": "188 • « Nous sommes obligés de porter un Brassard. »",
           "texts": [
             "L’homme renifle bruyamment et vous répond sur un ton plein d’ennui et de tristesse :",
@@ -2482,7 +2482,7 @@
         },
         {
           "identifier": "191",
-          "image": "images/e9782014613377_i0041.jpg",
+          "image": "/images/e9782014613377_i0041.jpg",
           "texts": [
             "Tu enfonces tes petits crocs dans le bras de l’homme en gris qui hurle de douleur !",
             "« Aaargh ! Sale petite peste ! »",
@@ -2581,7 +2581,7 @@
         },
         {
           "identifier": "198",
-          "image": "images/e9782014613377_i0042.jpg",
+          "image": "/images/e9782014613377_i0042.jpg",
           "legend": "198 • « Gare au Jabberwock, mon fils ! »",
           "texts": [
             "Tu montres le laissez-passer du colonel à la sentinelle. Il pousse un long soupir puis se dirige lentement vers la manivelle commandant l’ouverture de la barrière. Une fois cette dernière relevée, il vous fait signe de passer. Après avoir franchi les limites de la ville, vous l’entendez chantonner derrière vous avec un petit ton provocateur : \n",
@@ -2680,7 +2680,7 @@
         },
         {
           "identifier": "206",
-          "image": "images/e9782014613377_i0043.jpg",
+          "image": "/images/e9782014613377_i0043.jpg",
           "texts": [
             "Tu improvises un plan audacieux. Tu brandis ton téléphone portable en direction de l’homme en gris et clames à haute voix :",
             "« Colonel, ceci est une arme née d’une technologie récemment développée par nos meilleurs scientifiques. \nElle n’a jamais été testée sur un être vivant mais compte tenu des trous qu’elle laisse dans les murs, je vous conseille de lâcher votre arme si vous ne voulez pas finir en pièces détachées.",
@@ -2722,7 +2722,7 @@
         },
         {
           "identifier": "209",
-          "image": "images/e9782014613377_i0044.jpg",
+          "image": "/images/e9782014613377_i0044.jpg",
           "texts": [
             "Vous escaladez le tronc et vous vous cachez dans les feuillages. Soudain, vous entendez une voix nasillarde derrière vous.",
             "« Jub ! Jub ! Qui sont ces importuns ? »",
@@ -2810,7 +2810,7 @@
         },
         {
           "identifier": "216",
-          "image": "images/e9782014613377_i0045.jpg",
+          "image": "/images/e9782014613377_i0045.jpg",
           "legend": "216• Son fourreau est vide !",
           "texts": [
             "L’homme porte la main à sa ceinture et constate que son fourreau est vide ! Forcément, tu lui as dérobé son épée ! Il se pelotonne contre la reine de cœur comme un petit enfant.",
@@ -2986,7 +2986,7 @@
         },
         {
           "identifier": "232",
-          "image": "images/e9782014613377_i0046.jpg",
+          "image": "/images/e9782014613377_i0046.jpg",
           "legend": "232• Sauve qui peut !",
           "texts": [
             "Tu pousses la manette vers la gauche. Elle émet un cliquetis puis se replace d’elle même en position centrale. En te retournant, tu constates avec effroi que le Bandersnatch vient de faire irruption dans la salle ! Sauve qui peut ! Tous aux abris ! — Si tu pousses la manette vers la gauche, va au 217. Si tu la pousses vers la droite, va au 223."
