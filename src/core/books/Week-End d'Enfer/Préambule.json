@@ -1,10 +1,11 @@
 ﻿{
-  "title": "Week-End d'Enfer - Intro",
+  "title": "Week-End d'Enfer - Préambule",
   "chapters": [
     {
       "paragraphs": [
         {
           "identifier": "1",
+          "title": "Un curieux enlèvement...",
           "image": "/images/e9782014613377_i0002.jpg",
           "texts": [
             "Qu’est-ce qui a bien pu se passer ? Tu te rappelles que tu sortais tranquillement du collège quand une longue voiture blanche s’est arrêtée près de toi. Après, tu ne te souviens plus de rien... Tu as dû t’évanouir... Mais qu’est-ce que tu fais debout dans le noir ? Où te trouves-tu ? Et qui est cet homme assis dans une chaise roulante en face de toi ? Si seulement tu pouvais voir son visage... Il doit pourtant bien y avoir un interrupteur quelque part ! Soudain, ton mystérieux hôte t’adresse enfin la parole.",
@@ -19,6 +20,7 @@
         },
         {
           "identifier": "2",
+          "title": "Comment jouer ?",
           "image": "/images/e9782014613377_i0003.jpg",
           "texts": [
             "Ce WEEK-END D’ENFER n’est pas un livre comme les autres car tu en es le personnage principal. C’est toi qui vas effectuer les choix à la place du héros. Tu auras la possibilité de jouer deux personnages différents, Mimi Merlin ou Éric Brian.",
@@ -27,19 +29,25 @@
             " ",
             "• Comment lire ce livre : ce livre est composé de paragraphes numérotés. Surtout, ne les lis pas les uns après les autres comme un livre normal ! Ton aventure n’aurait aucun sens !",
             "À la fin de chaque paragraphe, en italique, plusieurs possibilités te seront proposées. Tu choisiras l’action que tu souhaites effectuer puis tu te rendras au paragraphe correspondant.",
-            "Dans ce cas, si tu souhaites prendre la fuite, tu liras le paragraphe 43. En revanche, si tu te sens assez fort \npour te frotter à ce monstre, tu liras le paragraphe 12. Parfois, tu devras obligatoirement te rendre à un numéro, selon que tu incarnes Mimi ou Éric.",
+            "Exemple : Le loup-garou galope vers toi en poussant des grognements terrifiants. — Si tu essaies de fuir, va au 43. Si tu préfères combattre, va au 12.",
+            "Dans ce cas, si tu souhaites prendre la fuite, tu liras le paragraphe 43. En revanche, si tu te sens assez fort\npour te frotter à ce monstre, tu liras le paragraphe 12. Parfois, tu devras obligatoirement te rendre à un numéro, selon que tu incarnes Mimi ou Éric.",
+            "Exemple : Tu rejoins sans tarder ton domicile par les rues obscures et silencieuses. — Mimi, va au 208. Éric, va au 190.",
             "Dans un tel cas, lis le paragraphe correspondant au personnage que tu incarnes. Attention : tu ne peux pas changer de personnage en cours d’enquête.",
             " ",
             "• Ajouter un objet à ton inventaire : au cours de ton aventure, tu découvriras des objets indispensables à la réussite de ton enquête.",
+            "Exemple : En creusant le sol terreux de la cave, tu découvres une balle d’argent. — Ajoute la Balle d’argent à ton inventaire et va au 31.",
             "Dans ce cas, note cet objet dans ton inventaire (p. 158) et lis le paragraphe 31.",
             " ",
             "• Utiliser un objet : lors de ton enquête, tu pourras utiliser les objets figurant dans ton inventaire.",
+            "Exemple : Le loup-garou se dresse devant toi en dévoilant ses crocs étincelants. — Si tu possèdes une Balle d’argent, va au 74. Sinon, va au 102.",
             "Dans ce cas, consulte ton inventaire (p. 158). Si l’objet y figure, va au 74. Sinon, va au 102.",
             " ",
             "• Noter un nom sur ta Fiche d’enquête : au cours de ton enquête, tu découvriras des noms de personnes et de lieux.",
+            "Exemple : Sur le livre, tu découvres une étiquette portant le nom François Giraud. — Va au 24.",
             "Chaque fois qu’un mot figure en caractères gras, note-le sur ta fiche d’enquête p. 159. Tu pourras exploiter cet indice en consultant l’ordinateur.",
             " ",
             "• Utitiser l’ordinateur : durant ta mission, tu auras la possibilité de chercher une adresse dans l’ordinateur du Phœnix.",
+            "Exemple : Quelle piste vas-tu suivre ? — Consulte l’ordinateur p. 96 et choisis un nom ou un lieu figurant sur ta fiche d’enquête.",
             "Lorsqu’un tel cas se présente, regarde la fiche d’enquête (p. 159) sur laquelle tu as noté les noms de personnages et de lieux que tu as récoltés au cours de tes investigations. Choisis celui qui t’intéresse puis reporte-toi à la page représentant un écran d’ordinateur (le numéro de page varie au cours de l’enquête). Sur cet écran figurent des noms classés par ordre alphabétique. Regarde l’adresse correspondant au nom que tu recherches. Si tu veux t’y rendre, il te suffit d’aller au paragraphe correspondant au numéro figurant dans l’adresse.",
             "Dans cet exemple, l’adresse de François Giraud est 78, rue de la Main-Noire : lis le paragraphe 78 si tu souhaites lui rendre visite. Attention : tu ne peux pas te rendre aux autres numéros si tu n’as pas découvert ces noms au cours de ton enquête."
           ],
@@ -49,9 +57,11 @@
         },
         {
           "identifier": "3",
+          "title": "Le Phœnix",
           "image": "/images/e9782014613377_i0004.jpg",
           "texts": [
-            "Salut ! Je m’appelle Fred, le zappeur ! Je suis l’assistant de M. Georges et je m’occupe du personnel et du matériel au Phœnix. Comment j’en suis arrivé là ? Disons que je possède quelques qualités rares qui ont tout de suite intéressé M. Georges : je suis capable d’imiter les voix, de reproduire à la perfection n’importe quelle écriture et même de copier l’apparence, la démarche et l’attitude d’une personne. Il est vrai qu’avant de prendre mes fonctions au Phœnix, j’utilisais mes talents pour me livrer à des escroqueries, des cambriolages et autres activités peu recommandables. M. Georges m’a persuadé (avec des arguments musclés, il faut l’avouer) de mettre mes dons au service d’une cause juste : la lutte contre les forces du Mal !"
+            "Salut ! Je m’appelle Fred, le zappeur ! Je suis l’assistant de M. Georges et je m’occupe du personnel et du matériel au Phœnix. Comment j’en suis arrivé là ? Disons que je possède quelques qualités rares qui ont tout de suite intéressé M. Georges : je suis capable d’imiter les voix, de reproduire à la perfection n’importe quelle écriture et même de copier l’apparence, la démarche et l’attitude d’une personne. Il est vrai qu’avant de prendre mes fonctions au Phœnix, j’utilisais mes talents pour me livrer à des escroqueries, des cambriolages et autres activités peu recommandables. M. Georges m’a persuadé (avec des arguments musclés, il faut l’avouer) de mettre mes dons au service d’une cause juste : la lutte contre les forces du Mal !",
+            "Tu es nouveau au Phœnix, pas vrai ? Avant de te confier une mission, il Faut que je te présente ton équipement personnel, tes armes de défense et ton local secret..."
           ],
           "next": [
             "4"
@@ -59,6 +69,7 @@
         },
         {
           "identifier": "4",
+          "title": "L’équipement des agents",
           "image": "/images/e9782014613377_i0006.jpg",
           "texts": [
             "L’Électropass",
@@ -88,6 +99,7 @@
         },
         {
           "identifier": "5",
+          "title": "Les armes de défense",
           "image": "/images/e9782014613377_i0008.jpg",
           "texts": [
             "La Bombe au poivre",
@@ -109,6 +121,7 @@
         },
         {
           "identifier": "6",
+          "title": "Le garage du Phœnix",
           "image": "/images/e9782014613377_i0009.jpg",
           "texts": [
             "1 - Bar-cuisine : Mimi et Éric y prennent leurs repas... lorsqu’ils en ont le temps !",
@@ -124,14 +137,14 @@
         },
         {
           "identifier": "7",
-          "image": "/images/e9782014613377_i0012.jpg",
+          "title": "Les agents du Phœnix",
+          "image": "/images/e9782014613377_i0011.jpg",
           "texts": [
+            "L’heure de vérité a sonné. Il est temps pour toi de choisir le personnage que tu vas incarner tout au long de ta prochaine mission !",
             "Mimi Merlin",
             "Mimi a été recrutée par le Phœnix à cause de ses extraordinaires qualités sportives. Elle pratique la gymnastique à un haut niveau et monte à cheval tous les week-ends. Elle obtient d’excellents résultats scolaires, notamment en français et en histoire-géographie. Elle est dans la même classe qu’Éric Brian et leurs relations sont au beau fixe.",
             "Mimi habite avec ses parents, Jacques et Élisabeth Merlin, dans un pavillon entouré d’un grand jardin. Sa mère est hôtesse de l’air et son père médecin du monde. Ils sont souvent absents, ce qui permet à Mimi de mener ses enquêtes sans attirer leur attention, même s’il ne lui est pas toujours facile de cacher ses activités secrètes.",
-            "Éric Brian",
-            "Certes, Éric n’a rien d’un sportif. Il préfère de loin ses livres et son ordinateur aux pistes d’athlétisme. Il compense sa maladresse par ses facultés de déduction. Ses résultats scolaires sont satisfaisants et il excelle en physique et en mathématiques. Il est dans la même classe que Mimi depuis des années, et ces deux agents s’entendent à merveille.",
-            "Les parents d’Éric sont divorcés. Il vit dans un appartement avec son père Philippe qui est journaliste sportif. Comme il est en déplacement tous les week-ends, cela facilite les enquêtes d’Éric. Sa mère tient une pâtisserie et elle s’est remariée avec un inspecteur de police, Jean-Paul Reideger, qui soupçonne les activités de son beau-fils."
+            "Mimi et Éric sont très différents l’un de l’autre. N’oublie pas que tu ne peux pas changer de personnage en cours d’aventure !"
           ],
           "next": [
             "8"
@@ -139,8 +152,32 @@
         },
         {
           "identifier": "8",
+          "title": "Les agents du Phœnix",
+          "image": "/images/e9782014613377_i0012.jpg",
+          "texts": [
+            "Éric Brian",
+            "Certes, Éric n’a rien d’un sportif. Il préfère de loin ses livres et son ordinateur aux pistes d’athlétisme. Il compense sa maladresse par ses facultés de déduction. Ses résultats scolaires sont satisfaisants et il excelle en physique et en mathématiques. Il est dans la même classe que Mimi depuis des années, et ces deux agents s’entendent à merveille.",
+            "Les parents d’Éric sont divorcés. Il vit dans un appartement avec son père Philippe qui est journaliste sportif. Comme il est en déplacement tous les week-ends, cela facilite les enquêtes d’Éric. Sa mère tient une pâtisserie et elle s’est remariée avec un inspecteur de police, Jean-Paul Reideger, qui soupçonne les activités de son beau-fils."
+          ],
+          "next": [
+            "9"
+          ]
+        },
+        {
+          "identifier": "9",
+          "title": "Les 8 règles du Phoenix",
           "image": "/images/e9782014613377_i0013.jpg",
-          "texts": [],
+          "texts": [
+            "1 • En entrant dans l’organisation, tu acceptes de lutter jusqu’à ton dernier souffle contre les forces du Mal.",
+            "2 • Il est interdit de refuser une mission.",
+            "3 • Il est interdit d’abandonner une mission.",
+            "4 • Il est interdit de dévoiler l’existence de l’organisation, même à tes parents ou à tes proches.",
+            "5 • Il est interdit de parler à quiconque d’une enquête à laquelle tu as participé, même à d’autres agents.",
+            "6 • Si tu échoues dans ta mission, tu seras immédiatement exclus du Phœnix. Même après ton exclusion, tu ne devras jamais révéler l’existence de l’organisation, ni raconter des faits ayant rapport avec une enquête.",
+            "7 • Il est interdit de faire usage de tes armes pour attaquer une personne suspectée de faire partie des forces du Mal. Ces armes sont réservées à la défense.",
+            "8 • Si tu violes une de ces règles, tu es passible de sanctions extrêmement graves et tenues secrètes.",
+            "Maintenant, tu es prêt pour l’aventure... Va au paragraphe 1."
+          ],
           "next": []
         }
       ]

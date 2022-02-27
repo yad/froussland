@@ -652,7 +652,8 @@
           "image": "/images/e9782014613377_i0020.jpg",
           "texts": [
             "La nuit commence à tomber... Vous rejoignez le garage pour faire le point sur votre enquête. Après le repas léger cuisiné par vos soins (raviolis aux raviolis sur son lit de raviolis), la fatigue de la semaine se fait rapidement sentir et vous ne tardez pas à vous écrouler sur vos couchettes. En quelques secondes, vous sombrez dans un sommeil profond. Dites, vous l’avez fait exprès de ne pas mettre le réveil ? Après tout, vous avez bien besoin de vous reposer... Si vous saviez ce qui vous attend dès demain !",
-            " — Réveille-toi en pleine forme au 45 (p. 50)."
+            " — Réveille-toi en pleine forme au 45 (p. 50).",
+            "Choisis un nom de personne ou de lieu sur ta Fiche d’enquête et cherche-le dans la liste alphabétique ci-dessous. Ensuite, rends-toi au numéro indiqué dans l’adresse."
           ],
           "next": [
             "45"
@@ -1637,6 +1638,8 @@
             "Bizarre ce message caché dans la couverture... Qu’est-ce que c’est que ce poème, Jabberwocky ? Peut-être Mme Laforge pourrait-elle vous renseigner à ce sujet... Hélas ! Il est probable qu’elle soit partie en week-end. Après tout, ça ne coûte rien d’essayer ! Tu ouvres le livre et lis la page de titre :",
             "Propriétés non euclidiennes des miroirs par Charles Lutwidge Dodgson  — 1873 — ",
             "En tournant les pages, tu réalises rapidement que tu n’y comprends strictement rien : tes connaissances \nen mathématiques sont largement insuffisantes. Au centre du recueil, deux lignes soulignés à la main attirent ton attention : \n",
+            "Départ : G - D - D",
+            "Retour : G - G - D",
             "Ces lignes mystérieuses ont probablement une importance capitale... — Note ce code puis consulte l’ordinateur p. 99 et choisis un nom ou un lieu figurant sur ta fiche d’enquête."
           ],
           "next": [
@@ -1771,7 +1774,8 @@
             " — Alors, ça avance ?",
             " — Ben... Je crois qu’on est dans l’impasse. On a plus de piste...",
             " — Eh bien bravo ! Vous pouvez être fiers de vous ! Qu’est-ce qui m’a pris d’engager des agents aussi nuls ? Je vais lui dire quoi, moi, à M. Georges ? Je crois que notre collaboration s’achève ici. Je passerai dans la journée récupérer les clefs du garage. Salut, les mauvais ! J’espère que vous profiterez bien de vos existences médiocres ! Bon vent ! »",
-            " — Reprends ton enquête au 1."
+            " — Reprends ton enquête au 1.",
+            "Choisis un nom de personne ou de lieu sur ta Fiche d’enquête et cherche-le dans la liste alphabétique ci-dessous. Ensuite, rends-toi au numéro indiqué dans l’adresse."
           ],
           "next": [
             "1"
@@ -1871,6 +1875,19 @@
         {
           "identifier": "141",
           "texts": [
+            "« Il était barbeure, et les toves glugiles Gyraient et gimblaient sur la houèche ; Les borogoves étaient tout mimiseux, Et les raches égardus grouissaient.",
+            " ",
+            "“Gare au Jabberwock, mon fils ! À sa mâchoire qui mord, à ses griffes qui happent ! Prends garde à l’oiseau Jubjub, et fuis le frumieux Bandersnatch !”",
+            " ",
+            "Ayant empoigné son épée vorpale, Il chercha longuement le manxois ennemi Puis fit une halte sous l’arbre Tumtum Pour réfléchir un moment.",
+            " ",
+            "Et tandis qu’il se perdait en d’uffieuses pensées, Le Jabberwock, l’œil embrasé, Jaillit du bois touffeté, et s’approcha en buribulant. \n",
+            " ",
+            "Une, deux ! Une, deux ! De taille et d’estoc, L’épée vorpale fit wouiche-wouche ! Il terrassa le monstre et, portant sa tête, s’en revint en galonfant.",
+            " ",
+            "“Et as-tu occis le Jabberwock ? Viens dans mes bras, mon fils rayonneux ! Ô jour frabieux ! Callou ! Callaï !” Le vieil homme plouffait de joie.",
+            " ",
+            "Il était barbeure, et les toves glugiles Gyraient et gimblaient sur la houèche ; Les borogoves étaient tout mimiseux, Et les raches égardus grouissaient. »",
             " — Va au 145."
           ],
           "next": [
@@ -2585,6 +2602,7 @@
           "legend": "198 • « Gare au Jabberwock, mon fils ! »",
           "texts": [
             "Tu montres le laissez-passer du colonel à la sentinelle. Il pousse un long soupir puis se dirige lentement vers la manivelle commandant l’ouverture de la barrière. Une fois cette dernière relevée, il vous fait signe de passer. Après avoir franchi les limites de la ville, vous l’entendez chantonner derrière vous avec un petit ton provocateur : \n",
+            "« Gare au Jabberwock, mon fils ! À sa mâchoire qui mord, à ses griffes qui happent ! Prends garde à l’oiseau Jubjub, Et fuis le frumieux Bandersnatch ! »",
             "Sidéré, tu fais volte-face :",
             "« Comment connaissez-vous ça ? demandes-tu.",
             " — C’est un type un peu paumé qui est venu là il y a plus d’un siècle. Il avait un prénom de fille... Carole quelque chose...",
@@ -2603,6 +2621,7 @@
           "identifier": "199",
           "texts": [
             "Craignant de vous égarer, vous suivez un petit chemin qui s’enfonce dans la forêt. Soudain, vous ressentez une profonde fatigue. La température étant agréable, vous décidez de dormir à la belle étoile. Vous vous ménagez une couche dans la mousse épaisse de ce bois irréel, en bordure du sentier. Avant de t’endormir, tu lis quelques pages au hasard de De l’autre côté du miroir. Un passage te paraît particulièrement étrange : \n",
+            "« “Oh, ce n’est pas possible ! s’écria Alice. Je n’ai jamais vu une maison se mettre en travers de mon chemin ! Jamais !” »",
             "Sur ces mots énigmatiques, le livre te retombe sur le nez. Tu viens de t’endormir. — Va au 207."
           ],
           "next": [
