@@ -30,9 +30,17 @@ const Paragraph = () => {
 
   const id = params.get("id");
   const paragraph = getParagraphById(book, id);
+  const nexts = [...paragraph.next];
+  if (nexts.length === 0) {
+    nexts.push("0");
+  }
 
   const selectParagraph = (newId) => {
-    navigate(`/${series}/${title}?id=${newId}`);
+    if (newId === "0") {
+      navigate(`/${series}`);
+    } else {
+      navigate(`/${series}/${title}?id=${newId}`);
+    }
     window.scrollTo(0, 0);
   };
 
@@ -93,9 +101,9 @@ const Paragraph = () => {
 
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <BottomNavigation>
-          {paragraph.next.map((next, id) =>
+          {nexts.map((next, id) =>
           (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(next)}>
-            {next}
+            {nexts.length === 1 ? ">>" : next}
           </Button>)
           )}
         </BottomNavigation>

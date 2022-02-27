@@ -1,4 +1,5 @@
 .App {
+  word-wrap: break-word;
   text-align: justify;
 }
 
