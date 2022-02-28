@@ -102,7 +102,7 @@ const Paragraph = () => {
             image={paragraph.image}
             alt={paragraph.legend}
           />
-          <Typography style={{ backgroundColor: "#CECDC8" }} variant="h6" component="div">
+          <Typography variant="h6" component="div">
             {paragraph.legend}
           </Typography>
         </CardContent>
@@ -111,7 +111,7 @@ const Paragraph = () => {
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <BottomNavigation>
           {nextParagraphs.map(({identifier}, id) =>
-          (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
+          (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
             {nextParagraphs.length === 1 ? ">" : identifier}
           </Button>)
           )}
