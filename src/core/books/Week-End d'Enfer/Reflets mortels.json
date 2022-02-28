@@ -11,8 +11,14 @@
             " — Mimi, va au 4. Éric, va au 6."
           ],
           "nextParagraphs": [
-            "4",
-            "6"
+            {
+              "identifier": "4",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "6",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -26,7 +32,9 @@
             "Tu es vraiment championne pour retourner une situation ! Tu enfiles une tenue plus confortable puis tu quittes la maison pour rejoindre Éric au garage de la rue Lesueur. — Va au 7."
           ],
           "nextParagraphs": [
-            "7"
+            {
+              "identifier": "7"
+            }
           ]
         },
         {
@@ -50,7 +58,9 @@
             "Quelques minutes plus tard, ton père quitte l’appartement en claquant la porte. Il ne te reste plus qu’à rejoindre Mimi au garage. — Va au 9."
           ],
           "nextParagraphs": [
-            "9"
+            {
+              "identifier": "9"
+            }
           ]
         },
         {
@@ -59,7 +69,9 @@
             "Tandis que tu te diriges à pied vers ta maison, tu te prends à rêver que le Phœnix te laisse tranquille ce week-end. Pourvu qu’on ne te confie pas de mission ! Tu as bien l’intention de te rendre à la boum que ta copine Florence Lenoir organise chez elle ce soir même. Il est hors de question que tu rates cet événement exceptionnel ! Selon tous les pronostics, ça va être la fête du siècle ! — Va au 8."
           ],
           "nextParagraphs": [
-            "8"
+            {
+              "identifier": "8"
+            }
           ]
         },
         {
@@ -77,7 +89,9 @@
             " — Reprends ton enquête au 1."
           ],
           "nextParagraphs": [
-            "1"
+            {
+              "identifier": "1"
+            }
           ]
         },
         {
@@ -86,7 +100,9 @@
             "Tandis que tu rejoins à pied ton appartement, tu te prends à rêver que le Phœnix te laisse tranquille ce week-end. Pourvu qu’on ne te confie pas de mission ! Ton père t’a promis de t’emmener à un match de basket au Stade Maurice Moucheron ! Tu ne voudrais pas lui faire faux bond... Selon tous les pronostics, ça va être le match de l’année ! — Va au 8."
           ],
           "nextParagraphs": [
-            "8"
+            {
+              "identifier": "8"
+            }
           ]
         },
         {
@@ -103,9 +119,15 @@
             " — Consulte l’ordinateur p. 49 et choisis un nom ou un lieu figurant sur ta fiche d’enquête."
           ],
           "nextParagraphs": [
-            "42",
-            "27",
-            "43"
+            {
+              "identifier": "42"
+            },
+            {
+              "identifier": "27"
+            },
+            {
+              "identifier": "43"
+            }
           ]
         },
         {
@@ -120,8 +142,14 @@
             " — Mimi, va au 10. Éric, va au 11."
           ],
           "nextParagraphs": [
-            "10",
-            "11"
+            {
+              "identifier": "10",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "11",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -142,9 +170,15 @@
             " — Consulte l’ordinateur p. 49 et choisis un nom ou un lieu figurant sur ta fiche d’enquête."
           ],
           "nextParagraphs": [
-            "42",
-            "27",
-            "43"
+            {
+              "identifier": "42"
+            },
+            {
+              "identifier": "27"
+            },
+            {
+              "identifier": "43"
+            }
           ]
         },
         {
@@ -162,7 +196,9 @@
             "Sur ces mots, Fred chausse ses lunettes, son dentier et sa perruque puis part en trombe sur son deux-roues pétaradant. — Va au 12."
           ],
           "nextParagraphs": [
-            "12"
+            {
+              "identifier": "12"
+            }
           ]
         },
         {
@@ -180,7 +216,9 @@
             "Sur ces mots, Fred chausse ses lunettes, son dentier et sa perruque puis part en trombe sur son deux-roues pétaradant. — Va au 14."
           ],
           "nextParagraphs": [
-            "14"
+            {
+              "identifier": "14"
+            }
           ]
         },
         {
@@ -198,8 +236,12 @@
             " — Si tu décides malgré tout de te rendre à la boum de Florence, va au 13. Si tu maintiens ta décision envers et contre tout, va au 2."
           ],
           "nextParagraphs": [
-            "13",
-            "2"
+            {
+              "identifier": "13"
+            },
+            {
+              "identifier": "2"
+            }
           ]
         },
         {
@@ -219,7 +261,9 @@
             "Tu restes immobile, le téléphone collé à l’oreille, comme si tu ne parvenais pas à croire ce qui vient de t’arriver. Vois les choses du bon côté, Mimi ! Plus aucune boum ne pourra t’échapper ! — Recommence ton enquête au 1."
           ],
           "nextParagraphs": [
-            "1"
+            {
+              "identifier": "1"
+            }
           ]
         },
         {
@@ -232,8 +276,12 @@
             "Aïe ! Tout à coup, tu te vois mal briser ce bel enthousiasme... Quelle situation pénible ! — Si tu laisses tomber le Phœnix et sa maudite mission pour accompagner ton père au stade, va au 5. Si tu téléphones à Fred pour qu’il t’aide à te tirer de ce mauvais pas, va au 3."
           ],
           "nextParagraphs": [
-            "5",
-            "3"
+            {
+              "identifier": "5"
+            },
+            {
+              "identifier": "3"
+            }
           ]
         },
         {
@@ -243,10 +291,18 @@
             " — Que vas-tu demander : « Pouvez-vous décrire le cambrioleur ? », va au 17 ; « Pouvez-vous nous donner des précisions sur le livre qui vous a été volé ? », va au 19 ; « Comment le vol s’est-il déroulé ? », va au 21. Si tu interromps ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "17",
-            "19",
-            "21",
-            "32"
+            {
+              "identifier": "17"
+            },
+            {
+              "identifier": "19"
+            },
+            {
+              "identifier": "21"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -258,9 +314,15 @@
             " — Si tu examines la chambre forte, va au 37. Si tu examines la fenêtre, va au 39. Si tu penses que tu n’as plus rien à faire ici, remercie M. Lépine et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "37",
-            "39",
-            "44"
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "39"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -270,10 +332,18 @@
             " — Que vas-tu demander : « Quand le vol s’est-il produit ? », va au 15 ; « Pouvez-vous nous donner des précisions sur le livre qui vous a été dérobé ? », va au 19 ; « Comment le vol s’est-il passé ? », va au 21. Si tu souhaites interrompre ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "15",
-            "19",
-            "21",
-            "32"
+            {
+              "identifier": "15"
+            },
+            {
+              "identifier": "19"
+            },
+            {
+              "identifier": "21"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -285,9 +355,15 @@
             " — Si tu examines la chambre forte, va au 37. Si tu examines la fenêtre, va au 39. Si tu penses que tu n’as plus rien à faire ici, rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "37",
-            "39",
-            "44"
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "39"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -297,10 +373,18 @@
             " — Que vas-tu demander : « Quel est l’auteur de ce livre ? », va au 23 ; « Combien l’avez vous acheté ? », va au 24 ; « Qui vous l’a vendu ? », va au 28 ; « Comment le vol s’est-il passé ? », va au 21."
           ],
           "nextParagraphs": [
-            "23",
-            "24",
-            "28",
-            "21"
+            {
+              "identifier": "23"
+            },
+            {
+              "identifier": "24"
+            },
+            {
+              "identifier": "28"
+            },
+            {
+              "identifier": "21"
+            }
           ]
         },
         {
@@ -311,10 +395,18 @@
             " — Ajoute à ton inventaire l’Étiquette de la veste. Si tu examines les poches, va au 40. Si tu préfères rejoindre la maison pour inspecter la chambre forte, va au 37. Si tu souhaites interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, remercie ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "40",
-            "37",
-            "34",
-            "44"
+            {
+              "identifier": "40"
+            },
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -324,9 +416,15 @@
             " — Que vas-tu demander : « Quand le vol s’est-il produit ? », va au 15 ; « Pouvez-vous nous donner des précisions sur le livre qui vous a été dérobé ? », va au 19. Si tu souhaites interrompre ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "15",
-            "19",
-            "32"
+            {
+              "identifier": "15"
+            },
+            {
+              "identifier": "19"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -337,10 +435,18 @@
             " — Ajoute à ton inventaire l’Étiquette de la veste. Si tu examines les poches, va au 40. Si tu préfères rejoindre la maison pour inspecter la chambre forte, va au 37. Si tu souhaites interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, remercie ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "40",
-            "37",
-            "34",
-            "44"
+            {
+              "identifier": "40"
+            },
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -351,9 +457,15 @@
             " — Que vas-tu demander : « Qui vous a vendu ce livre ? », va au 28 ; « Combien l’avez vous acheté ? », va au 24. Si tu interromps ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "28",
-            "24",
-            "32"
+            {
+              "identifier": "28"
+            },
+            {
+              "identifier": "24"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -364,9 +476,15 @@
             "28. Si tu souhaites interrompre ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "23",
-            "28",
-            "32"
+            {
+              "identifier": "23"
+            },
+            {
+              "identifier": "28"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -378,8 +496,12 @@
             " — Si tu souhaites examiner les lieux du vol, va au 37. Si tu préfères interroger M. Lépine, va au 34."
           ],
           "nextParagraphs": [
-            "37",
-            "34"
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            }
           ]
         },
         {
@@ -390,10 +512,18 @@
             " — Ajoute la Lettre codée à ton inventaire. Tu peux l’examiner aussi longtemps que tu le souhaites pour découvrir ses secrets... Si tu souhaites chercher la marque de fabrique de la veste, va au 35. Si tu veux rejoindre la maison pour inspecter la chambre forte, va au 37. Si tu préfères interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, remercie ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "35",
-            "37",
-            "34",
-            "44"
+            {
+              "identifier": "35"
+            },
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -417,8 +547,14 @@
             " — Attendez, attendez... J’y viens... J’ai surpris ce sale petit voleur en plein travail... Il s’est aussitôt dirigé vers la fenêtre en passant devant les miroirs fixés aux murs. Eh bien, croyez-moi si vous le voulez, mais je n’ai pas vu son reflet ! Il n’en avait pas ! » Voilà une bien curieuse histoire... Cet homme a-t-il toute sa raison ? — Mimi, va au 25. Éric, va au 29."
           ],
           "nextParagraphs": [
-            "25",
-            "29"
+            {
+              "identifier": "25",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "29",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -428,9 +564,15 @@
             " — Que vas-tu demander : « Quel est son auteur ? », va au 23 ; « Combien l’avez vous acheté ? », va au 24. Si tu interromps ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "23",
-            "24",
-            "32"
+            {
+              "identifier": "23"
+            },
+            {
+              "identifier": "24"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -441,8 +583,12 @@
             " — Si tu souhaites examiner les lieux du vol, va au 37. Si tu préfères interroger M. Lépine, va au 34."
           ],
           "nextParagraphs": [
-            "37",
-            "34"
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            }
           ]
         },
         {
@@ -453,10 +599,18 @@
             " — Ajoute la Lettre codée à ton inventaire. Tu peux l’examiner aussi longtemps que tu le souhaites pour découvrir ses secrets... Si tu souhaites chercher la marque de fabrique de la veste, va au 35. Si tu veux rejoindre la maison pour inspecter la chambre forte, va au 37. Si tu préfères interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, remercie ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "35",
-            "37",
-            "34",
-            "44"
+            {
+              "identifier": "35"
+            },
+            {
+              "identifier": "37"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -465,8 +619,12 @@
             "Il est rare qu’un cambrioleur ne laisse pas derrière lui quelques indices susceptibles de le confondre... — Si tu veux examiner la chambre forte, va au 34. Si tu préfères observer la fenêtre, va au 39."
           ],
           "nextParagraphs": [
-            "34",
-            "39"
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "39"
+            }
           ]
         },
         {
@@ -477,8 +635,14 @@
             " — Mimi, va au 16. Éric, va au 18."
           ],
           "nextParagraphs": [
-            "16",
-            "18"
+            {
+              "identifier": "16",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "18",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -489,9 +653,15 @@
             " — Si tu souhaites examiner la fenêtre, va au 39. Si tu préfères interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, dis au revoir à ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "39",
-            "34",
-            "44"
+            {
+              "identifier": "39"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -502,11 +672,21 @@
             "19. Si tu souhaites interrompre ton interrogatoire, va au 32."
           ],
           "nextParagraphs": [
-            "15",
-            "17",
-            "21",
-            "19",
-            "32"
+            {
+              "identifier": "15"
+            },
+            {
+              "identifier": "17"
+            },
+            {
+              "identifier": "21"
+            },
+            {
+              "identifier": "19"
+            },
+            {
+              "identifier": "32"
+            }
           ]
         },
         {
@@ -517,8 +697,14 @@
             "Qu’est-ce que c’est que cet alphabet incompréhensible ? — Mimi, va au 20. Éric, va au 22."
           ],
           "nextParagraphs": [
-            "20",
-            "22"
+            {
+              "identifier": "20",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "22",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -529,9 +715,15 @@
             " — Si tu souhaites examiner la fenêtre, va au 39. Si tu préfères interroger M. Lépine, va au 34. Si tu penses que tu n’as plus rien à faire ici, dis au revoir à ton hôte et rejoins le garage au 44."
           ],
           "nextParagraphs": [
-            "39",
-            "34",
-            "44"
+            {
+              "identifier": "39"
+            },
+            {
+              "identifier": "34"
+            },
+            {
+              "identifier": "44"
+            }
           ]
         },
         {
@@ -548,8 +740,14 @@
             " — Mimi, va au 33. Éric, va au 36."
           ],
           "nextParagraphs": [
-            "33",
-            "36"
+            {
+              "identifier": "33",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "36",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -560,8 +758,12 @@
             " — Si tu cherches la marque de fabrique du vêtement, va au 35. Si tu examines le contenu des poches, va au 40."
           ],
           "nextParagraphs": [
-            "35",
-            "40"
+            {
+              "identifier": "35"
+            },
+            {
+              "identifier": "40"
+            }
           ]
         },
         {
@@ -578,8 +780,14 @@
             " — Mimi, va au 41. Éric, va au 38."
           ],
           "nextParagraphs": [
-            "41",
-            "38"
+            {
+              "identifier": "41",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "38",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -591,8 +799,14 @@
             " — Mimi, va au 26. Éric, va au 30."
           ],
           "nextParagraphs": [
-            "26",
-            "30"
+            {
+              "identifier": "26",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "30",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -603,8 +817,12 @@
             " — Si tu cherches la marque de fabrique du vêtement, va au 35. Si tu examines le contenu des poches, va au 40."
           ],
           "nextParagraphs": [
-            "35",
-            "40"
+            {
+              "identifier": "35"
+            },
+            {
+              "identifier": "40"
+            }
           ]
         },
         {
@@ -625,7 +843,9 @@
             " — Recommence ton enquête au 1."
           ],
           "nextParagraphs": [
-            "1"
+            {
+              "identifier": "1"
+            }
           ]
         },
         {
@@ -644,7 +864,9 @@
             " — Recommence ton enquête au 1."
           ],
           "nextParagraphs": [
-            "1"
+            {
+              "identifier": "1"
+            }
           ]
         },
         {
@@ -656,7 +878,9 @@
             "Choisis un nom de personne ou de lieu sur ta Fiche d’enquête et cherche-le dans la liste alphabétique ci-dessous. Ensuite, rends-toi au numéro indiqué dans l’adresse."
           ],
           "nextParagraphs": [
-            "45"
+            {
+              "identifier": "45"
+            }
           ]
         }
       ]
@@ -676,11 +900,21 @@
             "Les facéties de ce crétin commencent sérieusement à te taper sur les nerfs ! Tu réveilles la créature comateuse couchée sur l’autre couchette et prépares un copieux petit déjeuner. Après une bonne douche, vous prenez place à la table de conférence... Vous avez récolté tant d’indices hier que la journée promet d’être fructueuse... Voyons ce qu’en dit l’ordinateur... — Consulte l’ordinateur p. 99 et choisis un nom ou un lieu figurant sur ta fiche d’enquête."
           ],
           "nextParagraphs": [
-            "47",
-            "46",
-            "131",
-            "134",
-            "132"
+            {
+              "identifier": "47"
+            },
+            {
+              "identifier": "46"
+            },
+            {
+              "identifier": "131"
+            },
+            {
+              "identifier": "134"
+            },
+            {
+              "identifier": "132"
+            }
           ]
         },
         {
@@ -700,7 +934,9 @@
             "Un peu déçus, vous regagnez le garage. — Va au 74."
           ],
           "nextParagraphs": [
-            "74"
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -712,8 +948,14 @@
             " — Mimi, va au 115. Éric, va au 124."
           ],
           "nextParagraphs": [
-            "115",
-            "124"
+            {
+              "identifier": "115",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "124",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -722,8 +964,12 @@
             "Tu contournes la maison mais tu ne découvres pas d’autre porte. En revanche, tu remarques une gouttière en zinc qui monte vers le toit. Tu pourrais y grimper mais tu ignores si elle est suffisamment solide pour supporter ton poids. — Si tu inspectes la gouttière, va au 66. Si tu préfères retourner devant la maison pour examiner la porte, va au 57."
           ],
           "nextParagraphs": [
-            "66",
-            "57"
+            {
+              "identifier": "66"
+            },
+            {
+              "identifier": "57"
+            }
           ]
         },
         {
@@ -738,8 +984,12 @@
             "Tu te détournes de cet insupportable grincheux pour examiner le toit. Tu découvres une lucarne étroite par laquelle tu pourrais peut-être te glisser à l’intérieur de la maison. — Si tu passes par la lucarne, va au 84. Si tu préfères redescendre du toit pour retourner devant la maison, va au 92."
           ],
           "nextParagraphs": [
-            "84",
-            "92"
+            {
+              "identifier": "84"
+            },
+            {
+              "identifier": "92"
+            }
           ]
         },
         {
@@ -748,10 +998,18 @@
             "Tu tournes la poignée mais la porte est verrouillée. Cette pièce renferme probablement des indices importants... — Si tu utilises tonÉlectropass, va au 68. Si tu tends l’oreille pour savoir ce qui se passe à l’intérieur, va au 77. Si tu renonces à visiter cette pièce, tu peux ouvrir la porte de droite au 126 ou rejoindre le rez-de-chaussée au 59."
           ],
           "nextParagraphs": [
-            "68",
-            "77",
-            "126",
-            "59"
+            {
+              "identifier": "68"
+            },
+            {
+              "identifier": "77"
+            },
+            {
+              "identifier": "126"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -761,8 +1019,12 @@
             " — Si tu essaies de lui arracher le livre, va au 60. Si tu préfères neutraliser l’inconnu, va au 69."
           ],
           "nextParagraphs": [
-            "60",
-            "69"
+            {
+              "identifier": "60"
+            },
+            {
+              "identifier": "69"
+            }
           ]
         },
         {
@@ -771,8 +1033,14 @@
             "Tu dégaines ton tazer, vises l’inconnu et appuies sur la détente. Les câbles se déroulent à une vitesse fulgurante et se fichent dans le torse de l’homme en gris. Les convulsions qui agitent son corps sont telles qu’il pousse des petits cris aigus. Soudain, il lâche son précieux livre qui tombe sur le sol. Tu bondis comme un fauve et t’empares de ce trésor. Vite, il faut fuir avant que votre ennemi ne reprenne ses esprits ! Vous dévalez quatre à quatre les marches menant au rez-de-chaussée, sortez de la maison et enfourchez vos scooters. — Ajoute le Livre de Lépine à ton inventaire. Mimi, va au 70. Éric, va au 79."
           ],
           "nextParagraphs": [
-            "70",
-            "79"
+            {
+              "identifier": "70",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "79",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -785,8 +1053,12 @@
             " — Si c’est la première fois que tu lis un WEEK-END va au 61. Sinon, va au 81."
           ],
           "nextParagraphs": [
-            "61",
-            "81"
+            {
+              "identifier": "61"
+            },
+            {
+              "identifier": "81"
+            }
           ]
         },
         {
@@ -809,7 +1081,9 @@
             "« Alors Mimi, t’as pas eu trop peur ? demande-t-il en souriant de toutes ses dents. — Fred vous raccompagne au garage. Va au 97."
           ],
           "nextParagraphs": [
-            "97"
+            {
+              "identifier": "97"
+            }
           ]
         },
         {
@@ -822,8 +1096,12 @@
             "Vous prenez vos jambes à votre cou sans demander votre reste et trouvez refuge derrière une voiture garée devant la maison de Mme Jacquemin. L’horrible mégère vous toise quelques instants puis regagne son antre. — Si tu possèdes le Livre de Lépine, va au 64. Sinon, vous rejoignez le garage au 74."
           ],
           "nextParagraphs": [
-            "64",
-            "74"
+            {
+              "identifier": "64"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -833,8 +1111,12 @@
             " — Si tu demandes : « Quelle valeur avait ce livre ? », va au 65. Si tu penses que tu n’as plus rien à faire ici, remercie M. Ledantec et rejoins le garage au 74."
           ],
           "nextParagraphs": [
-            "65",
-            "74"
+            {
+              "identifier": "65"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -843,9 +1125,15 @@
             "Tu tournes la poignée et constates que la porte est fermée à clef. La serrure n’est pas particulièrement perfectionnée et tu es certain qu’elle ne résistera pas à ton électropass. Par contre, rien n’indique qu’elle n’est pas équipée d’un système d’alarme... — Si tu inspectes la porte pour rechercher un système de sécurité, va au 75. Si tu utilises ton Électropass, va au 83. Si tu appuies sur la sonnette, va au 89."
           ],
           "nextParagraphs": [
-            "75",
-            "83",
-            "89"
+            {
+              "identifier": "75"
+            },
+            {
+              "identifier": "83"
+            },
+            {
+              "identifier": "89"
+            }
           ]
         },
         {
@@ -859,7 +1147,9 @@
             " — Tu reviens devant la porte au 57."
           ],
           "nextParagraphs": [
-            "57"
+            {
+              "identifier": "57"
+            }
           ]
         },
         {
@@ -868,9 +1158,15 @@
             "Te voilà de retour dans le couloir d’entrée de la maison. Face à toi se trouve la sortie. Honnêtement, avoue que tu préférerais fuir cette inquiétante demeure ! — Si tu ouvres la porte de droite, va au 116. Si tu pousses la porte type saloon, va au 125. Si tu remontes à l’étage, va au 76."
           ],
           "nextParagraphs": [
-            "116",
-            "125",
-            "76"
+            {
+              "identifier": "116"
+            },
+            {
+              "identifier": "125"
+            },
+            {
+              "identifier": "76"
+            }
           ]
         },
         {
@@ -879,8 +1175,14 @@
             "Tu te précipites sur l’inconnu et tires de toutes tes forces sur le livre. D’un revers de la main, il te jette contre un mur : parfois, tu as tendance à oublier que tu ne peux pas faire le poids contre un adulte ! Il faut que tu trouves autre chose pour parvenir à récupérer le recueil de Lépine... — Mimi, va au 78. Éric, va au 86."
           ],
           "nextParagraphs": [
-            "78",
-            "86"
+            {
+              "identifier": "78",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "86",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -893,8 +1195,14 @@
             "« Qu’est-ce que c’est que ce truc ? dit-il en désignant le livre de Lépine. Mais... c’est le bouquin qui a disparu ! On vous tient, sales petits voleurs ! » Vous voilà vraiment dans de sales draps... — Mimi, va au 62. Éric, va au 71."
           ],
           "nextParagraphs": [
-            "62",
-            "71"
+            {
+              "identifier": "62",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "71",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -906,7 +1214,9 @@
             " — Va au 80."
           ],
           "nextParagraphs": [
-            "80"
+            {
+              "identifier": "80"
+            }
           ]
         },
         {
@@ -929,7 +1239,9 @@
             " — Fred vous raccompagne au garage. Va au 97."
           ],
           "nextParagraphs": [
-            "97"
+            {
+              "identifier": "97"
+            }
           ]
         },
         {
@@ -938,8 +1250,12 @@
             "Vous ne pouvez pas vous permettre de baisser les bras devant cette folle. Il faut absolument que vous trouviez un moyen de pénétrer chez elle pour examiner le matériel de Robert Rollin ! — Si tu essaies de trouver un accès à la cave en passant par le jardin, va au 73. Si tu appelles Fred, va au 82."
           ],
           "nextParagraphs": [
-            "73",
-            "82"
+            {
+              "identifier": "73"
+            },
+            {
+              "identifier": "82"
+            }
           ]
         },
         {
@@ -949,8 +1265,12 @@
             " — Si tu demandes : « Où avez-vous trouvé le livre que vous avez vendu à M. Lépine ? », va au 56. Si tu penses que tu n’as plus rien à faire ici, remercie M. Ledantec et rejoins le garage au 74."
           ],
           "nextParagraphs": [
-            "56",
-            "74"
+            {
+              "identifier": "56"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -959,8 +1279,14 @@
             "Tu secoues violemment la gouttière pour tester sa solidité. Apparemment, elle ne risque pas de s’écrouler sous ton poids. Reste à savoir si tu te sens capable d’effectuer cette périlleuse ascension... — Mimi, va au 91. Éric, va au 99."
           ],
           "nextParagraphs": [
-            "91",
-            "99"
+            {
+              "identifier": "91",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "99",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -973,10 +1299,18 @@
             " — Si tu ouvres la porte de gauche, va au 116. Si tu franchis la porte western, va au 125. Si tu empruntes l’escalier, va au 76. Si tu sors de la maison pour chercher un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "116",
-            "125",
-            "76",
-            "48"
+            {
+              "identifier": "116"
+            },
+            {
+              "identifier": "125"
+            },
+            {
+              "identifier": "76"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -985,9 +1319,15 @@
             "Lorsque tu introduis ton électropass dans la serrure, tu entends le tintement d’une clef qui tombe sur le sol de l’autre côté de la porte : la pièce était fermée de l’intérieur ! Ton appareil clignote quelques instants puis un cliquetis retentit. La pièce est ouverte mais il y a de fortes chances pour que quelqu’un s’y trouve ! Soyez prudents ! — Si tu pénètres malgré tout dans la pièce, va au 117. Sinon, tu peux coller ton oreille à la porte pour entendre ce qui s’y passe au 77, ouvrir la porte de droite au 126 ou rejoindre le rez-de-chaussée au 59."
           ],
           "nextParagraphs": [
-            "117",
-            "126",
-            "59"
+            {
+              "identifier": "117"
+            },
+            {
+              "identifier": "126"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -996,8 +1336,12 @@
             "C’est décidé ! Tu vas mettre ce dangereux personnage hors d’état de nuire ! — Si tu utilises ton Tazer, va au 94. Si tu utilises ta Bombe au poivre, va au 102."
           ],
           "nextParagraphs": [
-            "94",
-            "102"
+            {
+              "identifier": "94"
+            },
+            {
+              "identifier": "102"
+            }
           ]
         },
         {
@@ -1012,7 +1356,9 @@
             "Mais qu’est-ce qu’il a à se répéter sans arrêt ces derniers temps ? Vous partez en trombe pour fuir au plus vite votre ennemi et sa lugubre maison. Hélas ! Lorsque tu regardes dans ton rétroviseur, tu le vois monter dans une petite voiture blanche et démarrer aussitôt... — Va au 88."
           ],
           "nextParagraphs": [
-            "88"
+            {
+              "identifier": "88"
+            }
           ]
         },
         {
@@ -1024,7 +1370,9 @@
             " — Va au 80."
           ],
           "nextParagraphs": [
-            "80"
+            {
+              "identifier": "80"
+            }
           ]
         },
         {
@@ -1033,8 +1381,14 @@
             "Tu dégaines ta bombe, vises l’inconnu et appuies sur le bouton du pulvérisateur. Un nuage de gaz toxique l’enveloppe. Victime d’une épouvantable quinte de toux, il lâche son précieux livre qui tombe sur le sol. Tu bondis comme un fauve et t’empares de ce trésor. Vite, il faut fuir avant que votre ennemi ne reprenne ses esprits ! Vous dévalez quatre à quatre les marches menant au rez-de-chaussée, sortez de la maison et enfourchez vos scooters. — Ajoute le Livre de Lépine à ton inventaire. Mimi, va au 70. Éric, va au 79."
           ],
           "nextParagraphs": [
-            "70",
-            "79"
+            {
+              "identifier": "70",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "79",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1043,8 +1397,12 @@
             "Vous pénétrez sournoisement dans le jardin pour essayer de faire le tour de la maison. Vous progressez prudemment parmi les nains en plastique. Qu’ils sont laids ! On dirait qu’ils vous observent avec leurs petits yeux cruels ! Soudain, une détonation retentit. Tu fais volte-face et aperçois Mme Jacquemin qui te vise avec son fusil démesuré ! Vous détalez comme des lapins et trouvez refuge derrière la voiture garée devant la maison. N’osant plus faire un geste, vous cherchez un moyen de vous sortir de cette situation délicate... — Si tu appelles Fred, va au 82. Si tu préfères bondir sur ton scooter pour rejoindre le garage, va au 74."
           ],
           "nextParagraphs": [
-            "82",
-            "74"
+            {
+              "identifier": "82"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -1055,12 +1413,24 @@
             " — Consulte l’ordinateur p. 99 et choisis un nom ou un \nlieu figurant sur ta fiche d’enquête. Si tu as épuisé toutes tes pistes et que tu es bloqué, va au 133."
           ],
           "nextParagraphs": [
-            "133",
-            "47",
-            "46",
-            "131",
-            "134",
-            "132"
+            {
+              "identifier": "133"
+            },
+            {
+              "identifier": "47"
+            },
+            {
+              "identifier": "46"
+            },
+            {
+              "identifier": "131"
+            },
+            {
+              "identifier": "134"
+            },
+            {
+              "identifier": "132"
+            }
           ]
         },
         {
@@ -1069,9 +1439,15 @@
             "Tu examines attentivement les contours de la porte à la recherche d’un câble ou d’un bout de ruban adhésif susceptible de dissimuler un système d’alarme. Apparemment, tu n’as pas grand chose à craindre de ce côté. Peut-être l’habitant de cette maison n’a-t-il rien de précieux à protéger... — Si tu utilises ton Électropass, va au 83. Si tu appuies sur la sonnette, va au 89. Si tu préfères faire le tour de la maison pour chercher un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "83",
-            "89",
-            "48"
+            {
+              "identifier": "83"
+            },
+            {
+              "identifier": "89"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1080,8 +1456,14 @@
             "Au premier étage, vous aboutissez à un couloir lugubre où vous distinguez deux portes. Décidément, tout porte à croire que cette maison est bel et bien déserte. — Mimi, va au 100. Éric, va au 108."
           ],
           "nextParagraphs": [
-            "100",
-            "108"
+            {
+              "identifier": "100",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "108",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1090,9 +1472,15 @@
             "Tu as beau tendre l’oreille, tu n’entends strictement aucun bruit derrière la porte. — Si tu utilises ton Électropass, va au 68. Si tu renonces à visiter cette pièce, tu peux ouvrir la porte de droite au 126 ou rejoindre le rez-de-chaussée au 59."
           ],
           "nextParagraphs": [
-            "68",
-            "126",
-            "59"
+            {
+              "identifier": "68"
+            },
+            {
+              "identifier": "126"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -1103,9 +1491,15 @@
             "Tu n’as pas le temps de te demander s’il est logique qu’un personnage puisse s’enfuir en franchissant un miroir. Il faut agir, et vite, si tu ne veux pas qu’il t’échappe à jamais ! — Si tu brises le miroir, va au 110. Si tu utilises ton Tazer, va au 119. Si tu utilises ta Bombe au poivre, va au 128."
           ],
           "nextParagraphs": [
-            "110",
-            "119",
-            "128"
+            {
+              "identifier": "110"
+            },
+            {
+              "identifier": "119"
+            },
+            {
+              "identifier": "128"
+            }
           ]
         },
         {
@@ -1119,7 +1513,9 @@
             "« Merci, exulte-t-elle, merci, merci, merci ! » Mais qu’est-ce qu’elle a à se répéter sans arrêt ces derniers temps ? Vous partez en trombe pour fuir au plus vite votre ennemi et sa lugubre maison. Hélas ! Lorsque tu regardes dans ton rétroviseur, tu le vois monter dans une petite voiture blanche et démarrer aussitôt... — Va au 88."
           ],
           "nextParagraphs": [
-            "88"
+            {
+              "identifier": "88"
+            }
           ]
         },
         {
@@ -1130,8 +1526,12 @@
             " — Si tu essaies de t’expliquer, va au 87. Si tu préfères te taire, va au 96."
           ],
           "nextParagraphs": [
-            "87",
-            "96"
+            {
+              "identifier": "87"
+            },
+            {
+              "identifier": "96"
+            }
           ]
         },
         {
@@ -1143,8 +1543,14 @@
             "« Qu’est-ce que c’est que ce truc ? dit-il en désignant le livre de Lépine. Mais... c’est le bouquin qui a disparu ! On vous tient, sales petits voleurs ! » Vous voilà vraiment dans de sales draps... — Mimi, va au 62. Éric, va au 71."
           ],
           "nextParagraphs": [
-            "62",
-            "71"
+            {
+              "identifier": "62",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "71",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1166,8 +1572,14 @@
             "La communication est brutalement interrompue. Quelques minutes plus tard, Mme Jacquemin jaillit de la maison vêtue d’une chemise à fleurs et d’un bermuda d’une laideur indescriptible. Elle monte dans une voiture et démarre aussitôt pied au plancher. Hourra ! La voix est libre ! L’horrible mégère ne reviendra pas avant deux heures ! — Mimi, va au 90. Éric, va au 98."
           ],
           "nextParagraphs": [
-            "90",
-            "98"
+            {
+              "identifier": "90",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "98",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1178,8 +1590,14 @@
             "Tu introduis l’électropass dans la serrure et appuies sur le bouton de déverrouillage. L’appareil clignote quelques instants puis tu entends un cliquetis métallique. Tu tournes la poignée. Cette fois, la porte s’ouvre sans difficulté et tu pénètres prudemment dans la maison. Tu te trouves dans un couloir sinistre plongé dans l’obscurité. Au plafond, une ampoule électrique pend lamentablement au bout d’un câble. Mieux vaut ne pas actionner l’interrupteur... Après avoir allumé ta lampe de poche, tu remarques en face de toi un escalier qui monte au premier, sur ta gauche une porte fermée et sur ta droite une porte à deux battants semblable à celles qui équipent l’entrée des saloons dans les westerns. — Mimi, va au 107. Éric, va au 67."
           ],
           "nextParagraphs": [
-            "107",
-            "67"
+            {
+              "identifier": "107",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "67",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1190,7 +1608,9 @@
             "L’homme sort de sa poche un revolver d’aspect étrange puis tu entends une détonation. Tu ressens une terrible douleur à la poitrine puis tu sombres dans l’inconscience... — Assassin ! Quelle cruauté ! Tu sauras désormais qu’il ne faut pas se séparer de son partenaire lors d’une mission dangereuse. Reprends ton aventure au 47."
           ],
           "nextParagraphs": [
-            "47"
+            {
+              "identifier": "47"
+            }
           ]
         },
         {
@@ -1202,8 +1622,12 @@
             " — Si tu veux fouiller la pièce, va au 101. Si tu observes ton reflet dans le miroir, va au 109."
           ],
           "nextParagraphs": [
-            "101",
-            "109"
+            {
+              "identifier": "101"
+            },
+            {
+              "identifier": "109"
+            }
           ]
         },
         {
@@ -1214,9 +1638,15 @@
             "Tu n’as pas le temps de te demander s’il est logique qu’un personnage puisse s’enfuir en franchissant un miroir. Il faut agir, et vite, si tu ne veux pas qu’il vous échappe à jamais ! — Si tu brises le miroir, va au 110. Si tu utilises ton Tazer, va au 119. Si tu utilises ta Bombe au poivre, va au 128."
           ],
           "nextParagraphs": [
-            "110",
-            "119",
-            "128"
+            {
+              "identifier": "110"
+            },
+            {
+              "identifier": "119"
+            },
+            {
+              "identifier": "128"
+            }
           ]
         },
         {
@@ -1230,7 +1660,9 @@
             "Bonnard quitte la pièce en claquant la porte avec une extrême violence. — Va au 104."
           ],
           "nextParagraphs": [
-            "104"
+            {
+              "identifier": "104"
+            }
           ]
         },
         {
@@ -1241,8 +1673,12 @@
             "Vous roulez à vive allure vers un large carrefour. Malédiction ! Le feu est rouge ! Qu’est-ce que tu préfères ? Risquer de finir à l’hôpital ou t’expliquer avec l’homme en gris ? — Si tu essaies de franchir le carrefour en brûlant le feu rouge, va au 103. Si tu laisses passer le véhicule avant de t’engager, va au 95."
           ],
           "nextParagraphs": [
-            "103",
-            "95"
+            {
+              "identifier": "103"
+            },
+            {
+              "identifier": "95"
+            }
           ]
         },
         {
@@ -1251,8 +1687,12 @@
             "Tu as beau t’acharner sur la sonnette, personne ne vient t’ouvrir la porte. — Si tu inspectes la porte pour rechercher un système de sécurité, va au 75. Si tu utilises ton Électropass, va au 83."
           ],
           "nextParagraphs": [
-            "75",
-            "83"
+            {
+              "identifier": "75"
+            },
+            {
+              "identifier": "83"
+            }
           ]
         },
         {
@@ -1264,8 +1704,12 @@
             " — Si tu appelles Fred, va au 106. Sinon, vous rejoignez le garage au 74."
           ],
           "nextParagraphs": [
-            "106",
-            "74"
+            {
+              "identifier": "106"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -1274,8 +1718,12 @@
             "Pour toi, cette ascension ne présentera aucune difficulté. Tu n’es pas championne de gymnastique pour rien ! En revanche, le pauvre Éric risque d’avoir toutes les peines du monde à se hisser jusqu’au toit ! — Si tu escalades la gouttière, va au 49. Si tu préfères y renoncer, retourne devant la maison pour étudier la porte d’entrée au 57."
           ],
           "nextParagraphs": [
-            "49",
-            "57"
+            {
+              "identifier": "49"
+            },
+            {
+              "identifier": "57"
+            }
           ]
         },
         {
@@ -1289,7 +1737,9 @@
             " — Tu retournes devant la porte de la maison au 57."
           ],
           "nextParagraphs": [
-            "57"
+            {
+              "identifier": "57"
+            }
           ]
         },
         {
@@ -1301,8 +1751,12 @@
             " — Si tu veux fouiller la pièce, va au 101. Si tu observes ton reflet dans le miroir, va au 109."
           ],
           "nextParagraphs": [
-            "101",
-            "109"
+            {
+              "identifier": "101"
+            },
+            {
+              "identifier": "109"
+            }
           ]
         },
         {
@@ -1312,7 +1766,9 @@
             " — Reprends ton aventure au 47."
           ],
           "nextParagraphs": [
-            "47"
+            {
+              "identifier": "47"
+            }
           ]
         },
         {
@@ -1321,8 +1777,12 @@
             "Vous appuyez de toutes vos forces sur les freins. Vos scooters zigzaguent en laissant de la gomme sur la chaussée mais vous parvenez à vous immobiliser... \nUn énorme camion croise la trajectoire que vous avez failli emprunter. Vous vous félicitez d’avoir respecté le code de la route ! Hélas ! Quand le feu passe au vert, la voiture blanche n’est plus qu’à une dizaine de mètres... Redémarrez, vite ! — Si tu te diriges vers la sortie de la ville, va au 111. Si tu roules vers le centre-ville pour rejoindre le garage, va au 120."
           ],
           "nextParagraphs": [
-            "111",
-            "120"
+            {
+              "identifier": "111"
+            },
+            {
+              "identifier": "120"
+            }
           ]
         },
         {
@@ -1331,8 +1791,12 @@
             "Bonnard quitte la pièce en claquant la porte. Tu te demandes vraiment ce que te préparent les policiers. Soudain, tu réalises qu’on t’a laissé ton téléphone mobile. — Si tu essaies de t’évader, va au 104. Si tu préfères contacter Fred, va au 112."
           ],
           "nextParagraphs": [
-            "104",
-            "112"
+            {
+              "identifier": "104"
+            },
+            {
+              "identifier": "112"
+            }
           ]
         },
         {
@@ -1349,8 +1813,14 @@
             "Robert Rollin ? Ça te dit quelque chose ? — Mimi, va au 105. Éric, va au 113."
           ],
           "nextParagraphs": [
-            "105",
-            "113"
+            {
+              "identifier": "105",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "113",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1362,8 +1832,12 @@
             " — Si tu appelles Fred, va au 106. Sinon, vous rejoignez le garage au 74."
           ],
           "nextParagraphs": [
-            "106",
-            "74"
+            {
+              "identifier": "106"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -1372,8 +1846,12 @@
             "Tu n’es pas vraiment rassuré. L’escalade, ça n’a jamais été ton truc ! Si jamais tu commets une maladresse, tu risques de faire une chute de plusieurs mètres et de te blesser. En revanche, Mimi n’aura sûrement aucun mal à se hisser sur le toit. — Si tu décides de l’escalader, va au 58. Si tu préfères y renoncer, retourne devant la maison pour étudier la porte d’entrée au 57."
           ],
           "nextParagraphs": [
-            "58",
-            "57"
+            {
+              "identifier": "58"
+            },
+            {
+              "identifier": "57"
+            }
           ]
         },
         {
@@ -1385,9 +1863,15 @@
             " — Si tu ouvres la porte de gauche, va au 50. Si tu ouvres la porte de droite, va au 126. Si tu redescends au rez-de-chaussée, va au 59."
           ],
           "nextParagraphs": [
-            "50",
-            "126",
-            "59"
+            {
+              "identifier": "50"
+            },
+            {
+              "identifier": "126"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -1396,8 +1880,12 @@
             "Tu as beau examiner attentivement chaque recoin de la pièce sous le faisceau de ta lampe, tu ne découvres aucun indice important. Il est impossible que celui qui a fermé la porte ait pu sortir d’ici. Le mystère s’épaissit... — Si tu regardes ton reflet dans le miroir, va au 109. Si tu préfères quitter la pièce, va au 118."
           ],
           "nextParagraphs": [
-            "109",
-            "118"
+            {
+              "identifier": "109"
+            },
+            {
+              "identifier": "118"
+            }
           ]
         },
         {
@@ -1406,7 +1894,9 @@
             "Tu dégaines ta bombe, vises l’inconnu et appuies sur le bouton du pulvérisateur. Un nuage de gaz toxique enveloppe l’homme en gris. Il est aussitôt victime d’une effrayante quinte de toux. Soudain, incapable de se maintenir debout, il bascule vers le miroir où il disparaît comme par magie. Hélas ! Vous ne récupér rerez jamais le livre de M. Lépine... Votre mission est un échec. Ne comptez pas sur M. Georges pour faire exception à la règle. Votre carrière au Phœnix s’achève ici... — Reprends ton aventure au 47."
           ],
           "nextParagraphs": [
-            "47"
+            {
+              "identifier": "47"
+            }
           ]
         },
         {
@@ -1415,7 +1905,9 @@
             "Au moment où vous dépassez le feu rouge, un puissant coup de klaxon retentit. Tu jettes un coup d’œil sur ta gauche et aperçois un énorme camion qui se dirige vers vous à toute allure. Tu n’as pas le temps d’effectuer la moindre manœuvre... Le véhicule vous percute de plein fouet. Vos scooters sont littéralement réduits en pièces et vous êtes éjectés sur le bord de la route, vivants, par miracle. Mais vous n’êtes pas indemnes, loin s’en faut. Dieu sait combien de fractures vous avez bien pu récolter ! Incapables de faire un geste, vous assistez impuissants à la fin de votre carrière au sein du Phoenix : la voiture blanche s’arrête près de vous, l’homme vêtu de gris en descend calmement puis récupère son livre parmi les débris de vos véhicules. Votre mission s’achève ici. — Reprends ton aventure au 88."
           ],
           "nextParagraphs": [
-            "88"
+            {
+              "identifier": "88"
+            }
           ]
         },
         {
@@ -1425,8 +1917,14 @@
             "« Eh bien bravo ! font en chœur les policiers. Tenter de s’évader, c’est avouer sa culpabilité ! Allez, hop ! En prison ! Vous aurez tout le temps de réfléchir ! » Les deux hommes te conduisent sans ménagement jusqu’à une minuscule cellule dans les sous-sols du commissariat. Cette fois, ton cas semble vraiment désespéré... — Mimi, va au 121. Éric, va au 130."
           ],
           "nextParagraphs": [
-            "121",
-            "130"
+            {
+              "identifier": "121",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "130",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1438,7 +1936,9 @@
             "Sur ces mots, Fred quitte le garage, vous laissant seuls avec votre mystérieuse énigme... — Va au 122."
           ],
           "nextParagraphs": [
-            "122"
+            {
+              "identifier": "122"
+            }
           ]
         },
         {
@@ -1451,8 +1951,12 @@
             " — Si oui, va au 114. Sinon, va au 123."
           ],
           "nextParagraphs": [
-            "114",
-            "123"
+            {
+              "identifier": "114"
+            },
+            {
+              "identifier": "123"
+            }
           ]
         },
         {
@@ -1464,10 +1968,18 @@
             " — Si tu ouvres la porte de gauche, va au 116. Si tu joues les shérifs en franchissant les portes saloon, va au 125. Si tu empruntes l’escalier, va au 76. Si tu sors de la maison pour chercher un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "116",
-            "125",
-            "76",
-            "48"
+            {
+              "identifier": "116"
+            },
+            {
+              "identifier": "125"
+            },
+            {
+              "identifier": "76"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1479,9 +1991,15 @@
             " — Si tu ouvres la porte de gauche, va au 50. Si tu ouvres la porte de droite, va au 126. Si tu redescends au rez-de-chaussée, va au 59."
           ],
           "nextParagraphs": [
-            "50",
-            "126",
-            "59"
+            {
+              "identifier": "50"
+            },
+            {
+              "identifier": "126"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -1492,8 +2010,12 @@
             "Tu contemples le reflet dans la glace : ils ne sont pas très beaux à voir ces deux agents du Phœnix ! L’anxiété et la fatigue se lisent sur vos visages. Tout à coup, un personnage inconnu apparaît à vos côtés dans le miroir : c’est un petit homme vêtu d’un horrible costume et portant un chapeau. Il tient un livre à reliure de cuir sous le bras. Tu te retournes mais tu constates que vous êtes seuls dans la pièce ! En regardant à nouveau le miroir, tu aperçois l’homme en gris qui traverse la surface de verre et surgit en chair et en os dans la pièce ! — Si tu fuis, va au 127. Si tu essaies de neutraliser l’inconnu, va au 51."
           ],
           "nextParagraphs": [
-            "127",
-            "51"
+            {
+              "identifier": "127"
+            },
+            {
+              "identifier": "51"
+            }
           ]
         },
         {
@@ -1502,8 +2024,12 @@
             "Avant que l’homme n’ait réussi à atteindre le miroir, tu pulvérises la glace d’un violent coup de pied. Toute retraite coupée, l’inconnu sort de sa poche un revolver de forme étrange qu’il brandit dans votre direction. De toute évidence, il est prêt à tout pour ne pas vous laisser prendre son livre... — Si tu utilises ton Tazer, va au 52. Si tu utilises ta Bombe au poivre, va au 72."
           ],
           "nextParagraphs": [
-            "52",
-            "72"
+            {
+              "identifier": "52"
+            },
+            {
+              "identifier": "72"
+            }
           ]
         },
         {
@@ -1515,7 +2041,9 @@
             " — Reprends ton aventure au 88."
           ],
           "nextParagraphs": [
-            "88"
+            {
+              "identifier": "88"
+            }
           ]
         },
         {
@@ -1531,8 +2059,14 @@
             "Tu aimerais bien le croire, mais qu’est-ce qu’il va bien pouvoir inventer cette fois ? — Mimi, va au 54. Éric, va au 63."
           ],
           "nextParagraphs": [
-            "54",
-            "63"
+            {
+              "identifier": "54",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "63",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1544,7 +2078,9 @@
             "Fred quitte le garage, vous laissant seuls avec votre mystérieuse énigme... — Va au 122."
           ],
           "nextParagraphs": [
-            "122"
+            {
+              "identifier": "122"
+            }
           ]
         },
         {
@@ -1554,7 +2090,9 @@
             " — Va au 150."
           ],
           "nextParagraphs": [
-            "150"
+            {
+              "identifier": "150"
+            }
           ]
         },
         {
@@ -1564,8 +2102,12 @@
             "« On devrait faire attention, chuchote-t-il. Nous ne savons pas qui habite cette maison, mais je crois qu’il s’agit d’un espion ou quelque chose dans ce genre... Nous n’avons aucune idée de ce que nous allons trouver ici... » — Si tu examines la porte d’entrée, va au 57. Si tu fais le tour de la maison pour trouver un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "57",
-            "48"
+            {
+              "identifier": "57"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1575,9 +2117,15 @@
             " — Si tu joues les shérifs en franchissant les portes saloon, va au 125. Si tu empruntes l’escalier, va au 76. Si tu sors de la maison pour chercher un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "125",
-            "76",
-            "48"
+            {
+              "identifier": "125"
+            },
+            {
+              "identifier": "76"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1586,8 +2134,14 @@
             "Comme c’est étrange ! Il n’y a pas le moindre meuble... Sur les murs sales, tu distingues des traces claires laissées par des tableaux aujourd’hui disparus et des câbles électriques qui pendent du plafond. Il faut vraiment avoir le moral pour habiter un tel pavillon. Soudain, alors que tu balaies la pièce du faisceau de ta lampe, tu tressailles de surprise : un objet que tu n’avais pas remarqué trône au centre de \nla pièce : il s’agit d’un miroir aussi haut que toi posé sur une sorte de chevalet. Décidément, l’occupant de cette maison a de bien curieuses habitudes... Il a réservé une pièce entière pour pouvoir s’admirer en paix ! — Mimi, va au 85. Éric, va au 93."
           ],
           "nextParagraphs": [
-            "85",
-            "93"
+            {
+              "identifier": "85",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "93",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1596,7 +2150,9 @@
             "Quelque chose te dit que la clef de l’énigme se trouve dans la pièce que tu viens de quitter. Prenant ton courage à deux mains, tu rebrousses chemin et te retrouves nez à nez avec ton propre reflet dans le miroir. — Va au 109."
           ],
           "nextParagraphs": [
-            "109"
+            {
+              "identifier": "109"
+            }
           ]
         },
         {
@@ -1605,7 +2161,9 @@
             "C’est lui ou vous ! Le moment est venu de vous défendre jusqu’à votre dernier souffle ! Pas de quartier ! — Va au 94."
           ],
           "nextParagraphs": [
-            "94"
+            {
+              "identifier": "94"
+            }
           ]
         },
         {
@@ -1614,8 +2172,12 @@
             "En fonçant vers le centre-ville, le trafic se fait plus dense. Bientôt, vous vous retrouvez complètement coincés dans un embouteillage. L’espace entre les voitures est si étroit que vous vous demandez si vous serez capables de vous y glisser. Dans ton rétroviseur, tu aperçois l’homme en gris qui, ayant quitté son véhicule, court à toute allure dans votre direction !  — Si tu te faufiles à vive allure entre les voitures à l’arrêt, va au 129. Si tu abandonnes ton scooter pour rejoindre le garage en courant, va au 53."
           ],
           "nextParagraphs": [
-            "129",
-            "53"
+            {
+              "identifier": "129"
+            },
+            {
+              "identifier": "53"
+            }
           ]
         },
         {
@@ -1628,7 +2190,9 @@
             " — Reprends ton enquête au 80."
           ],
           "nextParagraphs": [
-            "80"
+            {
+              "identifier": "80"
+            }
           ]
         },
         {
@@ -1643,11 +2207,21 @@
             "Ces lignes mystérieuses ont probablement une importance capitale... — Note ce code puis consulte l’ordinateur p. 99 et choisis un nom ou un lieu figurant sur ta fiche d’enquête."
           ],
           "nextParagraphs": [
-            "47",
-            "46",
-            "131",
-            "134",
-            "132"
+            {
+              "identifier": "47"
+            },
+            {
+              "identifier": "46"
+            },
+            {
+              "identifier": "131"
+            },
+            {
+              "identifier": "134"
+            },
+            {
+              "identifier": "132"
+            }
           ]
         },
         {
@@ -1657,7 +2231,9 @@
             " — Vous regagnez le garage. Va au 74."
           ],
           "nextParagraphs": [
-            "74"
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -1668,8 +2244,12 @@
             " — Si tu examines la porte d’entrée, va au 57. Si tu fais le tour de la maison pour trouver un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "57",
-            "48"
+            {
+              "identifier": "57"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1678,9 +2258,15 @@
             "Tu franchis la porte dont les deux battants se referment derrière toi en grinçant bruyamment. Tu te trouves dans une cuisine. À ta grande surprise, tu ne découvres ni chaise, ni four, ni réfrigérateur. Tu examines rapidement les placards sans dénicher la \nmoindre victuaille. C’est peut-être le seul moyen qu’a trouvé l’occupant de cette maison pour parvenir à suivre un régime amaigrissant ! — Si tu ouvres la porte de gauche, va au 116. Si tu empruntes l’escalier, va au 76. Si tu sors de la maison pour chercher un autre accès, va au 48."
           ],
           "nextParagraphs": [
-            "116",
-            "76",
-            "48"
+            {
+              "identifier": "116"
+            },
+            {
+              "identifier": "76"
+            },
+            {
+              "identifier": "48"
+            }
           ]
         },
         {
@@ -1689,8 +2275,12 @@
             "Tu pénètres dans une salle de bains. En observant la tablette fixée devant le miroir au-dessus du lavabo, tu remarques qu’aucun objet n’y a été entreposé : ni savon, ni brosse à dents, ni dentifrice, ni parfum, rien ! Ça en dit long sur la propreté du locataire de cette maison ! Beurk ! Tu rejoins le couloir. — Si tu ouvres la porte de gauche, va au 50. Si tu retournes au rez-de-chaussée, va au 59."
           ],
           "nextParagraphs": [
-            "50",
-            "59"
+            {
+              "identifier": "50"
+            },
+            {
+              "identifier": "59"
+            }
           ]
         },
         {
@@ -1700,7 +2290,9 @@
             " — Un peu de courage, que diable ! Reprends ton aventure au 47."
           ],
           "nextParagraphs": [
-            "47"
+            {
+              "identifier": "47"
+            }
           ]
         },
         {
@@ -1710,7 +2302,9 @@
             " — Va au 102."
           ],
           "nextParagraphs": [
-            "102"
+            {
+              "identifier": "102"
+            }
           ]
         },
         {
@@ -1720,7 +2314,9 @@
             " — Recommence ton aventure au 88."
           ],
           "nextParagraphs": [
-            "88"
+            {
+              "identifier": "88"
+            }
           ]
         },
         {
@@ -1732,7 +2328,9 @@
             " — Reprends ton enquête au 80."
           ],
           "nextParagraphs": [
-            "80"
+            {
+              "identifier": "80"
+            }
           ]
         },
         {
@@ -1743,8 +2341,12 @@
             " — Si tu insistes, va au 55. Sinon, vous rejoignez le garage au 74."
           ],
           "nextParagraphs": [
-            "55",
-            "74"
+            {
+              "identifier": "55"
+            },
+            {
+              "identifier": "74"
+            }
           ]
         },
         {
@@ -1761,8 +2363,12 @@
             " — Si tu demandes : « Où avez-vous trouvé le livre que vous avez vendu à M. Lépine ? », va au 56 ; « Quelle valeur avait ce livre ? », va au 65."
           ],
           "nextParagraphs": [
-            "56",
-            "65"
+            {
+              "identifier": "56"
+            },
+            {
+              "identifier": "65"
+            }
           ]
         },
         {
@@ -1778,7 +2384,9 @@
             "Choisis un nom de personne ou de lieu sur ta Fiche d’enquête et cherche-le dans la liste alphabétique ci-dessous. Ensuite, rends-toi au numéro indiqué dans l’adresse."
           ],
           "nextParagraphs": [
-            "1"
+            {
+              "identifier": "1"
+            }
           ]
         }
       ]
@@ -1800,8 +2408,14 @@
             " — Mimi, va au 138. Éric, va au 142."
           ],
           "nextParagraphs": [
-            "138",
-            "142"
+            {
+              "identifier": "138",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "142",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1812,7 +2426,9 @@
             " — Va au 143."
           ],
           "nextParagraphs": [
-            "143"
+            {
+              "identifier": "143"
+            }
           ]
         },
         {
@@ -1823,8 +2439,14 @@
             " — Mimi, va au 140. Éric, va au 148."
           ],
           "nextParagraphs": [
-            "140",
-            "148"
+            {
+              "identifier": "140",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "148",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1836,7 +2458,9 @@
             " — Va au 150."
           ],
           "nextParagraphs": [
-            "150"
+            {
+              "identifier": "150"
+            }
           ]
         },
         {
@@ -1847,7 +2471,9 @@
             " — Va au 144."
           ],
           "nextParagraphs": [
-            "144"
+            {
+              "identifier": "144"
+            }
           ]
         },
         {
@@ -1858,7 +2484,9 @@
             " — Va au 143."
           ],
           "nextParagraphs": [
-            "143"
+            {
+              "identifier": "143"
+            }
           ]
         },
         {
@@ -1869,7 +2497,9 @@
             " — Va au 146."
           ],
           "nextParagraphs": [
-            "146"
+            {
+              "identifier": "146"
+            }
           ]
         },
         {
@@ -1891,7 +2521,9 @@
             " — Va au 145."
           ],
           "nextParagraphs": [
-            "145"
+            {
+              "identifier": "145"
+            }
           ]
         },
         {
@@ -1901,7 +2533,9 @@
             "« De l’autre côté du miroir ? C’est dingue ! Tu crois que c’est un hasard ? Si tous les contes pour enfants deviennent réels, on est pas sorti de l’auberge ! Imagine que le grand méchant loup vienne frapper à ta porte ! » — Va au 144."
           ],
           "nextParagraphs": [
-            "144"
+            {
+              "identifier": "144"
+            }
           ]
         },
         {
@@ -1913,9 +2547,15 @@
             " — Chaque fois que tu voudras lire le poème au cours de ton aventure, note le paragraphe où tu te trouves et va au 141. Une fois ta lecture achevée, retourne au numéro dont tu venais pour poursuivre ton enquête. Si tu montres le Livre de Lépine à Mme Laforge, va au 147. Si tu lui parles de Charles Lutwidge Dodgson, va au 136."
           ],
           "nextParagraphs": [
-            "141",
-            "147",
-            "136"
+            {
+              "identifier": "141"
+            },
+            {
+              "identifier": "147"
+            },
+            {
+              "identifier": "136"
+            }
           ]
         },
         {
@@ -1926,7 +2566,9 @@
             " — Va au 141."
           ],
           "nextParagraphs": [
-            "141"
+            {
+              "identifier": "141"
+            }
           ]
         },
         {
@@ -1938,8 +2580,14 @@
             " — Mimi, va au 135. Éric, va au 139."
           ],
           "nextParagraphs": [
-            "135",
-            "139"
+            {
+              "identifier": "135",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "139",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1956,8 +2604,12 @@
             " — Si oui, va au 137. Sinon, va au 149."
           ],
           "nextParagraphs": [
-            "137",
-            "149"
+            {
+              "identifier": "137"
+            },
+            {
+              "identifier": "149"
+            }
           ]
         },
         {
@@ -1970,8 +2622,14 @@
             " — Mimi, va au 140. Éric, va au 148."
           ],
           "nextParagraphs": [
-            "140",
-            "148"
+            {
+              "identifier": "140",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "148",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -1981,7 +2639,9 @@
             "« Je crois que je commence à comprendre, chuchote-t-elle. Carrol est réellement allé de l’autre côté et son \nroman est un témoignage ! Comme il savait que personne ne le croirait, il a transformé son récit en conte pour enfants ! » — Va au 146."
           ],
           "nextParagraphs": [
-            "146"
+            {
+              "identifier": "146"
+            }
           ]
         },
         {
@@ -1992,7 +2652,9 @@
             " — Va au 74."
           ],
           "nextParagraphs": [
-            "74"
+            {
+              "identifier": "74"
+            }
           ]
         }
       ]
@@ -2009,8 +2671,14 @@
             " — Mimi, va au 154. Éric, va au 158."
           ],
           "nextParagraphs": [
-            "154",
-            "158"
+            {
+              "identifier": "154",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "158",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -2019,9 +2687,15 @@
             "Tu passes ta main à la surface du miroir. Manifestement, sa consistance n’a pas changé. Tu as autant de chances de traverser cette glace que de passer à travers un mur de briques. Si tu ne veux pas te faire attraper par Mme Jacquemin, tu ferais bien de réfléchir, et vite ! Il faut trouver un moyen de quitter cette cave, et l’escalier ne semble pas très indiqué pour le moment ! — Si tu prends ton élan pour te jeter dans le miroir, va au 155. Si tu utilises la manette, va au 159. Si tu attends de pied ferme qu’Imogène vienne vous chercher, va au 163."
           ],
           "nextParagraphs": [
-            "155",
-            "159",
-            "163"
+            {
+              "identifier": "155"
+            },
+            {
+              "identifier": "159"
+            },
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2032,9 +2706,15 @@
             " — Si tu pousses la manette sur la gauche, va au 160. Si tu la pousses sur la droite, va au 164. Si tu préfères attendre de pied ferme qu’Imogène vienne vous chercher, va au 163."
           ],
           "nextParagraphs": [
-            "160",
-            "164",
-            "163"
+            {
+              "identifier": "160"
+            },
+            {
+              "identifier": "164"
+            },
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2043,7 +2723,9 @@
             "Tu pousses la manette sur la droite et tu entends un craquement sinistre. Aussitôt, les voyants du miroir s’éteignent et le léger grondement s’interrompt. Apparemment, tu as éteint le dispositif. — Va au 163."
           ],
           "nextParagraphs": [
-            "163"
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2056,7 +2738,9 @@
             " — Va au 162."
           ],
           "nextParagraphs": [
-            "162"
+            {
+              "identifier": "162"
+            }
           ]
         },
         {
@@ -2065,7 +2749,9 @@
             "Tu recules de quelques pas et t’élances vers le miroir. Au moment où tu le percutes, ce qui devait arriver se produit : il explose en mille morceaux et tu te retrouves par terre, complètement sonné et couvert de coupures. Tu viens de détruire ton unique moyen de passer de l’autre côté... — Va au 163."
           ],
           "nextParagraphs": [
-            "163"
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2077,9 +2763,15 @@
             " — Si tu pousses la manette sur la gauche, va au 160. Si tu la pousses sur la droite, va au 164. Si tu préfères attendre de pied ferme qu’Imogène vienne vous chercher, va au 163."
           ],
           "nextParagraphs": [
-            "160",
-            "164",
-            "163"
+            {
+              "identifier": "160"
+            },
+            {
+              "identifier": "164"
+            },
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2089,8 +2781,12 @@
             " — Si tu pousses la manette sur la gauche, va au 161. Si tu la pousses sur la droite, va au 165."
           ],
           "nextParagraphs": [
-            "161",
-            "165"
+            {
+              "identifier": "161"
+            },
+            {
+              "identifier": "165"
+            }
           ]
         },
         {
@@ -2104,7 +2800,9 @@
             " — Va au 162."
           ],
           "nextParagraphs": [
-            "162"
+            {
+              "identifier": "162"
+            }
           ]
         },
         {
@@ -2114,8 +2812,14 @@
             " — Mimi, va au 152. Éric, va au 156."
           ],
           "nextParagraphs": [
-            "152",
-            "156"
+            {
+              "identifier": "152",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "156",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -2126,9 +2830,15 @@
             "Aïe, aïe, aïe ! Ça va barder ! — Si tu pousses à nouveau la manette sur la droite, va au 153. Si tu la pousses sur la gauche, va au 157. Si tu préfères attendre de pied ferme qu’Imogène vienne vous chercher, va au 163."
           ],
           "nextParagraphs": [
-            "153",
-            "157",
-            "163"
+            {
+              "identifier": "153"
+            },
+            {
+              "identifier": "157"
+            },
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2137,7 +2847,9 @@
             "Tu pousses la manette sur la droite et tu entends un craquement sinistre. Aussitôt, les voyants du miroir s’éteignent et le léger grondement s’interrompt. Apparemment, tu as éteint le dispositif. — Va au 163."
           ],
           "nextParagraphs": [
-            "163"
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2148,9 +2860,15 @@
             " — Si tu essaies de pénétrer dans le miroir, va au 151. Si tu utilises la manette, va au 159. Si tu attends de pied ferme qu’Imogène vienne vous chercher, va au 163."
           ],
           "nextParagraphs": [
-            "151",
-            "159",
-            "163"
+            {
+              "identifier": "151"
+            },
+            {
+              "identifier": "159"
+            },
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2162,7 +2880,9 @@
             " — Ta mission a échoué. Reprends ton enquête au 150."
           ],
           "nextParagraphs": [
-            "150"
+            {
+              "identifier": "150"
+            }
           ]
         },
         {
@@ -2171,7 +2891,9 @@
             "Tu pousses la manette sur la droite et tu entends un craquement sinistre. Aussitôt, les voyants du miroir s’éteignent et le léger grondement s’interrompt. Apparemment, tu as éteint le dispositif. — Va au 163."
           ],
           "nextParagraphs": [
-            "163"
+            {
+              "identifier": "163"
+            }
           ]
         },
         {
@@ -2186,7 +2908,9 @@
             "Qu’allez-vous choisir ? Le fusil d’Imogène ou le monde du miroir et ses reflets agressifs ? Tout à coup, vous entendez une détonation derrière vous ! Mme Jacquemin vous tire dessus : n’ayant plus le choix, vous bondissez dans le miroir... — Va au 166."
           ],
           "nextParagraphs": [
-            "166"
+            {
+              "identifier": "166"
+            }
           ]
         }
       ]
@@ -2203,8 +2927,12 @@
             "Puis, n’écoutant que leur courage, les créatures s’enfuient par l’escalier en hurlant des « Alerte ! », les bras levés vers le ciel. Nul doute que vous n’allez pas tarder à avoir des ennuis ! — Si tu franchis à nouveau le miroir pour rejoindre le monde réel, va au 167. Si tu inspectes la pièce, va au 174."
           ],
           "nextParagraphs": [
-            "167",
-            "174"
+            {
+              "identifier": "167"
+            },
+            {
+              "identifier": "174"
+            }
           ]
         },
         {
@@ -2213,8 +2941,12 @@
             "La surface du miroir est aussi dure que la pierre... La porte de l’autre monde s’est refermée ! Il va falloir renouveler la manœuvre en utilisant la manette ! Lorsque tu l’empoignes, tu réalises avec effroi qu’elle est faite d’une sorte de matière plastique. Rien à voir avec le cuivre utilisé par Rollin pour fabriquer son appareil ! Cet engin est une pâle copie ! Vous n’avez aucune chance de regagner votre monde grâce à lui !  — Si tu inspectes la pièce, va au 174. Si tu empruntes l’escalier menant au niveau supérieur, va au 178."
           ],
           "nextParagraphs": [
-            "174",
-            "178"
+            {
+              "identifier": "174"
+            },
+            {
+              "identifier": "178"
+            }
           ]
         },
         {
@@ -2225,8 +2957,12 @@
             " — Si tu demandes : « Comment faites-vous pour calquer aussi rapidement les gestes de la personne dont vous fabriquez le reflet ? », va au 172 ; « Comment sortir de ce bâtiment ? », va au 176."
           ],
           "nextParagraphs": [
-            "172",
-            "176"
+            {
+              "identifier": "172"
+            },
+            {
+              "identifier": "176"
+            }
           ]
         },
         {
@@ -2237,8 +2973,12 @@
             " — Si tu franchis à nouveau le miroir pour rejoindre le monde réel, va au 167. Si tu empruntes l’escalier menant à l’étage supérieur, va au 178."
           ],
           "nextParagraphs": [
-            "167",
-            "178"
+            {
+              "identifier": "167"
+            },
+            {
+              "identifier": "178"
+            }
           ]
         },
         {
@@ -2255,7 +2995,9 @@
             " — Je reproduis fidèlement les mouvements de la personne se trouvant de l’autre côté ! Je lui fabrique un reflet, quoi ! Vous croyez que ça se fait tout seul, vous ? C’est un dur boulot, croyez-moi ! » L’homme détache les agrafes situées à l’arrière de sa tête puis ôte son masque, dévoilant un visage d’une laideur indescriptible. — Va au 175."
           ],
           "nextParagraphs": [
-            "175"
+            {
+              "identifier": "175"
+            }
           ]
         },
         {
@@ -2264,8 +3006,12 @@
             "Un peu inquiets, vous avancez dans le couloir en essayant d’atténuer le vacarme produit par vos semelles sur le sol de métal. Vous croisez d’autres couloirs absolument identiques et passez devant des portes numérotées que rien ne permet de distinguer les unes des autres. De temps à autre, vous entendez des bruits de bottes qui tantôt se rapprochent, tantôt s’éloignent. Au bout d’une demi-heure, vous réalisez que vous êtes complètement perdus... — Si tu ouvres une porte au hasard, va au 170. Si tu continues à chercher la sortie malgré les inquiétants bruits de bottes, va au 179."
           ],
           "nextParagraphs": [
-            "170",
-            "179"
+            {
+              "identifier": "170"
+            },
+            {
+              "identifier": "179"
+            }
           ]
         },
         {
@@ -2276,8 +3022,12 @@
             " — Si tu lui demandes : « Connaissez-vous un certain Colonel ? », va au 168 ; « Comment sortir de ce bâtiment ? », va au 176."
           ],
           "nextParagraphs": [
-            "168",
-            "176"
+            {
+              "identifier": "168"
+            },
+            {
+              "identifier": "176"
+            }
           ]
         },
         {
@@ -2288,8 +3038,12 @@
             "Si tu n’avais pas la gorge nouée, tu pourrais la rassurer... — Si tu franchis à nouveau le miroir pour rejoindre le monde réel, va au 167. Si tu empruntes l’escalier menant à l’étage supérieur, va au 178."
           ],
           "nextParagraphs": [
-            "167",
-            "178"
+            {
+              "identifier": "167"
+            },
+            {
+              "identifier": "178"
+            }
           ]
         },
         {
@@ -2298,8 +3052,14 @@
             "En examinant la pièce, vous constatez que tout est factice : les livres sont constitués de pages blanches, les malles sont des blocs de bois peint et les murs sont en carton-pâte ! — Mimi, va au 169. Éric, va au 173."
           ],
           "nextParagraphs": [
-            "169",
-            "173"
+            {
+              "identifier": "169",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "173",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -2310,9 +3070,15 @@
             " — Nous avons quelques questions à vous poser... » — Si tu demandes : « Connaissez-vous un certain Colonel ? », va au 168 ; « Comment faites-vous pour calquer aussi rapidement les gestes de la personne dont vous fabriquez le reflet ? », va au 172 ; « Comment sortir de ce bâtiment ? », va au 176."
           ],
           "nextParagraphs": [
-            "168",
-            "172",
-            "176"
+            {
+              "identifier": "168"
+            },
+            {
+              "identifier": "172"
+            },
+            {
+              "identifier": "176"
+            }
           ]
         },
         {
@@ -2323,9 +3089,15 @@
             "Tu demandes poliment à l’homme de recommencer lentement et tu en profites pour noter ses indications... — Si tu suis ces indications, va au 180. Si tu demandes : « Connaissez-vous un certain Colonel ? », va au 168 ; « Comment faites-vous pour calquer aussi rapidement les gestes de la personne dont vous jouez le reflet ? », va au 172."
           ],
           "nextParagraphs": [
-            "180",
-            "168",
-            "172"
+            {
+              "identifier": "180"
+            },
+            {
+              "identifier": "168"
+            },
+            {
+              "identifier": "172"
+            }
           ]
         },
         {
@@ -2336,8 +3108,12 @@
             " — Si tu ouvres une porte au hasard, va au 170. Si tu cherches la sortie de ce labyrinthe, va au 171."
           ],
           "nextParagraphs": [
-            "170",
-            "171"
+            {
+              "identifier": "170"
+            },
+            {
+              "identifier": "171"
+            }
           ]
         },
         {
@@ -2346,8 +3122,14 @@
             "En haut de l’escalier, derrière une porte, vous découvrez un couloir aux parois et au sol de métal gris. De part et d’autre, vous remarquez d’innombrables portes fermées. Au loin, vous percevez des bruits de bottes. — Mimi, va au 177. Éric, va au 181."
           ],
           "nextParagraphs": [
-            "177",
-            "181"
+            {
+              "identifier": "177",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "181",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -2358,7 +3140,9 @@
             "Les quatre policiers s’emparent de vous avec facilité et vous dépouillent de votre équipement. Ils vous passent des cagoules opaques sur le visage. Vous ne reverrez jamais la lumière du jour. Il n’existe qu’une \npeine de prison dans le monde du miroir : la réclusion à vie ! — Reprends ton aventure au 178."
           ],
           "nextParagraphs": [
-            "178"
+            {
+              "identifier": "178"
+            }
           ]
         },
         {
@@ -2371,7 +3155,9 @@
             " — Va au 182."
           ],
           "nextParagraphs": [
-            "182"
+            {
+              "identifier": "182"
+            }
           ]
         },
         {
@@ -2382,8 +3168,12 @@
             " — Si tu ouvres une porte au hasard, va au 170. Si tu cherches la sortie de ce labyrinthe, va au 171."
           ],
           "nextParagraphs": [
-            "170",
-            "171"
+            {
+              "identifier": "170"
+            },
+            {
+              "identifier": "171"
+            }
           ]
         }
       ]
@@ -2400,9 +3190,15 @@
             " — Si tu entres dans le magasin, va au 187. Si tu suis la direction du panneau, va au 197. Si tu interroges un passant, va au 192."
           ],
           "nextParagraphs": [
-            "187",
-            "197",
-            "192"
+            {
+              "identifier": "187"
+            },
+            {
+              "identifier": "197"
+            },
+            {
+              "identifier": "192"
+            }
           ]
         },
         {
@@ -2411,7 +3207,9 @@
             "Quelle poisse ! Tu as manqué un indice essentiel au début de ton enquête ! Tu n’as plus aucune chance de déjouer le complot de l’homme en gris... Tu vas finir tes jours prisonnier de cet univers cauchemardesque. Avec un peu de chance et beaucoup d’entraînement, tu pourras peut-être trouver un emploi à la Manufacture royale des reflets... — Reprends ton enquête au 27. Que de chemin parcouru pour rien !"
           ],
           "nextParagraphs": [
-            "27"
+            {
+              "identifier": "27"
+            }
           ]
         },
         {
@@ -2423,9 +3221,15 @@
             " — Si tu demandes : « Qu’est-ce qu’un oiseau Jubjub ? », va au 189 ; « À quoi ressemble un Bandersnatch ? », va au 194. Si tu poursuis ton chemin, va au 199."
           ],
           "nextParagraphs": [
-            "189",
-            "194",
-            "199"
+            {
+              "identifier": "189"
+            },
+            {
+              "identifier": "194"
+            },
+            {
+              "identifier": "199"
+            }
           ]
         },
         {
@@ -2434,8 +3238,14 @@
             "Vous faites irruption dans un appartement spacieux et richement décoré. Soudain, une vieille connaissance, qui s’était cachée derrière la porte, bondit sur vous : c’est l’homme en gris ! — Mimi, va au 195. Éric, va au 200."
           ],
           "nextParagraphs": [
-            "195",
-            "200"
+            {
+              "identifier": "195",
+              "character": "Mimi Merlin"
+            },
+            {
+              "identifier": "200",
+              "character": "Eric Brian"
+            }
           ]
         },
         {
@@ -2444,7 +3254,9 @@
             "Au prix de multiples contorsions, tu parviens à t’emparer de ta bombe au poivre. Tu la diriges en aveugle vers ton adversaire et appuies sur le bouton du pulvérisateur. L’homme en gris te lâche et s’écarte en hurlant de douleur. Hélas ! Tu as toi aussi été touchée. Totalement aveuglée, tu prends la fuite en courant au hasard dans l’appartement. Dans la panique qui s’ensuit, tu entends des coups de feu et des cris. Tu ressens une vive douleur dans le dos et tu perds connaissance. — Tu as perdu la vie en service commandé. Le Phœnix se souviendra longtemps de ton sacrifice. Reprends ton enquête au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2455,8 +3267,12 @@
             " — Si tu possèdes l’Étiquette de la veste, va au 202. Sinon, va au 183."
           ],
           "nextParagraphs": [
-            "202",
-            "183"
+            {
+              "identifier": "202"
+            },
+            {
+              "identifier": "183"
+            }
           ]
         },
         {
@@ -2471,9 +3287,15 @@
             " — Si tu demandes : « Qui est représenté sur ce portrait en forme de coeur ? », va au 193. Si tu souhaites interrompre cette discussion, tu peux entrer dans le magasin au 187 ou suivre la direction indiquée par le panneau au 197."
           ],
           "nextParagraphs": [
-            "193",
-            "187",
-            "197"
+            {
+              "identifier": "193"
+            },
+            {
+              "identifier": "187"
+            },
+            {
+              "identifier": "197"
+            }
           ]
         },
         {
@@ -2483,9 +3305,15 @@
             " — Si tu demandes : « Qu’est-ce qu’un Jabberwock ? », va au 184 ; « À quoi ressemble un Bandersnatch ? », va au 194. Si tu poursuis ton chemin, va au 199."
           ],
           "nextParagraphs": [
-            "184",
-            "194",
-            "199"
+            {
+              "identifier": "184"
+            },
+            {
+              "identifier": "194"
+            },
+            {
+              "identifier": "199"
+            }
           ]
         },
         {
@@ -2494,7 +3322,9 @@
             "Vous percevez à nouveau des bruits furtifs... Soudain, des détonations retentissent et des éclats de bois volent dans les airs. On vous tire dessus à travers la porte ! Soudain, tu ressens une douleur à la poitrine : une balle vient de t’atteindre ! Tu as été touché ! Tu sombres dans l’inconscience... — Tu as perdu la vie en service commandé. Reprends ton enquête au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2510,8 +3340,12 @@
             " — Ajoute le Laissez-passer à ton inventaire. Si tu suis la direction du panneau, va au 197. Si tu interroges un passant, va au 192."
           ],
           "nextParagraphs": [
-            "197",
-            "192"
+            {
+              "identifier": "197"
+            },
+            {
+              "identifier": "192"
+            }
           ]
         },
         {
@@ -2525,8 +3359,12 @@
             " — Si tu demandes : « Qu’est-ce que c’est que ce brassard ? », va au 188 ; « Qui est représenté sur ce portrait en forme de coeur ? », va au 193."
           ],
           "nextParagraphs": [
-            "188",
-            "193"
+            {
+              "identifier": "188"
+            },
+            {
+              "identifier": "193"
+            }
           ]
         },
         {
@@ -2538,9 +3376,15 @@
             " — Si tu demandes : « Qu’est-ce que c’est que ce brassard ? », va au 188. Si tu souhaites interrompre cette discussion, tu peux entrer dans le magasin au 187 ou suivre la direction indiquée par le panneau au 197."
           ],
           "nextParagraphs": [
-            "188",
-            "187",
-            "197"
+            {
+              "identifier": "188"
+            },
+            {
+              "identifier": "187"
+            },
+            {
+              "identifier": "197"
+            }
           ]
         },
         {
@@ -2552,9 +3396,15 @@
             " — Si tu demandes : « Qu’est-ce qu’un Jabberwock ? », va au 184 ; « Qu’est-ce qu’un oiseau Jubjub ? », va au 189 ; Si tu poursuis ton chemin, va au 199."
           ],
           "nextParagraphs": [
-            "184",
-            "189",
-            "199"
+            {
+              "identifier": "184"
+            },
+            {
+              "identifier": "189"
+            },
+            {
+              "identifier": "199"
+            }
           ]
         },
         {
@@ -2565,9 +3415,15 @@
             "Le regard d’Éric s’assombrit. Il te fixe, l’air profondément déterminé. Un agent du Phœnix ne se rend pas ! — Si essaies de dégainer ton Tazer, va au 205. Si tu essaies de sortir ta Bombe au poivre, va au 186. Si tu mords ton ennemi, va au 191."
           ],
           "nextParagraphs": [
-            "205",
-            "186",
-            "191"
+            {
+              "identifier": "205"
+            },
+            {
+              "identifier": "186"
+            },
+            {
+              "identifier": "191"
+            }
           ]
         },
         {
@@ -2576,7 +3432,9 @@
             "Tu dégaines ton tazer et vises l’homme en gris. Certes, Mimi est en dans ta ligne de tir mais la situation exige que tu prennes des risques. Lorsque tu appuies sur la détente, les deux câbles se déroulent en un éclair... Horreur ! Tu as touché ta partenaire ! \nMimi s’écroule sur le sol. L’homme en gris te vise puis tu entends trois détonations avant de sombrer dans l’inconscience... — Tu as perdu la vie en service commandé. Le Phœnix se souviendra longtemps de ton sacrifice. Reprends ton enquête au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2592,8 +3450,12 @@
             " — Si tu possèdes le Laissez-passer, va au 198. Sinon, \nvous retournez devant la manufacture des reflets : si tu entres dans le magasin, va 187. Si tu souhaites discuter avec un passant, va au 192."
           ],
           "nextParagraphs": [
-            "198",
-            "192"
+            {
+              "identifier": "198"
+            },
+            {
+              "identifier": "192"
+            }
           ]
         },
         {
@@ -2611,10 +3473,18 @@
             " — Si tu demandes : « Qu’est-ce qu’un Jabberwock ? », va au 184 ; « Qu’est-ce qu’un oiseau Jubjub ? », va au 189 ; « À quoi ressemble un Bandersnatch ? », va au 194. Si tu poursuis ton chemin, va au 199."
           ],
           "nextParagraphs": [
-            "184",
-            "189",
-            "194",
-            "199"
+            {
+              "identifier": "184"
+            },
+            {
+              "identifier": "189"
+            },
+            {
+              "identifier": "194"
+            },
+            {
+              "identifier": "199"
+            }
           ]
         },
         {
@@ -2625,7 +3495,9 @@
             "Sur ces mots énigmatiques, le livre te retombe sur le nez. Tu viens de t’endormir. — Va au 207."
           ],
           "nextParagraphs": [
-            "207"
+            {
+              "identifier": "207"
+            }
           ]
         },
         {
@@ -2637,9 +3509,15 @@
             " — Si tu utilises ton Tazer, va au 196. Si tu utilises ta Bombe au poivre, va au 201. Si tu « dégaines » ton téléphone portable, va au 206."
           ],
           "nextParagraphs": [
-            "196",
-            "201",
-            "206"
+            {
+              "identifier": "196"
+            },
+            {
+              "identifier": "201"
+            },
+            {
+              "identifier": "206"
+            }
           ]
         },
         {
@@ -2648,7 +3526,9 @@
             "Sans trop réfléchir, tu dégaines ta bombe au poivre et asperges l’homme en gris... et Mimi. Votre ennemi lâche son otage, mais ta partenaire se met à courir dans l’appartement en hurlant de douleur. Déconcentré, tu ne vois pas l’homme en gris qui te vise et appuie trois fois sur la détente... — Tu as perdu la vie en service commandé. Le Phœnix se souviendra longtemps de ton sacrifice. Reprends ton enquête au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2664,7 +3544,9 @@
             "Vous sortez du magasin pour vous mettre en quête de la rue Humpty-Dumpty. Après une heure de marche, vous parvenez à localiser l’immeuble de l’homme en gris... — Va au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2674,8 +3556,12 @@
             " — Si tu frappes à la porte, va au 204. Si tu utilises ton Électropass, va au 185."
           ],
           "nextParagraphs": [
-            "204",
-            "185"
+            {
+              "identifier": "204"
+            },
+            {
+              "identifier": "185"
+            }
           ]
         },
         {
@@ -2684,8 +3570,12 @@
             "Tu frappes, mais personne ne vient t’ouvrir. Pourtant, il te semble entendre des bruits étouffés derrière la porte... — Si tu frappes à nouveau au risque de paraître insistant, va au 190. Si tu utilises ton Électropass, va au 185."
           ],
           "nextParagraphs": [
-            "190",
-            "185"
+            {
+              "identifier": "190"
+            },
+            {
+              "identifier": "185"
+            }
           ]
         },
         {
@@ -2694,7 +3584,9 @@
             "Au prix de multiples contorsions, tu parviens à t’emparer de ton tazer. En aveugle, tu vises ton adversaire et appuies sur la détente. Hélas ! Tu entends les câbles qui percutent un mur. Tu as manqué ton coup ! Tu as juste le temps d’entendre la détonation de l’arme de l’homme en gris avant de sombrer dans l’inconscience. — Tu as perdu la vie en service commandé. Le Phœnix se souviendra longtemps de ton sacrifice. Reprends ton enquête au 203."
           ],
           "nextParagraphs": [
-            "203"
+            {
+              "identifier": "203"
+            }
           ]
         },
         {
@@ -2710,8 +3602,12 @@
             "Votre besogne achevée, vous retournez en courant devant la manufacture des reflets. — Ajoute le Laissez-passer à ton inventaire. Si tu suis la direction du panneau, va au 197. Si tu interroges un passant, va au 192."
           ],
           "nextParagraphs": [
-            "197",
-            "192"
+            {
+              "identifier": "197"
+            },
+            {
+              "identifier": "192"
+            }
           ]
         }
       ]
@@ -2725,8 +3621,12 @@
             "Vous êtes tirés du sommeil par de bruyants chants d’oiseaux. Il n’y a vraiment pas moyen d’être tranquille, même en pleine nature ! Vous vous relevez et rassemblez vos affaires avant de vous remettre en route. En regardant autour de toi, tu es saisi de stupeur : en travers du sentier que vous avez emprunté la veille se dresse un immense château. Comment est-il arrivé là ? Il n’a quand même pas poussé pendant la nuit ? Tu songes au passage du livre que tu as lu avant de t’endormir. Décidément, Lewis Carrol n’a rien inventé ! — Si tu fais le tour du château, va au 212. Si tu vas voir les gardes postés à l’entrée du palais, va au 219."
           ],
           "nextParagraphs": [
-            "212",
-            "219"
+            {
+              "identifier": "212"
+            },
+            {
+              "identifier": "219"
+            }
           ]
         },
         {
@@ -2736,7 +3636,9 @@
             "« Que faites-vous dans cette zone interdite ? Vous allez payer cher cette tentative d’espionnage ! » Les gardes vous conduisent sans ménagement dans une vaste salle souterraine du château où vous êtes solidement ligotés à des sièges. Soudain, une grande porte s’ouvre... — Va au 220."
           ],
           "nextParagraphs": [
-            "220"
+            {
+              "identifier": "220"
+            }
           ]
         },
         {
@@ -2757,8 +3659,12 @@
             " — Si tu suis les indications de l’oiseau, va au 221. Si tu ne fais pas confiance à ce volatile, va au 215."
           ],
           "nextParagraphs": [
-            "221",
-            "215"
+            {
+              "identifier": "221"
+            },
+            {
+              "identifier": "215"
+            }
           ]
         },
         {
@@ -2768,7 +3674,9 @@
             " — Va au 222."
           ],
           "nextParagraphs": [
-            "222"
+            {
+              "identifier": "222"
+            }
           ]
         },
         {
@@ -2778,7 +3686,9 @@
             " — Reprends ton enquête au 227."
           ],
           "nextParagraphs": [
-            "227"
+            {
+              "identifier": "227"
+            }
           ]
         },
         {
@@ -2787,7 +3697,9 @@
             "Vous faites le tour du château et ne découvrez aucune autre entrée. Sous une grande fenêtre décorée de vitraux, des vêtements sèchent sur un long fil à linge. En t’approchant, tu aperçois deux uniformes sur lesquels sont cousus des brassards représentant un cœur rouge et deux bleus de travail avec des brassards représentant des trèfles noirs. Peut-être ces accessoires pourraient-ils vous permettre de pénétrer dans le château... — Tu ne peux porter qu’un seul brassard. Ajoute à ton inventaire soit le Brassard trèfle, soit le Brassard cœur, puis va parler aux gardes au 219."
           ],
           "nextParagraphs": [
-            "219"
+            {
+              "identifier": "219"
+            }
           ]
         },
         {
@@ -2796,7 +3708,9 @@
             "Aïe ! Tu as dû faire une fausse manœuvre ! La manette t’est restée dans la main ! — Va au 211."
           ],
           "nextParagraphs": [
-            "211"
+            {
+              "identifier": "211"
+            }
           ]
         },
         {
@@ -2809,8 +3723,12 @@
             "Les milliers de soldats, de nobles et de policiers s’éparpillent en hurlant dans le château. Vous n’avez jamais eu autant d’ennemis à vos trousses ! — Si tu sors du palais pour fuir dans la campagne, va au 225. Si tu te caches dans le château, va au 230."
           ],
           "nextParagraphs": [
-            "225",
-            "230"
+            {
+              "identifier": "225"
+            },
+            {
+              "identifier": "230"
+            }
           ]
         },
         {
@@ -2824,7 +3742,9 @@
             "La cime des arbres est agitée de tremblements et des bouts d’armures, des lambeaux d’uniformes et des plumes d’autruche volent hors du bois. Soudain, trois hommes sont éjectés du champ de bataille et viennent se fracasser la tête contre le tronc de l’arbre où vous êtes perchés. Ils sont inconscients pour un bon moment... Vous descendez de l’arbre pour les examiner et remarquez de splendides épées pendues à leur ceinture. l’un deux, un soldat vêtu d’un uniforme décoré d’as de pique, porte une épée de verre. Un autre, un chevalier moustachu portant un\nbouclier représentant un cœur, porte une épée en forme de tire-bouchon. Le dernier, un homme vêtu d’un uniforme noir où sont tissés des carreaux rouges, porte une épée d’or. — Tu ne peux emporter qu’une seule épée. Ajoute à ton inventaire soit l’Épée de l’homme de pique, soit l’Épée de l’homme de cœur, soit l’Épée de l’homme de carreau puis reprends la direction du château au 226."
           ],
           "nextParagraphs": [
-            "226"
+            {
+              "identifier": "226"
+            }
           ]
         },
         {
@@ -2839,7 +3759,9 @@
             "Sur ces mots, le ciel s’assombrit. Tiens ? Il ne va quand même pas se mettre à pleuvoir ? Lorsque tu relèves la tête, tu vois le plus abominable monstre de la création : haute de plusieurs étages, une masse noirâtre couverte de tentacules se dresse au-dessus de vous. Courez, bon sang ! Courez ! Par chance, vous voyez les tours du château qui s’élèvent à quelques centaines de mètres ! — Va au 227."
           ],
           "nextParagraphs": [
-            "227"
+            {
+              "identifier": "227"
+            }
           ]
         },
         {
@@ -2848,8 +3770,12 @@
             "La manette émet à nouveau un petit bruit métallique et se replace d’elle-même en position centrale. En jetant un coup d’œil par-dessus ton épaule, tu réalises que le Bandersnatch n’est plus qu’à trois mètres de vous ! Cette fois, tu n’as plus le droit à l’erreur ! — Si tu pousses la manette sur la gauche, va au 228. Si tu la pousses vers la droite, va au 233."
           ],
           "nextParagraphs": [
-            "228",
-            "233"
+            {
+              "identifier": "228"
+            },
+            {
+              "identifier": "233"
+            }
           ]
         },
         {
@@ -2859,7 +3785,9 @@
             " — Vous avez perdu la vie en service commandé... Reprends ton aventure au 225."
           ],
           "nextParagraphs": [
-            "225"
+            {
+              "identifier": "225"
+            }
           ]
         },
         {
@@ -2870,8 +3798,12 @@
             " — Si tu portes un Brassard trèfle, va au 224. Si tu portes un Brassard cœur, va au 229."
           ],
           "nextParagraphs": [
-            "224",
-            "229"
+            {
+              "identifier": "224"
+            },
+            {
+              "identifier": "229"
+            }
           ]
         },
         {
@@ -2883,7 +3815,9 @@
             "Des gardes vous conduisent vers une estrade dressée dans une cour intérieure du château. Allez, quoi ! Ce n’est qu’un mauvais moment à passer ! Après tout, ce bourreau à l’air très consciencieux. Vous verrez, vous ne sentirez rien. — Ainsi s’achève votre aventure... Reprends ton enquête au 207."
           ],
           "nextParagraphs": [
-            "207"
+            {
+              "identifier": "207"
+            }
           ]
         },
         {
@@ -2893,7 +3827,9 @@
             " — Vous avez perdu la vie en service commandé... Reprends ton aventure au 209."
           ],
           "nextParagraphs": [
-            "209"
+            {
+              "identifier": "209"
+            }
           ]
         },
         {
@@ -2905,7 +3841,9 @@
             "D’un geste vif et précis, le chevalier à la moustache fait virevolter son épée vorpale. Cette fois, vous avez vraiment perdu la tête... — Reprends ton aventure au 215."
           ],
           "nextParagraphs": [
-            "215"
+            {
+              "identifier": "215"
+            }
           ]
         },
         {
@@ -2914,7 +3852,9 @@
             "Aïe ! Tu as dû faire une fausse manœuvre ! La manette t’est restée dans la main ! Cette maladresse va te coûter cher ! — Va au 211."
           ],
           "nextParagraphs": [
-            "211"
+            {
+              "identifier": "211"
+            }
           ]
         },
         {
@@ -2925,7 +3865,9 @@
             "Les gardes vous conduisent sans ménagement dans une vaste salle souterraine du château où vous êtes solidement ligotés à des sièges. Soudain, une grande porte s’ouvre... — Va au 220."
           ],
           "nextParagraphs": [
-            "220"
+            {
+              "identifier": "220"
+            }
           ]
         },
         {
@@ -2936,8 +3878,12 @@
             "Vous n’avez jamais entendu un tel volatile de votre côté du miroir ! — Si tu grimpes dans l’arbre où se trouve l’oiseau bavard, va au 209. Si tu poursuis ta course le long du sentier, va au 218."
           ],
           "nextParagraphs": [
-            "209",
-            "218"
+            {
+              "identifier": "209"
+            },
+            {
+              "identifier": "218"
+            }
           ]
         },
         {
@@ -2949,9 +3895,15 @@
             "« Palsambleu, crie le moustachu, le Jabberwock ! Dieu merci, j’ai ma bonne vieille épée vorpale ! » — Si tu possèdes l’Épée de l’homme de carreau, va au 231. Si tu possèdes l’Épée de l’homme de pique, va au 210. Si tu possèdes l’Épée de l’homme de cœur, va au 216."
           ],
           "nextParagraphs": [
-            "231",
-            "210",
-            "216"
+            {
+              "identifier": "231"
+            },
+            {
+              "identifier": "210"
+            },
+            {
+              "identifier": "216"
+            }
           ]
         },
         {
@@ -2960,8 +3912,12 @@
             "Vous courez à perdre haleine pour échapper à l’effroyable démon qui vous poursuit. Qu’est-ce que c’est que ce monstre ? Le Bandersnatch, sans aucun doute ! Ce n’était pas une légende ! Pour parvenez à\natteindre les portes du château et rejoignez à toute allure la salle du miroir. Le temps presse ! L’horrible chose est à vos trousses ! — Si tu pousses la manette vers la gauche, va au 232. Si tu la pousses vers la droite, va au 213."
           ],
           "nextParagraphs": [
-            "232",
-            "213"
+            {
+              "identifier": "232"
+            },
+            {
+              "identifier": "213"
+            }
           ]
         },
         {
@@ -2970,7 +3926,9 @@
             "Aïe ! Tu as dû faire une fausse manoeuvre ! La manette t’est restée dans la main ! — Va au 211."
           ],
           "nextParagraphs": [
-            "211"
+            {
+              "identifier": "211"
+            }
           ]
         },
         {
@@ -2981,7 +3939,9 @@
             "Apparemment, il y a erreur sur la personne... Tant mieux, après tout ! Vous pénétrez dans le château en toisant les sentinelles avec le mépris qu’elles méritent. — Va au 214."
           ],
           "nextParagraphs": [
-            "214"
+            {
+              "identifier": "214"
+            }
           ]
         },
         {
@@ -2990,7 +3950,9 @@
             "Vous trouvez refuge dans un renfoncement obscur du château. Hélas ! Vos poursuivants sont si nombreux que vous avez bien peu de chances d’échapper à leur vigilance. Soudain, vous êtes éblouis par le faisceau d’un lampe électrique : vous voilà découverts ! Deux hommes vêtus d’uniformes ornés d’as de pique vous tirent de votre cachette, vous empoignent brutalement avant de vous conduire dans une\nsalle située dans les sous-sols du château. Là, vous êtes enchaînés à deux fauteuils. Cette fois, vous ne voyez plus le moindre moyen de vous en sortir. Soudain, une porte s’ouvre. — Va au 220."
           ],
           "nextParagraphs": [
-            "220"
+            {
+              "identifier": "220"
+            }
           ]
         },
         {
@@ -3000,7 +3962,9 @@
             " — Va au 222."
           ],
           "nextParagraphs": [
-            "222"
+            {
+              "identifier": "222"
+            }
           ]
         },
         {
@@ -3011,8 +3975,12 @@
             "Tu pousses la manette vers la gauche. Elle émet un cliquetis puis se replace d’elle même en position centrale. En te retournant, tu constates avec effroi que le Bandersnatch vient de faire irruption dans la salle ! Sauve qui peut ! Tous aux abris ! — Si tu pousses la manette vers la gauche, va au 217. Si tu la pousses vers la droite, va au 223."
           ],
           "nextParagraphs": [
-            "217",
-            "223"
+            {
+              "identifier": "217"
+            },
+            {
+              "identifier": "223"
+            }
           ]
         },
         {
@@ -3022,7 +3990,9 @@
             " — Va au 234."
           ],
           "nextParagraphs": [
-            "234"
+            {
+              "identifier": "234"
+            }
           ]
         }
       ]

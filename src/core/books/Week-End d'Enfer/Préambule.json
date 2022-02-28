@@ -15,7 +15,9 @@
             " — Vous pouvez compter sur moi, monsieur Georges ! » réponds-tu sans hésiter."
           ],
           "nextParagraphs": [
-            "2"
+            {
+              "identifier": "2"
+            }
           ]
         },
         {
@@ -52,7 +54,9 @@
             "Dans cet exemple, l’adresse de François Giraud est 78, rue de la Main-Noire : lis le paragraphe 78 si tu souhaites lui rendre visite. Attention : tu ne peux pas te rendre aux autres numéros si tu n’as pas découvert ces noms au cours de ton enquête."
           ],
           "nextParagraphs": [
-            "3"
+            {
+              "identifier": "3"
+            }
           ]
         },
         {
@@ -64,7 +68,9 @@
             "Tu es nouveau au Phœnix, pas vrai ? Avant de te confier une mission, il Faut que je te présente ton équipement personnel, tes armes de défense et ton local secret..."
           ],
           "nextParagraphs": [
-            "4"
+            {
+              "identifier": "4"
+            }
           ]
         },
         {
@@ -85,7 +91,9 @@
             "L’Électropass ne neutralise pas les systèmes d’alarme."
           ],
           "nextParagraphs": [
-            "5"
+            {
+              "identifier": "5"
+            }
           ]
         },
         {
@@ -104,7 +112,9 @@
             "Le téléphone se recharge en quelques heures sur une prise électrique."
           ],
           "nextParagraphs": [
-            "6"
+            {
+              "identifier": "6"
+            }
           ]
         },
         {
@@ -120,7 +130,9 @@
             "évite d’utiliser ta Bombe au poivre dans une pièce ou tout autre lieu clos car tu pourrais être touché toi-même par le gaz. C’est le moyen de défense idéal contre un groupe d’agresseurs. Ne pulvérise jamais le gaz vers une flamme ou un corps incandescent."
           ],
           "nextParagraphs": [
-            "7"
+            {
+              "identifier": "7"
+            }
           ]
         },
         {
@@ -136,7 +148,9 @@
             "les câbles ne mesurent que six mètres. N’utilise pas ton Tazer contre un adversaire se tenant loin de toi. Ce moyen de défense n’est pas efficace contre plusieurs ennemis."
           ],
           "nextParagraphs": [
-            "8"
+            {
+              "identifier": "8"
+            }
           ]
         },
         {
@@ -152,7 +166,9 @@
             "6 - Scooters : ces deux-roues ultra-perfectionnés sont mis à la disposition des agents du Phœnix."
           ],
           "nextParagraphs": [
-            "9"
+            {
+              "identifier": "9"
+            }
           ]
         },
         {
@@ -167,7 +183,9 @@
             "Mimi et Éric sont très différents l’un de l’autre. N’oublie pas que tu ne peux pas changer de personnage en cours d’aventure !"
           ],
           "nextParagraphs": [
-            "10"
+            {
+              "identifier": "10"
+            }
           ]
         },
         {
@@ -180,7 +198,9 @@
             "Les parents d’Éric sont divorcés. Il vit dans un appartement avec son père Philippe qui est journaliste sportif. Comme il est en déplacement tous les week-ends, cela facilite les enquêtes d’Éric. Sa mère tient une pâtisserie et elle s’est remariée avec un inspecteur de police, Jean-Paul Reideger, qui soupçonne les activités de son beau-fils."
           ],
           "nextParagraphs": [
-            "11"
+            {
+              "identifier": "11"
+            }
           ]
         },
         {
