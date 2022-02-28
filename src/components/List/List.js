@@ -11,7 +11,7 @@ import allSeries from "../../core/books/series.json";
 import allBooks from "../../core/books/books.json";
 import allCharacters from "../../core/books/characters.json";
 
-const Books = () => {
+const List = () => {
     const navigate = useNavigate();
 
     const { series, title, character } = useParams();
@@ -67,4 +67,4 @@ const Books = () => {
     );
 }
 
-export default Books;
+export default List;

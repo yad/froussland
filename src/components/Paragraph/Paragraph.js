@@ -112,7 +112,7 @@ const Paragraph = () => {
         <BottomNavigation>
           {nextParagraphs.map(({identifier}, id) =>
           (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
-            {nextParagraphs.length === 1 ? ">>" : identifier}
+            {nextParagraphs.length === 1 ? ">" : identifier}
           </Button>)
           )}
         </BottomNavigation>
