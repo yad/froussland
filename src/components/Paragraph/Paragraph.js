@@ -94,7 +94,8 @@ const Paragraph = () => {
             sx={{
               height: window.innerHeight - 100,
               width: "100%",
-              backgroundSize: "contain"
+              backgroundSize: "contain",
+              backgroundPosition: "top",
             }}
             image={paragraph.image}
             alt={paragraph.legend}
