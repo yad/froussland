@@ -14,7 +14,7 @@
             "« Tu aimerais savoir pourquoi je suis cloué dans cette chaise roulante ? Tu es très curieux, mais c’est une qualité que je recherche... Et puis, si tu insistes... On m’appelle Monsieur Georges. Il y a de nombreuses années, j’exerçais la profession d’archéologue. Non, je n’étais pas un de ces professeurs célèbres dont les noms s’étalent dans les journaux. J’étais ce qu’on appelle un pilleur de tombes. Seule la fortune m’intéressait. Cette cupidité, je l’ai payée très cher... En 1952, je suis resté prisonnier d’un mausolée égyptien pendant sept jours et sept nuits en compagnie de... Non, tu n’es pas encore prêt à accepter l’horrible vérité. Sache seulement que je possède la preuve de l’existence du Mal absolu. Lorsque j’ai réussi à m’échapper, j’avais perdu l’usage de mes jambes et mon visage était horriblement mutilé. J’ai alors décidé de mettre ma fortune au service de la lutte contre les forces diaboliques en créant le PHŒNIX, le Groupement d’Études des Phénomènes Inexpliqués... Cela fait des mois que je t’espionne... Tu possèdes d’excellentes qualités et tu pourrais m’assister dans ce combat sans merci. Veux-tu devenir un de nos agents ? Réfléchis bien... Si tu acceptes, il sera trop tard pour faire marche arrière.",
             " — Vous pouvez compter sur moi, monsieur Georges ! » réponds-tu sans hésiter."
           ],
-          "next": [
+          "nextParagraphs": [
             "2"
           ]
         },
@@ -51,7 +51,7 @@
             "Lorsqu’un tel cas se présente, regarde la fiche d’enquête (p. 159) sur laquelle tu as noté les noms de personnages et de lieux que tu as récoltés au cours de tes investigations. Choisis celui qui t’intéresse puis reporte-toi à la page représentant un écran d’ordinateur (le numéro de page varie au cours de l’enquête). Sur cet écran figurent des noms classés par ordre alphabétique. Regarde l’adresse correspondant au nom que tu recherches. Si tu veux t’y rendre, il te suffit d’aller au paragraphe correspondant au numéro figurant dans l’adresse.",
             "Dans cet exemple, l’adresse de François Giraud est 78, rue de la Main-Noire : lis le paragraphe 78 si tu souhaites lui rendre visite. Attention : tu ne peux pas te rendre aux autres numéros si tu n’as pas découvert ces noms au cours de ton enquête."
           ],
-          "next": [
+          "nextParagraphs": [
             "3"
           ]
         },
@@ -63,7 +63,7 @@
             "Salut ! Je m’appelle Fred, le zappeur ! Je suis l’assistant de M. Georges et je m’occupe du personnel et du matériel au Phœnix. Comment j’en suis arrivé là ? Disons que je possède quelques qualités rares qui ont tout de suite intéressé M. Georges : je suis capable d’imiter les voix, de reproduire à la perfection n’importe quelle écriture et même de copier l’apparence, la démarche et l’attitude d’une personne. Il est vrai qu’avant de prendre mes fonctions au Phœnix, j’utilisais mes talents pour me livrer à des escroqueries, des cambriolages et autres activités peu recommandables. M. Georges m’a persuadé (avec des arguments musclés, il faut l’avouer) de mettre mes dons au service d’une cause juste : la lutte contre les forces du Mal !",
             "Tu es nouveau au Phœnix, pas vrai ? Avant de te confier une mission, il Faut que je te présente ton équipement personnel, tes armes de défense et ton local secret..."
           ],
-          "next": [
+          "nextParagraphs": [
             "4"
           ]
         },
@@ -84,7 +84,7 @@
             " ",
             "L’Électropass ne neutralise pas les systèmes d’alarme."
           ],
-          "next": [
+          "nextParagraphs": [
             "5"
           ]
         },
@@ -103,7 +103,7 @@
             " ",
             "Le téléphone se recharge en quelques heures sur une prise électrique."
           ],
-          "next": [
+          "nextParagraphs": [
             "6"
           ]
         },
@@ -119,7 +119,7 @@
             "Attention :",
             "évite d’utiliser ta Bombe au poivre dans une pièce ou tout autre lieu clos car tu pourrais être touché toi-même par le gaz. C’est le moyen de défense idéal contre un groupe d’agresseurs. Ne pulvérise jamais le gaz vers une flamme ou un corps incandescent."
           ],
-          "next": [
+          "nextParagraphs": [
             "7"
           ]
         },
@@ -135,7 +135,7 @@
             " ",
             "les câbles ne mesurent que six mètres. N’utilise pas ton Tazer contre un adversaire se tenant loin de toi. Ce moyen de défense n’est pas efficace contre plusieurs ennemis."
           ],
-          "next": [
+          "nextParagraphs": [
             "8"
           ]
         },
@@ -151,7 +151,7 @@
             "5 - Salle de bains : il faut rester propre, même dans les moments les plus dramatiques...",
             "6 - Scooters : ces deux-roues ultra-perfectionnés sont mis à la disposition des agents du Phœnix."
           ],
-          "next": [
+          "nextParagraphs": [
             "9"
           ]
         },
@@ -166,7 +166,7 @@
             "Mimi habite avec ses parents, Jacques et Élisabeth Merlin, dans un pavillon entouré d’un grand jardin. Sa mère est hôtesse de l’air et son père médecin du monde. Ils sont souvent absents, ce qui permet à Mimi de mener ses enquêtes sans attirer leur attention, même s’il ne lui est pas toujours facile de cacher ses activités secrètes.",
             "Mimi et Éric sont très différents l’un de l’autre. N’oublie pas que tu ne peux pas changer de personnage en cours d’aventure !"
           ],
-          "next": [
+          "nextParagraphs": [
             "10"
           ]
         },
@@ -179,7 +179,7 @@
             "Certes, Éric n’a rien d’un sportif. Il préfère de loin ses livres et son ordinateur aux pistes d’athlétisme. Il compense sa maladresse par ses facultés de déduction. Ses résultats scolaires sont satisfaisants et il excelle en physique et en mathématiques. Il est dans la même classe que Mimi depuis des années, et ces deux agents s’entendent à merveille.",
             "Les parents d’Éric sont divorcés. Il vit dans un appartement avec son père Philippe qui est journaliste sportif. Comme il est en déplacement tous les week-ends, cela facilite les enquêtes d’Éric. Sa mère tient une pâtisserie et elle s’est remariée avec un inspecteur de police, Jean-Paul Reideger, qui soupçonne les activités de son beau-fils."
           ],
-          "next": [
+          "nextParagraphs": [
             "11"
           ]
         },
@@ -198,7 +198,7 @@
             "8 • Si tu violes une de ces règles, tu es passible de sanctions extrêmement graves et tenues secrètes.",
             "Maintenant, tu es prêt pour l’aventure... Va au paragraphe 1."
           ],
-          "next": []
+          "nextParagraphs": []
         }
       ]
     }

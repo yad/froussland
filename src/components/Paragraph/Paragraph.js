@@ -30,9 +30,9 @@ const Paragraph = () => {
 
   const id = params.get("id");
   const paragraph = getParagraphById(book, id);
-  const nexts = [...paragraph.next];
-  if (nexts.length === 0) {
-    nexts.push("0");
+  const nextParagraphs = [...paragraph.nextParagraphs];
+  if (nextParagraphs.length === 0) {
+    nextParagraphs.push("0");
   }
 
   const selectParagraph = (newId) => {
@@ -83,12 +83,18 @@ const Paragraph = () => {
           width: {
             xs: "100%",
             sm: "50%"
+          },
+          minHeight: {
+            xs: window.innerHeight - 100,
+            sm: window.innerHeight - 100
           }
         }}>
           <CardMedia
-            component="img"
+            component="div"
             sx={{
-              maxHeight: window.innerHeight - 100
+              height: window.innerHeight - 100,
+              width: "100%",
+              backgroundSize: "contain"
             }}
             image={paragraph.image}
             alt={paragraph.legend}
@@ -101,9 +107,9 @@ const Paragraph = () => {
 
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <BottomNavigation>
-          {nexts.map((next, id) =>
-          (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(next)}>
-            {nexts.length === 1 ? ">>" : next}
+          {nextParagraphs.map((nextParagraph, id) =>
+          (<Button style={{ margin: 2 }} key={id} variant="contained" onClick={() => selectParagraph(nextParagraph)}>
+            {nextParagraphs.length === 1 ? ">>" : nextParagraph}
           </Button>)
           )}
         </BottomNavigation>
