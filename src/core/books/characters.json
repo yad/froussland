@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Mimi Merlin",
+        "series": "Week-End d'Enfer",
+        "description": "Comme Mimi Merlin et Eric Brian, les deux héros de la série week-end d'enfer, deviens à ton tour un agent secret et pars en mission aux frontières de l'inconnu...",
+        "image": "/images/e9782014613377_i0011.jpg",
+        "enabled": true
+    },
+    {
+        "title": "Eric Brian",
+        "series": "Week-End d'Enfer",
+        "description": "Comme Mimi Merlin et Eric Brian, les deux héros de la série week-end d'enfer, deviens à ton tour un agent secret et pars en mission aux frontières de l'inconnu...",
+        "image": "/images/e9782014613377_i0012.jpg",
+        "enabled": true
+    },
+    {
+        "title": "Timothy Maclean",
+        "series": "Timothy Maclean",
+        "description": "Timothy Maclean, l'orphelin des brumes, est un jeune détective écossais. Comme lui, mène tes enquêtes dans les rues sordides du Londres victorien...",
+        "image": "/images/timothy0.jpg"
+    }
+]

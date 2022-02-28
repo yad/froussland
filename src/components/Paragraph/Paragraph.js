@@ -22,7 +22,7 @@ const getParagraphById = (book, id) => {
 
 const Paragraph = () => {
 
-  const { series, title } = useParams();
+  const { series, title, character } = useParams();
   const [params] = useSearchParams();
   const navigate = useNavigate();
 
@@ -39,7 +39,7 @@ const Paragraph = () => {
     if (newId === "0") {
       navigate(`/${series}`);
     } else {
-      navigate(`/${series}/${title}?id=${newId}`);
+      navigate(`/${series}/${title}/${character}?id=${newId}`);
     }
     window.scrollTo(0, 0);
   };

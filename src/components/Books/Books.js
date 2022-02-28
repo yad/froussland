@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 
 import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
@@ -7,29 +7,57 @@ import CardActionArea from '@mui/material/CardActionArea';
 import CardContent from '@mui/material/CardContent';
 import CardMedia from '@mui/material/CardMedia';
 
-const Books = (props) => {
-    const { books, onClick } = props;
+import allSeries from "../../core/books/series.json";
+import allBooks from "../../core/books/books.json";
+import allCharacters from "../../core/books/characters.json";
 
-    const { series } = useParams();
+const Books = () => {
+    const navigate = useNavigate();
+
+    const { series, title, character } = useParams();
+
+    const collection = [];
+
+    if (character) {
+        // not used
+    } else if (title) {
+        collection.push(...allCharacters.filter((book) => book.series === series));
+    } else if (series) {
+        collection.push(...allBooks.filter((book) => book.series === series));
+    } else {
+        collection.push(...allSeries);
+    }
+
+    const onClick = (item) => {
+        if (character) {
+            // not used
+        } else if (title) {
+            navigate(`/${series}/${title}/${item.title}?id=1`);
+        } else if (series) {
+            navigate(`/${series}/${item.title}`);
+        } else {
+            navigate(`/${item.title}/`);
+        }
+    };
 
     return (
         <Grid item xs={12} md={12}>
-            {books.filter((book) => !series || (book.series === series)).map((book, id) =>
-            (<CardActionArea key={id} disabled={!book.enabled} component="a" onClick={() => onClick(book)}>
+            {collection.map((item, id) =>
+            (<CardActionArea key={id} disabled={!item.enabled} component="a" onClick={() => onClick(item)}>
                 <Card sx={{ display: 'flex' }}>
                     <CardMedia
                         component="img"
-                        style={{ filter: `grayscale(${(book.enabled ? 0 : 1)})` }}
+                        style={{ filter: `grayscale(${(item.enabled ? 0 : 1)})` }}
                         sx={{ width: 160 }}
-                        image={book.image}
-                        alt={book.imageLabel}
+                        image={item.image}
+                        alt={item.imageLabel}
                     />
                     <CardContent sx={{ flex: 1 }}>
                         <Typography component="h2" variant="h5">
-                            {book.title}
+                            {item.title}
                         </Typography>
                         <Typography variant="subtitle1" paragraph>
-                            {book.description}
+                            {item.description}
                         </Typography>
                     </CardContent>
                 </Card>
