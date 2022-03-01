@@ -146,7 +146,7 @@ const Paragraph = () => {
           marginTop: "5px",
         }}>
         <DrawerHeader />
-        <CardContent sx={{ flex: 1 }}>
+        <CardContent sx={{ flex: 1 }} onClick={handleDrawerClose}>
 
           <Typography component="h1" variant="h3" color="inherit" gutterBottom>
             {paragraph.title}
@@ -177,7 +177,7 @@ const Paragraph = () => {
             xs: window.innerHeight - 100,
             sm: window.innerHeight - 100
           }
-        }}>
+        }} onClick={handleDrawerClose}>
           <CardMedia
             component="div"
             sx={{
