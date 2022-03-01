@@ -1,13 +1,55 @@
+import * as React from 'react';
 import { useParams, useSearchParams, useNavigate } from "react-router-dom";
+import { styled, useTheme } from '@mui/material/styles';
 
 import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import CardMedia from '@mui/material/CardMedia';
-import BottomNavigation from '@mui/material/BottomNavigation';
 import Paper from '@mui/material/Paper';
 import Button from '@mui/material/Button';
+
+import Drawer from '@mui/material/Drawer';
+import MuiAppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import List from '@mui/material/List';
+import Divider from '@mui/material/Divider';
+import IconButton from '@mui/material/IconButton';
+import Close from '@mui/icons-material/Close';
+import BackpackIcon from '@mui/icons-material/Backpack';
+import ListItem from '@mui/material/ListItem';
+import ListItemText from '@mui/material/ListItemText';
+
+import { addItem, getInventory } from "../../core/ItemManager"
+
+const drawerWidth = 240;
+
+const AppBar = styled(MuiAppBar, {
+  shouldForwardProp: (prop) => prop !== 'open',
+})(({ theme, open }) => ({
+  transition: theme.transitions.create(['margin', 'width'], {
+    easing: theme.transitions.easing.sharp,
+    duration: theme.transitions.duration.leavingScreen,
+  }),
+  ...(open && {
+    width: `calc(100% - ${drawerWidth}px)`,
+    marginLeft: `${drawerWidth}px`,
+    transition: theme.transitions.create(['margin', 'width'], {
+      easing: theme.transitions.easing.easeOut,
+      duration: theme.transitions.duration.enteringScreen,
+    }),
+  }),
+}));
+
+const DrawerHeader = styled('div')(({ theme }) => ({
+  display: 'flex',
+  alignItems: 'center',
+  padding: theme.spacing(0, 1),
+  // necessary for content to be below app bar
+  ...theme.mixins.toolbar,
+  justifyContent: 'flex-end',
+}));
 
 const getParagraphById = (book, id) => {
   for (let chapter of book.chapters) {
@@ -21,10 +63,21 @@ const getParagraphById = (book, id) => {
 };
 
 const Paragraph = () => {
-
   const { series, title, character } = useParams();
   const [params] = useSearchParams();
   const navigate = useNavigate();
+  const theme = useTheme();
+  const [open, setOpen] = React.useState(false);
+
+  const inventory = getInventory(`/${series}/${title}/${character}`);
+
+  const handleDrawerOpen = () => {
+    setOpen(true);
+  };
+
+  const handleDrawerClose = () => {
+    setOpen(false);
+  };
 
   const book = require(`../../core/books/${series}/${title}.json`);
 
@@ -38,6 +91,10 @@ const Paragraph = () => {
   }
 
   const selectParagraph = (newId) => {
+    if (paragraph.item) {
+      addItem(`/${series}/${title}/${character}`, paragraph.item);
+    }
+
     if (newId) {
       navigate(`/${series}/${title}/${character}?id=${newId}`);
     } else {
@@ -48,17 +105,47 @@ const Paragraph = () => {
 
   return (
     <Grid item xs={12} md={12}>
-      <Card sx={{
-        display: 'flex',
-        flexDirection: {
-          xs: "column",
-          sm: "row"
-        },
-        backgroundColor: "#CECDC8",
-        marginBottom: "64px",
-        minHeight: window.innerHeight - 80,
-        marginTop: "5px",
-      }}>
+      <Drawer
+        sx={{
+          width: drawerWidth,
+          flexShrink: 0,
+          '& .MuiDrawer-paper': {
+            width: drawerWidth,
+            boxSizing: 'border-box',
+          },
+        }}
+        variant="persistent"
+        anchor="left"
+        open={open}
+      >
+        <DrawerHeader>
+          <IconButton onClick={handleDrawerClose}>
+            {theme.direction === 'ltr' ? <Close /> : <Close />}
+          </IconButton>
+        </DrawerHeader>
+        <Divider />
+        <List>
+          {inventory.map((item, index) => (<div key={index}>
+            <ListItem button>
+              <ListItemText primary={item} />
+            </ListItem>
+            <Divider />
+          </div>))}
+        </List>
+      </Drawer>
+      <Card open={open}
+        sx={{
+          display: 'flex',
+          flexDirection: {
+            xs: "column",
+            sm: "row"
+          },
+          backgroundColor: "#CECDC8",
+          marginBottom: "64px",
+          minHeight: window.innerHeight - 80,
+          marginTop: "5px",
+        }}>
+        <DrawerHeader />
         <CardContent sx={{ flex: 1 }}>
 
           <Typography component="h1" variant="h3" color="inherit" gutterBottom>
@@ -109,13 +196,26 @@ const Paragraph = () => {
       </Card>
 
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
-        <BottomNavigation>
-          {nextParagraphs.map(({identifier}, id) =>
-          (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
-            {nextParagraphs.length === 1 ? ">" : identifier}
-          </Button>)
-          )}
-        </BottomNavigation>
+        <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={open}>
+          <Toolbar>
+            <IconButton
+              color="inherit"
+              aria-label="open drawer"
+              onClick={handleDrawerOpen}
+              edge="start"
+              sx={{ mr: 2, ...(open && { display: 'none' }) }}
+            >
+              <BackpackIcon />
+            </IconButton>
+            <div style={{ textAlign: "center", width: "100%", visibility: open ? "hidden" : "visible" }}>
+              {nextParagraphs.map(({ identifier }, id) =>
+              (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
+                {nextParagraphs.length === 1 ? ">" : identifier}
+              </Button>)
+              )}
+            </div>
+          </Toolbar>
+        </AppBar>
       </Paper>
     </Grid>
   );
