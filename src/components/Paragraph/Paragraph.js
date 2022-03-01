@@ -31,7 +31,7 @@ const Paragraph = () => {
   const id = params.get("id");
   const paragraph = getParagraphById(book, id);
   const nextParagraphs = [...paragraph.nextParagraphs
-    .filter((nextParagraph) => !nextParagraph.character || nextParagraph.character === character)
+    .filter((nextParagraph) => !nextParagraph.condition || nextParagraph.condition === character)
   ];
   if (nextParagraphs.length === 0) {
     nextParagraphs.push({});

@@ -13,11 +13,11 @@
           "nextParagraphs": [
             {
               "identifier": "4",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "6",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -144,11 +144,11 @@
           "nextParagraphs": [
             {
               "identifier": "10",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "11",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -549,11 +549,11 @@
           "nextParagraphs": [
             {
               "identifier": "25",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "29",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -637,11 +637,11 @@
           "nextParagraphs": [
             {
               "identifier": "16",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "18",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -699,11 +699,11 @@
           "nextParagraphs": [
             {
               "identifier": "20",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "22",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -742,11 +742,11 @@
           "nextParagraphs": [
             {
               "identifier": "33",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "36",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -782,11 +782,11 @@
           "nextParagraphs": [
             {
               "identifier": "41",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "38",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -801,11 +801,11 @@
           "nextParagraphs": [
             {
               "identifier": "26",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "30",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -950,11 +950,11 @@
           "nextParagraphs": [
             {
               "identifier": "115",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "124",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1035,11 +1035,11 @@
           "nextParagraphs": [
             {
               "identifier": "70",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "79",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1177,11 +1177,11 @@
           "nextParagraphs": [
             {
               "identifier": "78",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "86",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1197,11 +1197,11 @@
           "nextParagraphs": [
             {
               "identifier": "62",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "71",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1281,11 +1281,11 @@
           "nextParagraphs": [
             {
               "identifier": "91",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "99",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1386,11 +1386,11 @@
           "nextParagraphs": [
             {
               "identifier": "70",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "79",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1461,11 +1461,11 @@
           "nextParagraphs": [
             {
               "identifier": "100",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "108",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1548,11 +1548,11 @@
           "nextParagraphs": [
             {
               "identifier": "62",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "71",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1577,11 +1577,11 @@
           "nextParagraphs": [
             {
               "identifier": "90",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "98",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1595,11 +1595,11 @@
           "nextParagraphs": [
             {
               "identifier": "107",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "67",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1818,11 +1818,11 @@
           "nextParagraphs": [
             {
               "identifier": "105",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "113",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -1922,11 +1922,11 @@
           "nextParagraphs": [
             {
               "identifier": "121",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "130",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2064,11 +2064,11 @@
           "nextParagraphs": [
             {
               "identifier": "54",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "63",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2139,11 +2139,11 @@
           "nextParagraphs": [
             {
               "identifier": "85",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "93",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2413,11 +2413,11 @@
           "nextParagraphs": [
             {
               "identifier": "138",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "142",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2444,11 +2444,11 @@
           "nextParagraphs": [
             {
               "identifier": "140",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "148",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2585,11 +2585,11 @@
           "nextParagraphs": [
             {
               "identifier": "135",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "139",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2627,11 +2627,11 @@
           "nextParagraphs": [
             {
               "identifier": "140",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "148",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2676,11 +2676,11 @@
           "nextParagraphs": [
             {
               "identifier": "154",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "158",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -2817,11 +2817,11 @@
           "nextParagraphs": [
             {
               "identifier": "152",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "156",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -3057,11 +3057,11 @@
           "nextParagraphs": [
             {
               "identifier": "169",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "173",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -3127,11 +3127,11 @@
           "nextParagraphs": [
             {
               "identifier": "177",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "181",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -3243,11 +3243,11 @@
           "nextParagraphs": [
             {
               "identifier": "195",
-              "character": "Mimi Merlin"
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "200",
-              "character": "Eric Brian"
+              "condition": "Eric Brian"
             }
           ]
         },
