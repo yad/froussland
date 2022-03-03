@@ -44,10 +44,10 @@ const List = () => {
         <Grid item xs={12} md={12}>
             {collection.map((item, id) =>
             (<CardActionArea key={id} disabled={!item.enabled} component="a" onClick={() => onClick(item)}>
-                <Card sx={{ display: 'flex' }}>
+                <Card sx={{ display: 'flex' }} style={{backgroundColor: "#CECDC8"}}>
                     <CardMedia
                         component="img"
-                        style={{ filter: `grayscale(${(item.enabled ? 0 : 1)})` }}
+                        style={{ filter: `grayscale(${(item.enabled ? 0 : 1)})`, margin: "3px" }}
                         sx={{ width: 160 }}
                         image={item.image}
                         alt={item.imageLabel}
