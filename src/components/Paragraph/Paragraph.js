@@ -84,8 +84,10 @@ const Paragraph = () => {
   const id = params.get("id");
   const paragraph = getParagraphById(book, id);
   const nextParagraphs = [...paragraph.nextParagraphs
-    .filter((nextParagraph) => !nextParagraph.condition || nextParagraph.condition === character)
-  ];
+    .filter((nextParagraph) => !nextParagraph.condition
+    || nextParagraph.condition === character
+    || inventory.includes(nextParagraph.condition)
+  )];
   if (nextParagraphs.length === 0) {
     nextParagraphs.push({});
   }

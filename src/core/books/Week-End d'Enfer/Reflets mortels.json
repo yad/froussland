@@ -120,13 +120,15 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "42"
+              "identifier": "42",
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "27"
             },
             {
-              "identifier": "43"
+              "identifier": "43",
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -171,13 +173,15 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "42"
+              "identifier": "42",
+              "condition": "Mimi Merlin"
             },
             {
               "identifier": "27"
             },
             {
-              "identifier": "43"
+              "identifier": "43",
+              "condition": "Eric Brian"
             }
           ]
         },
@@ -905,7 +909,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "47"
+              "identifier": "47",
+              "condition": "Lettre codée"
             },
             {
               "identifier": "46"
@@ -1102,7 +1107,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "64"
+              "identifier": "64",
+              "condition": "Livre de Lépine"
             },
             {
               "identifier": "74"
@@ -1423,10 +1429,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "133"
-            },
-            {
-              "identifier": "47"
+              "identifier": "47",
+              "condition": "Lettre codée"
             },
             {
               "identifier": "46"
@@ -1439,6 +1443,9 @@
             },
             {
               "identifier": "132"
+            },
+            {
+              "identifier": "133"
             }
           ]
         },
@@ -2217,7 +2224,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "47"
+              "identifier": "47",
+              "condition": "Lettre codée"
             },
             {
               "identifier": "46"
@@ -3277,7 +3285,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "202"
+              "identifier": "202",
+              "condition": "Étiquette de la veste"
             },
             {
               "identifier": "183"
@@ -3461,7 +3470,8 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "198"
+              "identifier": "198",
+              "condition": "Laissez-passer"
             },
             {
               "identifier": "192"
@@ -3909,13 +3919,16 @@
           ],
           "nextParagraphs": [
             {
-              "identifier": "231"
+              "identifier": "231",
+              "condition": "Épée de l'homme de carreau"
             },
             {
-              "identifier": "210"
+              "identifier": "210",
+              "condition": "Épée de l'homme de pique"
             },
             {
-              "identifier": "216"
+              "identifier": "216",
+              "condition": "Épée de l'homme de cœur"
             }
           ]
         },
