@@ -14,5 +14,5 @@ export const addItem = (key, item) => {
     const inventory = getInventory(key);
     const items = new Set(inventory);
     items.add(item);
-    localStorage.setItem(key, JSON.stringify(Array.from(inventory)));
+    localStorage.setItem(key, JSON.stringify(Array.from(items)));
 };

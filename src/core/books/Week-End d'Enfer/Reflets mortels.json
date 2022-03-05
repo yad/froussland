@@ -94,7 +94,11 @@
               "identifier": "1"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ]
         },
         {
           "identifier": "6",
@@ -271,7 +275,11 @@
               "identifier": "1"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ]
         },
         {
           "identifier": "14",
@@ -396,7 +404,9 @@
         },
         {
           "identifier": "20",
-          "item": "Étiquette de la veste",
+          "items": [
+            "Étiquette de la veste"
+          ],
           "texts": [
             "Tu montres l’étiquette à Éric. Il l’examine longuement sous toutes les coutures. C’est drôle, ta grand-mère fait la même tête lorsqu’elle contemple la télécommande de son magnétoscope...",
             "« Tu crois que c’est un alphabet étranger ? dit-il. Je n’ai jamais rien vu de semblable ! »",
@@ -437,7 +447,9 @@
         },
         {
           "identifier": "22",
-          "item": "Étiquette de la veste",
+          "items": [
+            "Étiquette de la veste"
+          ],
           "texts": [
             "Mimi examine attentivement l’étiquette. Elle a du mal à cacher qu’elle n’y comprend rien !",
             "« Tu as déjà vu une telle écriture ? Moi, jamais ! Tu crois que c’est un alphabet étranger ? »",
@@ -515,7 +527,9 @@
         },
         {
           "identifier": "26",
-          "item": "Lettre codée",
+          "items": [
+            "Lettre codée"
+          ],
           "texts": [
             "Éric examine la lettre quelques instants puis te jette un regard désespéré.",
             "« Mais qu’est-ce que c’est que ce truc ? Mais... attends ! On dirait une écriture à l’envers ! Ça ne va pas être facile à déchiffrer ! »",
@@ -603,7 +617,9 @@
         },
         {
           "identifier": "30",
-          "item": "Lettre codée",
+          "items": [
+            "Lettre codée"
+          ],
           "texts": [
             "Mimi examine la lettre quelques instants puis te jette un regard interloqué.",
             "« Mais qu’est-ce que c’est que ce truc ?... Mais... attends ! On dirait une écriture à l’envers ! Ça ne va pas être facile à déchiffrer ! »",
@@ -858,7 +874,11 @@
               "identifier": "1"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ]
         },
         {
           "identifier": "43",
@@ -880,7 +900,11 @@
               "identifier": "1"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ]
         },
         {
           "identifier": "44",
@@ -1044,7 +1068,9 @@
         },
         {
           "identifier": "52",
-          "item": "Livre de Lépine",
+          "items": [
+            "Livre de Lépine"
+          ],
           "texts": [
             "Tu dégaines ton tazer, vises l’inconnu et appuies sur la détente. Les câbles se déroulent à une vitesse fulgurante et se fichent dans le torse de l’homme en gris. Les convulsions qui agitent son corps sont telles qu’il pousse des petits cris aigus. Soudain, il lâche son précieux livre qui tombe sur le sol. Tu bondis comme un fauve et t’empares de ce trésor. Vite, il faut fuir avant que votre ennemi ne reprenne ses esprits ! Vous dévalez quatre à quatre les marches menant au rez-de-chaussée, sortez de la maison et enfourchez vos scooters. — Ajoute le Livre de Lépine à ton inventaire. Mimi, va au 70. Éric, va au 79."
           ],
@@ -1397,7 +1423,9 @@
         },
         {
           "identifier": "72",
-          "item": "Livre de Lépine",
+          "items": [
+            "Livre de Lépine"
+          ],
           "texts": [
             "Tu dégaines ta bombe, vises l’inconnu et appuies sur le bouton du pulvérisateur. Un nuage de gaz toxique l’enveloppe. Victime d’une épouvantable quinte de toux, il lâche son précieux livre qui tombe sur le sol. Tu bondis comme un fauve et t’empares de ce trésor. Vite, il faut fuir avant que votre ennemi ne reprenne ses esprits ! Vous dévalez quatre à quatre les marches menant au rez-de-chaussée, sortez de la maison et enfourchez vos scooters. — Ajoute le Livre de Lépine à ton inventaire. Mimi, va au 70. Éric, va au 79."
           ],
@@ -2420,7 +2448,12 @@
               "identifier": "1"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine"
+          ]
         }
       ]
     },
@@ -3250,7 +3283,13 @@
               "identifier": "27"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine",
+            "Laissez-passer"
+          ]
         },
         {
           "identifier": "184",
@@ -3372,7 +3411,9 @@
         },
         {
           "identifier": "191",
-          "item": "Laissez-passer",
+          "items": [
+            "Laissez-passer"
+          ],
           "image": "/images/e9782014613377_i0041.jpg",
           "texts": [
             "Tu enfonces tes petits crocs dans le bras de l’homme en gris qui hurle de douleur !",
@@ -3642,7 +3683,9 @@
         },
         {
           "identifier": "206",
-          "item": "Laissez-passer",
+          "items": [
+            "Laissez-passer"
+          ],
           "image": "/images/e9782014613377_i0043.jpg",
           "texts": [
             "Tu improvises un plan audacieux. Tu brandis ton téléphone portable en direction de l’homme en gris et clames à haute voix :",
@@ -3747,7 +3790,10 @@
         },
         {
           "identifier": "212",
-          "item": "Brassard trèfle OU Brassard cœur",
+          "items": [
+            "Brassard trèfle",
+            "Brassard cœur"
+          ],
           "texts": [
             "Vous faites le tour du château et ne découvrez aucune autre entrée. Sous une grande fenêtre décorée de vitraux, des vêtements sèchent sur un long fil à linge. En t’approchant, tu aperçois deux uniformes sur lesquels sont cousus des brassards représentant un cœur rouge et deux bleus de travail avec des brassards représentant des trèfles noirs. Peut-être ces accessoires pourraient-ils vous permettre de pénétrer dans le château... — Tu ne peux porter qu’un seul brassard. Ajoute à ton inventaire soit le Brassard trèfle, soit le Brassard cœur, puis va parler aux gardes au 219."
           ],
@@ -3788,7 +3834,11 @@
         },
         {
           "identifier": "215",
-          "item": "Épée de l'homme de pique OU Épée de l'homme de cœur OU Épée de l'homme de carreau",
+          "items": [
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ],
           "texts": [
             "Ne pouvant pas faire confiance à un oiseau qui prétend être un chien, vous restez cachés dans les feuillages. Quelques minutes plus tard, la cohorte guerrière de la reine de cœur apparaît. Il y a là des milliers de cavaliers armés chevauchant des autruches et portant des étendards flamboyants. Au centre du défilé, tu aperçois la souveraine elle-même,\nperchée sur un éléphant. L’homme qui mène la troupe, un chevalier à l’armure ornée d’un cœur rouge, aperçoit l’oiseau Jubjub et approche de l’arbre.",
             "« Salut à toi, noble oiseau ! dit-il sur un ton théâtral. As-tu vu passer deux freluquets dans les environs ? Ce sont deux jeunes gens que nous recherchons pour leur infliger une bonne correction !",
@@ -3876,7 +3926,14 @@
               "identifier": "207"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Brassard trèfle",
+            "Brassard cœur",
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ]
         },
         {
           "identifier": "221",
@@ -3904,7 +3961,12 @@
               "identifier": "215"
             }
           ],
-          "isDead": true
+          "isDead": true,
+          "removeItems": [
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ]
         },
         {
           "identifier": "223",

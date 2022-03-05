@@ -96,8 +96,11 @@ const Paragraph = () => {
   }
 
   const selectParagraph = (newId) => {
-    if (paragraph.item) {
-      addItem(`/${series}/${title}/${character}`, paragraph.item);
+    if (paragraph.items) {
+      paragraph.items.forEach((item) => {
+        // TODO choice
+        addItem(`/${series}/${title}/${character}`, item);
+      });
     }
 
     if (newId) {
