@@ -2,6 +2,7 @@
   "title": "Week-End d'Enfer - Reflets mortels",
   "chapters": [
     {
+      "identifier": 1,
       "title": "Vendredi 17h27 : Mémé fait du solex",
       "paragraphs": [
         {
@@ -92,7 +93,8 @@
             {
               "identifier": "1"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "6",
@@ -268,7 +270,8 @@
             {
               "identifier": "1"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "14",
@@ -854,7 +857,8 @@
             {
               "identifier": "1"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "43",
@@ -875,7 +879,8 @@
             {
               "identifier": "1"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "44",
@@ -894,6 +899,7 @@
       ]
     },
     {
+      "identifier": 2,
       "title": "Samedi 8h39 : les ennuis commencent",
       "paragraphs": [
         {
@@ -1627,7 +1633,8 @@
             {
               "identifier": "47"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "85",
@@ -1785,7 +1792,8 @@
             {
               "identifier": "47"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "95",
@@ -1913,7 +1921,8 @@
             {
               "identifier": "47"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "103",
@@ -1924,7 +1933,8 @@
             {
               "identifier": "88"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "104",
@@ -2060,7 +2070,8 @@
             {
               "identifier": "88"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "112",
@@ -2209,7 +2220,8 @@
             {
               "identifier": "80"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "122",
@@ -2310,7 +2322,8 @@
             {
               "identifier": "47"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "128",
@@ -2334,7 +2347,8 @@
             {
               "identifier": "88"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "130",
@@ -2348,7 +2362,8 @@
             {
               "identifier": "80"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "131",
@@ -2404,11 +2419,13 @@
             {
               "identifier": "1"
             }
-          ]
+          ],
+          "isDead": true
         }
       ]
     },
     {
+      "identifier": 3,
       "title": "Samedi 15h02 : une leçon particulière",
       "paragraphs": [
         {
@@ -2677,6 +2694,7 @@
       ]
     },
     {
+      "identifier": 4,
       "title": "Samedi 19h12 : le grand départ",
       "paragraphs": [
         {
@@ -2900,7 +2918,8 @@
             {
               "identifier": "150"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "164",
@@ -2933,6 +2952,7 @@
       ]
     },
     {
+      "identifier": 5,
       "title": "Samedi 19h28 : de l’autre côté",
       "paragraphs": [
         {
@@ -3160,7 +3180,8 @@
             {
               "identifier": "178"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "180",
@@ -3196,6 +3217,7 @@
       ]
     },
     {
+      "identifier": 6,
       "title": "Samedi 23h41 : la sombre ville",
       "paragraphs": [
         {
@@ -3227,7 +3249,8 @@
             {
               "identifier": "27"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "184",
@@ -3274,7 +3297,8 @@
             {
               "identifier": "203"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "187",
@@ -3343,7 +3367,8 @@
             {
               "identifier": "203"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "191",
@@ -3454,7 +3479,8 @@
             {
               "identifier": "203"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "197",
@@ -3552,7 +3578,8 @@
             {
               "identifier": "203"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "202",
@@ -3610,7 +3637,8 @@
             {
               "identifier": "203"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "206",
@@ -3637,6 +3665,7 @@
       ]
     },
     {
+      "identifier": 7,
       "title": "Dimanche 8h47 : la reine de coeur",
       "paragraphs": [
         {
@@ -3713,7 +3742,8 @@
             {
               "identifier": "227"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "212",
@@ -3814,7 +3844,8 @@
             {
               "identifier": "225"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "219",
@@ -3844,7 +3875,8 @@
             {
               "identifier": "207"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "221",
@@ -3856,7 +3888,8 @@
             {
               "identifier": "209"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "222",
@@ -3870,7 +3903,8 @@
             {
               "identifier": "215"
             }
-          ]
+          ],
+          "isDead": true
         },
         {
           "identifier": "223",
@@ -4027,6 +4061,7 @@
       ]
     },
     {
+      "identifier": 8,
       "title": "Lundi 7h12 : la fin du voyage",
       "paragraphs": [
         {

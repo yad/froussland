@@ -87,9 +87,12 @@ const Paragraph = () => {
     .filter((nextParagraph) => !nextParagraph.condition
     || nextParagraph.condition === character
     || inventory.includes(nextParagraph.condition)
-  )];
+  )].map((nextParagraph) => ({...nextParagraph, "label": nextParagraph.identifier}));
+
   if (nextParagraphs.length === 0) {
-    nextParagraphs.push({});
+    nextParagraphs.push({ "label": "FIN !" });
+  } else if (nextParagraphs.length === 1) {
+    Object.assign(nextParagraphs[0], { "label": ">" });
   }
 
   const selectParagraph = (newId) => {
@@ -210,9 +213,9 @@ const Paragraph = () => {
               <BackpackIcon />
             </IconButton>
             <div style={{ textAlign: "center", width: "100%", visibility: open ? "hidden" : "visible" }}>
-              {nextParagraphs.map(({ identifier }, id) =>
+              {nextParagraphs.map(({ identifier, label }, id) =>
               (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
-                {nextParagraphs.length === 1 ? ">" : identifier}
+                {label}
               </Button>)
               )}
             </div>
