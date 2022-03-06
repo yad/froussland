@@ -97,9 +97,9 @@ const Paragraph = () => {
     }
   };
 
-  const [openItem, setOpenItem] = React.useState(false);
+  const [openItem, setOpenItem] = React.useState("");
   const handleClickItem = (item) => setOpenItem(item);
-  const handleCloseItem = () => setOpenItem(false);
+  const handleCloseItem = () => setOpenItem("");
 
   const goToNext = (newId) => {
     if (newId) {
