@@ -127,12 +127,10 @@ const Paragraph = () => {
   };
 
   const [openSelector, setOpenSelector] = React.useState(false);
-  const [selectedValue, setSelectedValue] = React.useState(null);
 
   const handleCloseSelector = (value) => {
     if (value) {
       setOpenSelector(false);
-      setSelectedValue(value);
       addItem(`/${series}/${title}/${character}`, value);
       goToNext(openSelector);
     }
