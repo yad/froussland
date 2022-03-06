@@ -20,6 +20,17 @@
               "identifier": "6",
               "condition": "Eric Brian"
             }
+          ],
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine",
+            "Laissez-passer",
+            "Brassard trèfle",
+            "Brassard cœur",
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
           ]
         },
         {
