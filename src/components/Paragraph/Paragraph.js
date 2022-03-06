@@ -17,7 +17,6 @@ import List from '@mui/material/List';
 import Divider from '@mui/material/Divider';
 import IconButton from '@mui/material/IconButton';
 import Close from '@mui/icons-material/Close';
-import BackpackIcon from '@mui/icons-material/Backpack';
 import ListItem from '@mui/material/ListItem';
 import ListItemText from '@mui/material/ListItemText';
 
@@ -238,15 +237,16 @@ const Paragraph = () => {
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={open}>
           <Toolbar>
-            <IconButton
+            <Button
               color="inherit"
+              style={{ margin: -10, backgroundColor: "#340029", position: "absolute" }}
               aria-label="open drawer"
               onClick={handleDrawerOpen}
               edge="start"
               sx={{ mr: 2, ...(open && { display: 'none' }) }}
             >
-              <BackpackIcon />
-            </IconButton>
+              Inv.
+            </Button>
             <div style={{ textAlign: "center", width: "100%", visibility: open ? "hidden" : "visible" }}>
               {nextParagraphs.map(({ identifier, label }, id) =>
               (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
