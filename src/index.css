@@ -7,3 +7,7 @@ body {
   background-attachment: fixed;
   background-position: center;
 }
+
+.css-m9glnp-MuiPaper-root-MuiDialog-paper {
+  background-color: #CECDC8!important;
+}

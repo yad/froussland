@@ -21,6 +21,7 @@ import ListItem from '@mui/material/ListItem';
 import ListItemText from '@mui/material/ListItemText';
 
 import Selector from "../Selector/index"
+import Item from "../Item/index"
 
 import { addItem, removeItems, getInventory } from "../../core/ItemManager"
 
@@ -136,6 +137,10 @@ const Paragraph = () => {
     }
   };
 
+  const [openItem, setOpenItem] = React.useState(false);
+  const handleClickItem = (item) => setOpenItem(item);
+  const handleCloseItem = () => setOpenItem(false);
+
   return (
     <Grid item xs={12} md={12}>
       <Drawer
@@ -160,7 +165,7 @@ const Paragraph = () => {
         <List>
           {inventory.map((item, index) => (<div key={index}>
             <ListItem button>
-              <ListItemText primary={item} />
+              <ListItemText primary={item} onClick={() => handleClickItem(item)} />
             </ListItem>
             <Divider />
           </div>))}
@@ -231,6 +236,11 @@ const Paragraph = () => {
         items={paragraph.items}
         openSelector={Boolean(openSelector)}
         onCloseSelector={handleCloseSelector}
+      />
+      <Item
+        item={openItem}
+        openItem={Boolean(openItem)}
+        onCloseItem={handleCloseItem}
       />
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={open}>
