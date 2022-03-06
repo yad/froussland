@@ -16,3 +16,12 @@ export const addItem = (key, item) => {
     items.add(item);
     localStorage.setItem(key, JSON.stringify(Array.from(items)));
 };
+
+export const removeItems = (key, itemsToRemove) => {
+    const inventory = getInventory(key);
+    const items = new Set(inventory);
+    itemsToRemove.forEach((itemToRemove) => {
+        items.delete(itemToRemove);
+    });
+    localStorage.setItem(key, JSON.stringify(Array.from(items)));
+};

@@ -21,7 +21,9 @@ import BackpackIcon from '@mui/icons-material/Backpack';
 import ListItem from '@mui/material/ListItem';
 import ListItemText from '@mui/material/ListItemText';
 
-import { addItem, getInventory } from "../../core/ItemManager"
+import Selector from "../Selector/index"
+
+import { addItem, removeItems, getInventory } from "../../core/ItemManager"
 
 const drawerWidth = 240;
 
@@ -69,8 +71,6 @@ const Paragraph = () => {
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
 
-  const inventory = getInventory(`/${series}/${title}/${character}`);
-
   const handleDrawerOpen = () => {
     setOpen(true);
   };
@@ -83,6 +83,15 @@ const Paragraph = () => {
 
   const id = params.get("id");
   const paragraph = getParagraphById(book, id);
+
+  if (paragraph.items) {
+    removeItems(`/${series}/${title}/${character}`, paragraph.items);
+  }
+  if (paragraph.removeItems) {
+    removeItems(`/${series}/${title}/${character}`, paragraph.removeItems);
+  }
+  const inventory = getInventory(`/${series}/${title}/${character}`);
+
   const nextParagraphs = [...paragraph.nextParagraphs
     .filter((nextParagraph) => !nextParagraph.condition
     || nextParagraph.condition === character
@@ -97,18 +106,37 @@ const Paragraph = () => {
 
   const selectParagraph = (newId) => {
     if (paragraph.items) {
-      paragraph.items.forEach((item) => {
-        // TODO choice
-        addItem(`/${series}/${title}/${character}`, item);
-      });
+      if (paragraph.items.length === 1) {
+        addItem(`/${series}/${title}/${character}`, paragraph.items[0]);
+        goToNext(newId);
+      } else {
+        setOpenSelector(newId);
+      }
     }
+    else {
+      goToNext(newId);
+    }
+  };
 
+  const goToNext = (newId) => {
     if (newId) {
       navigate(`/${series}/${title}/${character}?id=${newId}`);
     } else {
       navigate(`/${series}`);
     }
     window.scrollTo(0, 0);
+  };
+
+  const [openSelector, setOpenSelector] = React.useState(false);
+  const [selectedValue, setSelectedValue] = React.useState(null);
+
+  const handleCloseSelector = (value) => {
+    if (value) {
+      setOpenSelector(false);
+      setSelectedValue(value);
+      addItem(`/${series}/${title}/${character}`, value);
+      goToNext(openSelector);
+    }
   };
 
   return (
@@ -202,7 +230,11 @@ const Paragraph = () => {
           </Typography>
         </CardContent>
       </Card>
-
+      <Selector
+        items={paragraph.items}
+        openSelector={Boolean(openSelector)}
+        onCloseSelector={handleCloseSelector}
+      />
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
         <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={open}>
           <Toolbar>
