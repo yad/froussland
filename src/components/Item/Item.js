@@ -18,10 +18,10 @@ const images = {
     "Téléphone portable": "/images/e9782014613377_i0006.jpg",
     "Électropass": "/images/e9782014613377_i0005.jpg",
 
-    "Étiquette de la veste": "/images/e9782014613377_i0017",
-    "Lettre codée": "/images/e9782014613377_i0018",
+    "Étiquette de la veste": "/images/e9782014613377_i0017.jpg",
+    "Lettre codée": "/images/e9782014613377_i0018.jpg",
     "Livre de Lépine": null,
-    "Laissez-passer": "/images/e9782014613377_i0041",
+    "Laissez-passer": "/images/e9782014613377_i0041.jpg",
 
     "Brassard trèfle": null,
     "Brassard cœur": null,
