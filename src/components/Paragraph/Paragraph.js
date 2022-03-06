@@ -23,7 +23,8 @@ import ListItemText from '@mui/material/ListItemText';
 import Selector from "../Selector/index"
 import Item from "../Item/index"
 
-import { addItem, removeItems, getInventory } from "../../core/ItemManager"
+import { addItem, removeItems, getInventory } from "../../core/ItemManager";
+import { setProgress, getProgress } from "../../core/ProgressManager";
 
 const drawerWidth = 240;
 
@@ -71,6 +72,11 @@ const Paragraph = () => {
   const theme = useTheme();
   const [open, setOpen] = React.useState(false);
 
+  const book = require(`../../core/books/${series}/${title}.json`);
+
+  const id = params.get("id");
+  const paragraph = getParagraphById(book, id);
+
   const handleDrawerOpen = () => {
     setOpen(true);
   };
@@ -79,18 +85,49 @@ const Paragraph = () => {
     setOpen(false);
   };
 
-  const book = require(`../../core/books/${series}/${title}.json`);
+  const key = `/${series}/${title}/${character}`;
 
-  const id = params.get("id");
-  const paragraph = getParagraphById(book, id);
+  const [openSelector, setOpenSelector] = React.useState(false);
+
+  const handleCloseSelector = (value) => {
+    if (value) {
+      setOpenSelector(false);
+      addItem(key, value);
+      goToNext(openSelector);
+    }
+  };
+
+  const [openItem, setOpenItem] = React.useState(false);
+  const handleClickItem = (item) => setOpenItem(item);
+  const handleCloseItem = () => setOpenItem(false);
+
+  const goToNext = (newId) => {
+    if (newId) {
+      setProgress(key, newId);
+      navigate(`/${series}/${title}/${character}?id=${newId}`);
+    } else {
+      setProgress(key, "1");
+      navigate(`/${series}`);
+    }
+    window.scrollTo(0, 0);
+  };
+
+  React.useEffect(() => {
+    if (id === "1") {
+      const progress = getProgress(key);
+      if (progress !== "1") {
+        goToNext(progress);
+      }
+    }
+  });
 
   if (paragraph.items) {
-    removeItems(`/${series}/${title}/${character}`, paragraph.items);
+    removeItems(key, paragraph.items);
   }
   if (paragraph.removeItems) {
-    removeItems(`/${series}/${title}/${character}`, paragraph.removeItems);
+    removeItems(key, paragraph.removeItems);
   }
-  const inventory = getInventory(`/${series}/${title}/${character}`);
+  const inventory = getInventory(key);
 
   const nextParagraphs = [...paragraph.nextParagraphs
     .filter((nextParagraph) => !nextParagraph.condition
@@ -107,7 +144,7 @@ const Paragraph = () => {
   const selectParagraph = (newId) => {
     if (paragraph.items) {
       if (paragraph.items.length === 1) {
-        addItem(`/${series}/${title}/${character}`, paragraph.items[0]);
+        addItem(key, paragraph.items[0]);
         goToNext(newId);
       } else {
         setOpenSelector(newId);
@@ -117,29 +154,6 @@ const Paragraph = () => {
       goToNext(newId);
     }
   };
-
-  const goToNext = (newId) => {
-    if (newId) {
-      navigate(`/${series}/${title}/${character}?id=${newId}`);
-    } else {
-      navigate(`/${series}`);
-    }
-    window.scrollTo(0, 0);
-  };
-
-  const [openSelector, setOpenSelector] = React.useState(false);
-
-  const handleCloseSelector = (value) => {
-    if (value) {
-      setOpenSelector(false);
-      addItem(`/${series}/${title}/${character}`, value);
-      goToNext(openSelector);
-    }
-  };
-
-  const [openItem, setOpenItem] = React.useState(false);
-  const handleClickItem = (item) => setOpenItem(item);
-  const handleCloseItem = () => setOpenItem(false);
 
   return (
     <Grid item xs={12} md={12}>
