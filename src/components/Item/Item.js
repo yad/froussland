@@ -22,13 +22,21 @@ const images = {
     "Lettre codée": "/images/e9782014613377_i0018.jpg",
     "Livre de Lépine": null,
     "Laissez-passer": "/images/e9782014613377_i0041.jpg",
-
     "Brassard trèfle": null,
     "Brassard cœur": null,
-
     "Épée de l'homme de pique": null,
     "Épée de l'homme de cœur": null,
-    "Épée de l'homme de carreau": null
+    "Épée de l'homme de carreau": null,
+
+    "Échantillon de la pâtisserie": null,
+    "Échantillon du hangar": null,
+    "Bocal": null,
+    "Tube à essai": null,
+    "Trousseau de clefs": null,
+    "Lettre du bureau": null,
+    "Boîte à outils": null,
+    "Blanquette de veau": null,
+    "Crochet de fer": null
 };
 
 const Item = (props) => {
