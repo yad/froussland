@@ -17,14 +17,14 @@
         "title": "Reflets mortels",
         "description": "Derrière les miroirs, nos reflets rêvent de prendre notre place. Seuls Mimi et Eric peuvent encore déjouer les plans diaboliques de la reine de coeur...",
         "image": "/covers/weekend2.jpg",
-        "path": "./core/books/Week-End d'Enfer/Reflets mortels.json",
         "enabled": true
     },
     {
         "series": "Week-End d'Enfer",
-        "title": "Le Cauchemar de mme Henry",
+        "title": "Le Cauchemar de Mme Henry",
         "description": "Mme Henry, le prof de physique de Mimi et Eric, a disparu du jours au lendemain. Est-elle tombée dans les griffes du monstre qui terrorise la ville ?",
-        "image": "/covers/weekend3.jpg"
+        "image": "/covers/weekend3.jpg",
+        "enabled": true
     },
     {
         "series": "Week-End d'Enfer",
