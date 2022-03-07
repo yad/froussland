@@ -7,6 +7,23 @@
       "paragraphs": [
         {
           "identifier": "1",
+          "addItems": [
+            "Tazer",
+            "Bombe au poivre",
+            "Téléphone portable",
+            "Électropass"
+          ],
+          "removeItems": [
+            "Échantillon de la pâtisserie",
+            "Échantillon du hangar",
+            "Bocal",
+            "Tube à essai",
+            "Trousseau de clefs",
+            "Lettre du bureau",
+            "Boîte à outils",
+            "Blanquette de veau",
+            "Crochet de fer"
+          ],
           "texts": [
             "Au collège, il se produit parfois des phénomènes étranges sur lesquels le Phœnix ferait bien de se pencher. Comment expliquer qu’à chaque dernier cours de la semaine, tu n’arrives pas à te concentrer au point que les paroles de ta prof de français, Mme Laforge, entrent par une oreille et ressortent par l’autre ? En ce moment même, tu te trouves dans la salle de cours, les coudes posés sur ta table de sorte que tes mains puissent soutenir ta tête. Dans un ultime effort, tu essaies de faire le vide autour de toi pour comprendre ce que la pauvre femme tente de vous dire.",
             "« Bla, bla, bla ! dit Mme Laforge en te regardant fixement, l’air un peu sévère. Bla, bla, bla, bla ? » Aïe ! Au ton employé par ton professeur, on dirait qu’il s’agit là d’une question ! Et c’est à toi qu’elle est posée ! Te voilà dans de beaux draps ! Tu lances des regards désespérés à tes voisins pour qu’ils te viennent en aide, mais ils ont l’air totalement absents, perdus qu’ils sont dans la contemplation de l’horloge qui égrène les dernières secondes de la semaine. Soudain, la sonnerie annonçant la fin des cours retentit et des cris enthousiastes résonnent dans tout le collège. Sans demander ton reste, tu saisis ta besace et files vers la sortie d’un pas décidé.",
@@ -22,17 +39,6 @@
               "identifier": "15",
               "condition": "Eric Brian"
             }
-          ],
-          "removeItems": [
-            "Échantillon de la pâtisserie",
-            "Échantillon du hangar",
-            "Bocal",
-            "Tube à essai",
-            "Trousseau de clefs",
-            "Lettre du bureau",
-            "Boîte à outils",
-            "Blanquette de veau",
-            "Crochet de fer"
           ]
         },
         {
@@ -739,7 +745,7 @@
         },
         {
           "identifier": "40",
-          "items": [
+          "chooseItems": [
             "Échantillon de la pâtisserie"
           ],
           "texts": [
@@ -796,7 +802,7 @@
         },
         {
           "identifier": "43",
-          "items": [
+          "chooseItems": [
             "Échantillon du hangar"
           ],
           "texts": [
@@ -846,7 +852,7 @@
         },
         {
           "identifier": "46",
-          "items": [
+          "chooseItems": [
             "Échantillon de la pâtisserie"
           ],
           "image": "/images/e9782014613360_i0018.jpg",
@@ -1313,7 +1319,7 @@
         },
         {
           "identifier": "71",
-          "items": [
+          "chooseItems": [
             "Bocal"
           ],
           "texts": [
@@ -1415,7 +1421,7 @@
         },
         {
           "identifier": "76",
-          "items": [
+          "chooseItems": [
             "Tube à essai"
           ],
           "texts": [
@@ -2178,7 +2184,7 @@
         },
         {
           "identifier": "121",
-          "items": [
+          "chooseItems": [
             "Trousseau de clefs"
           ],
           "texts": [
@@ -2410,7 +2416,7 @@
         },
         {
           "identifier": "135",
-          "items": [
+          "chooseItems": [
             "Lettre du bureau"
           ],
           "texts": [
@@ -2616,7 +2622,7 @@
         },
         {
           "identifier": "146",
-          "items": [
+          "chooseItems": [
             "Boîte à outils"
           ],
           "texts": [
@@ -2691,6 +2697,12 @@
         },
         {
           "identifier": "151",
+          "removeItems": [
+            "Lettre du bureau",
+            "Boîte à outils",
+            "Blanquette de veau",
+            "Crochet de fer"
+          ],
           "texts": [
             "Tu atteins la passerelle qui oscille dangereusement à chacun de tes pas. Cette vieille structure est vraiment sur le point de s’écrouler ! Tu avances prudemment vers les fenêtres lorsque un énorme morceau de métal se détache et va s’écraser trois mètres plus bas dans un fracas assourdissant. Voilà qui n’est pas très discret ! Aussitôt, une voix te parvient d’une fenêtre située à l’autre bout de la passerelle.",
             "« El Lobo, mon ami ! Tou as entendou lé brouit dans l’escalier ? Va yéter ouné coup d’œil, s’il té plaît. » Un géant chauve vêtu d’un costume gris satiné enjambe le rebord de la fenêtre et déboule sur la passerelle. Incapable de soutenir le poids de ce lascard, l’édifice métallique s’écroule dans un bruit d’enfer.",
@@ -2701,17 +2713,11 @@
               "identifier": "124"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Lettre du bureau",
-            "Boîte à outils",
-            "Blanquette de veau",
-            "Crochet de fer"
-          ]
+          "isDead": true
         },
         {
           "identifier": "152",
-          "items": [
+          "chooseItems": [
             "Blanquette de veau"
           ],
           "texts": [
@@ -2815,7 +2821,7 @@
         },
         {
           "identifier": "159",
-          "items": [
+          "chooseItems": [
             "Crochet de fer"
           ],
           "texts": [
@@ -2918,6 +2924,12 @@
         },
         {
           "identifier": "165",
+          "removeItems": [
+            "Lettre du bureau",
+            "Boîte à outils",
+            "Blanquette de veau",
+            "Crochet de fer"
+          ],
           "texts": [
             "Au moment où tu t’apprêtes à quitter la salle de bains, la porte s’ouvre et El Lobo se jette sur toi armé d’une corde de piano.",
             "« Vas-y, fais ton travail, mon toueur préféré, hurle Don Frasquito dans le dos de ton ennemi.",
@@ -2930,13 +2942,7 @@
               "identifier": "124"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Lettre du bureau",
-            "Boîte à outils",
-            "Blanquette de veau",
-            "Crochet de fer"
-          ]
+          "isDead": true
         },
         {
           "identifier": "166",
@@ -3915,6 +3921,9 @@
         },
         {
           "identifier": "224",
+          "removeItems": [
+            "Bombe au poivre"
+          ],
           "texts": [
             "23 heures, 59 minutes...",
             "Au moment où le nuage de gaz atteint la torche de Chicho, il se transforme en bourrasque de feu qui enveloppe ton ennemi. Tu lâches ton arme et bondis en arrière pour éviter que les flammes ne t’atteignent. Chicho est transformé en torche humaine ! Hurlant comme un possédé, il plonge dans les eaux du marais... pour ne jamais reparaître ! Les sables mouvants ont eu raison de lui ! Horrifié par ce spectacle, Don Frasquito quitte son poste pour dévaler la colline, bien décidé à te liquider une bonne fois pour toutes. Müller, lui, continue à tourner la manivelle de sa machine infernale...",
@@ -3928,9 +3937,6 @@
             {
               "identifier": "235"
             }
-          ],
-          "removeItems": [
-            "Bombe au poivre"
           ]
         },
         {

@@ -1,15 +1,8 @@
-const defaultInventory = [
-    "Tazer",
-    "Bombe au poivre",
-    "Téléphone portable",
-    "Électropass"
-];
-
 const getKey = (key) => `inventory--${key}`;
 
 export const getInventory = (key) => {
     const save = localStorage.getItem(getKey(key));
-    return save ? JSON.parse(save) : defaultInventory;
+    return save ? JSON.parse(save) : [];
 };
 
 export const addItem = (key, item) => {
@@ -18,6 +11,8 @@ export const addItem = (key, item) => {
     items.add(item);
     localStorage.setItem(getKey(key), JSON.stringify(Array.from(items)));
 };
+
+export const addItems = (key, items) => items.forEach((item) => addItem(key, item));
 
 export const removeItems = (key, itemsToRemove) => {
     const inventory = getInventory(key);

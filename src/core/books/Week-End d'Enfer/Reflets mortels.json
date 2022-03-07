@@ -7,6 +7,23 @@
       "paragraphs": [
         {
           "identifier": "1",
+          "addItems": [
+            "Tazer",
+            "Bombe au poivre",
+            "Téléphone portable",
+            "Électropass"
+          ],
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine",
+            "Laissez-passer",
+            "Brassard trèfle",
+            "Brassard cœur",
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ],
           "texts": [
             "Il ne te reste plus que trois minutes à attendre avant de sortir de cette maudite salle de cours et dire au revoir au collège pour deux longues journées. Trois minutes... mais quelles minutes ! Elle s’étirent interminablement et tu as beau fixer la pendule, tu ne parviens pas à accélérer la cadence de cette trotteuse diabolique ! Que le monde est mal fait ! Dire que les derniers jours des vacances d’été sont si courts ! Ta prof de Français, Mme Laforge, a l’air aussi impatiente que toi et tes camarades. De temps à autre, elle fixe le petit sac de voyage posé à gauche de son bureau... Elle s’apprête à partir en week-end ! Au moins, tu as la certitude que le cours ne se poursuivra pas au-delà de l’heure prévue ! Soudain, la sonnerie marquant la fin de la journée retentit et un concert de braillements envahit tout le collège. Mme Laforge bondit comme une tigresse, s’empare de son sac et atteint la porte de sortie la première, tous les élèves de la classe à ses trousses. Finalement, tu sors en dernière position et suis calmement le doux parcours qui conduit vers la sortie.",
             " — Mimi, va au 4. Éric, va au 6."
@@ -20,17 +37,6 @@
               "identifier": "6",
               "condition": "Eric Brian"
             }
-          ],
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée",
-            "Livre de Lépine",
-            "Laissez-passer",
-            "Brassard trèfle",
-            "Brassard cœur",
-            "Épée de l'homme de pique",
-            "Épée de l'homme de cœur",
-            "Épée de l'homme de carreau"
           ]
         },
         {
@@ -88,6 +94,10 @@
         },
         {
           "identifier": "5",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ],
           "texts": [
             "Tant pis pour M. Georges et tant mieux pour les forces du Mal ! Cette fois, personne ne te gâchera le week-end ! Tu files dans ta chambre, enfiles ta tenue de supporteur et allumes ton ordinateur pour jouer un peu en attendant de partir pour le stade. Une demi-heure plus tard, le téléphone sonne.",
             "« Allô ?",
@@ -105,11 +115,7 @@
               "identifier": "1"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée"
-          ]
+          "isDead": true
         },
         {
           "identifier": "6",
@@ -267,6 +273,10 @@
         },
         {
           "identifier": "13",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ],
           "texts": [
             "L’envie de te rendre à cette boum est décidément trop forte. Au diable le Phœnix !",
             "« D’accord Flo, je vais m’arranger pour venir...",
@@ -286,11 +296,7 @@
               "identifier": "1"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée"
-          ]
+          "isDead": true
         },
         {
           "identifier": "14",
@@ -415,7 +421,7 @@
         },
         {
           "identifier": "20",
-          "items": [
+          "chooseItems": [
             "Étiquette de la veste"
           ],
           "texts": [
@@ -458,7 +464,7 @@
         },
         {
           "identifier": "22",
-          "items": [
+          "chooseItems": [
             "Étiquette de la veste"
           ],
           "texts": [
@@ -538,7 +544,7 @@
         },
         {
           "identifier": "26",
-          "items": [
+          "chooseItems": [
             "Lettre codée"
           ],
           "texts": [
@@ -628,7 +634,7 @@
         },
         {
           "identifier": "30",
-          "items": [
+          "chooseItems": [
             "Lettre codée"
           ],
           "texts": [
@@ -865,6 +871,10 @@
         },
         {
           "identifier": "42",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ],
           "texts": [
             "Trop c’est trop ! Tu refuses de manquer la soirée de Florence. Tu quittes la table de conférence et te diriges vers la porte de sortie. Bouche bée, Éric ouvre des yeux ronds comme des soucoupes.",
             "« Mais qu’est-ce que tu fais, Mimi ? Je me permets de te rappeler qu’on a du boulot !",
@@ -885,14 +895,14 @@
               "identifier": "1"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée"
-          ]
+          "isDead": true
         },
         {
           "identifier": "43",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée"
+          ],
           "texts": [
             "Trop c’est trop ! Tu refuses de manquer ce super match ! Tu quittes la table de conférence et te diriges vers la porte de sortie. Bouche bée, Mimi ouvre des yeux ronds comme des soucoupes.",
             "« Mais qu’est-ce que tu fais, Éric ? Je me permets de te rappeler qu’on a du boulot !",
@@ -911,11 +921,7 @@
               "identifier": "1"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée"
-          ]
+          "isDead": true
         },
         {
           "identifier": "44",
@@ -1079,7 +1085,7 @@
         },
         {
           "identifier": "52",
-          "items": [
+          "chooseItems": [
             "Livre de Lépine"
           ],
           "texts": [
@@ -1434,7 +1440,7 @@
         },
         {
           "identifier": "72",
-          "items": [
+          "chooseItems": [
             "Livre de Lépine"
           ],
           "texts": [
@@ -2444,6 +2450,11 @@
         },
         {
           "identifier": "133",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine"
+          ],
           "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Qu’est-ce que vous avez bien pu oublier ? En tout cas, une chose est sûre : vous êtes passés à côté d’un indice important... La mort dans l’âme, tu composes le numéro de Fred.",
@@ -2459,12 +2470,7 @@
               "identifier": "1"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée",
-            "Livre de Lépine"
-          ]
+          "isDead": true
         }
       ]
     },
@@ -3286,6 +3292,12 @@
         },
         {
           "identifier": "183",
+          "removeItems": [
+            "Étiquette de la veste",
+            "Lettre codée",
+            "Livre de Lépine",
+            "Laissez-passer"
+          ],
           "texts": [
             "Quelle poisse ! Tu as manqué un indice essentiel au début de ton enquête ! Tu n’as plus aucune chance de déjouer le complot de l’homme en gris... Tu vas finir tes jours prisonnier de cet univers cauchemardesque. Avec un peu de chance et beaucoup d’entraînement, tu pourras peut-être trouver un emploi à la Manufacture royale des reflets... — Reprends ton enquête au 27. Que de chemin parcouru pour rien !"
           ],
@@ -3294,13 +3306,7 @@
               "identifier": "27"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée",
-            "Livre de Lépine",
-            "Laissez-passer"
-          ]
+          "isDead": true
         },
         {
           "identifier": "184",
@@ -3422,7 +3428,7 @@
         },
         {
           "identifier": "191",
-          "items": [
+          "chooseItems": [
             "Laissez-passer"
           ],
           "image": "/images/e9782014613377_i0041.jpg",
@@ -3694,7 +3700,7 @@
         },
         {
           "identifier": "206",
-          "items": [
+          "chooseItems": [
             "Laissez-passer"
           ],
           "image": "/images/e9782014613377_i0043.jpg",
@@ -3801,7 +3807,7 @@
         },
         {
           "identifier": "212",
-          "items": [
+          "chooseItems": [
             "Brassard trèfle",
             "Brassard cœur"
           ],
@@ -3845,7 +3851,7 @@
         },
         {
           "identifier": "215",
-          "items": [
+          "chooseItems": [
             "Épée de l'homme de pique",
             "Épée de l'homme de cœur",
             "Épée de l'homme de carreau"
@@ -3926,6 +3932,13 @@
         },
         {
           "identifier": "220",
+          "removeItems": [
+            "Brassard trèfle",
+            "Brassard cœur",
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ],
           "texts": [
             "La reine pénètre dans la salle, suivie d’une meute de laquais. Elle s’approche de vous, vous examine longuement puis déclare :",
             "« Ah ! Les voilà ces deux petits espions ! Il est grand temps qu’ils soient jugés. Je vais donc délibérer. » Apparemment, vous n’aurez pas droit à l’assistance d’un avocat ! La reine se masse les tempes quelques instants puis poursuit.",
@@ -3937,14 +3950,7 @@
               "identifier": "207"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Brassard trèfle",
-            "Brassard cœur",
-            "Épée de l'homme de pique",
-            "Épée de l'homme de cœur",
-            "Épée de l'homme de carreau"
-          ]
+          "isDead": true
         },
         {
           "identifier": "221",
@@ -3961,6 +3967,11 @@
         },
         {
           "identifier": "222",
+          "removeItems": [
+            "Épée de l'homme de pique",
+            "Épée de l'homme de cœur",
+            "Épée de l'homme de carreau"
+          ],
           "texts": [
             "Le chevalier de cœur assène un coup violent au Jabberwock. Aussitôt, il se dégonfle comme un ballon de baudruche et rend l’âme en poussant une longue plainte déchirante. La reine ne se sent plus de joie.",
             "« Mon bon chevalier ! Ne vous arrêtez pas en si bon chemin ! Coupez la tête des ces deux impertinents !",
@@ -3972,12 +3983,7 @@
               "identifier": "215"
             }
           ],
-          "isDead": true,
-          "removeItems": [
-            "Épée de l'homme de pique",
-            "Épée de l'homme de cœur",
-            "Épée de l'homme de carreau"
-          ]
+          "isDead": true
         },
         {
           "identifier": "223",

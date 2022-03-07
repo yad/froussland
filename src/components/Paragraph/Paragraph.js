@@ -23,7 +23,7 @@ import ListItemText from '@mui/material/ListItemText';
 import Selector from "../Selector/index"
 import Item from "../Item/index"
 
-import { addItem, removeItems, getInventory } from "../../core/ItemManager";
+import { addItem, addItems, removeItems, getInventory } from "../../core/ItemManager";
 import { setProgress, getProgress } from "../../core/ProgressManager";
 
 const drawerWidth = 240;
@@ -121,8 +121,11 @@ const Paragraph = () => {
     }
   });
 
-  if (paragraph.items) {
-    removeItems(key, paragraph.items);
+  if (paragraph.addItems) {
+    addItems(key, paragraph.addItems);
+  }
+  if (paragraph.chooseItems) {
+    removeItems(key, paragraph.chooseItems);
   }
   if (paragraph.removeItems) {
     removeItems(key, paragraph.removeItems);
@@ -142,9 +145,9 @@ const Paragraph = () => {
   }
 
   const selectParagraph = (newId) => {
-    if (paragraph.items) {
-      if (paragraph.items.length === 1) {
-        addItem(key, paragraph.items[0]);
+    if (paragraph.chooseItems) {
+      if (paragraph.chooseItems.length === 1) {
+        addItem(key, paragraph.chooseItems[0]);
         goToNext(newId);
       } else {
         setOpenSelector(newId);
@@ -247,7 +250,7 @@ const Paragraph = () => {
         </CardContent>
       </Card>
       <Selector
-        items={paragraph.items}
+        items={paragraph.chooseItems}
         openSelector={Boolean(openSelector)}
         onCloseSelector={handleCloseSelector}
       />
