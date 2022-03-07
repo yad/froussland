@@ -135,8 +135,15 @@ const Paragraph = () => {
   const nextParagraphs = [...paragraph.nextParagraphs
     .filter((nextParagraph) => !nextParagraph.condition
     || nextParagraph.condition === character
+    || nextParagraph.condition === "hidden"
     || inventory.includes(nextParagraph.condition)
-  )].map((nextParagraph) => ({...nextParagraph, "label": nextParagraph.identifier}));
+  )].map((nextParagraph) => {
+
+    return {
+      ...nextParagraph,
+      "label": nextParagraph.condition === "hidden" ? "N° ?" : nextParagraph.identifier
+    };
+  });
 
   if (nextParagraphs.length === 0) {
     nextParagraphs.push({ "label": "FIN !" });
@@ -145,7 +152,10 @@ const Paragraph = () => {
   }
 
   const selectParagraph = (newId) => {
-    if (paragraph.chooseItems) {
+    if (paragraph.nextParagraphs.find(p => p.identifier ===  newId).condition === "hidden") {
+      //todo https://mui.com/components/text-fields/
+      console.log(newId);
+    } else if (paragraph.chooseItems) {
       if (paragraph.chooseItems.length === 1) {
         addItem(key, paragraph.chooseItems[0]);
         goToNext(newId);
