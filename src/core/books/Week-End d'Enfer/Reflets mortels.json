@@ -2450,11 +2450,6 @@
         },
         {
           "identifier": "133",
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée",
-            "Livre de Lépine"
-          ],
           "image": "/images/e9782014613377_i0030.jpg",
           "texts": [
             "Qu’est-ce que vous avez bien pu oublier ? En tout cas, une chose est sûre : vous êtes passés à côté d’un indice important... La mort dans l’âme, tu composes le numéro de Fred.",
@@ -3292,12 +3287,6 @@
         },
         {
           "identifier": "183",
-          "removeItems": [
-            "Étiquette de la veste",
-            "Lettre codée",
-            "Livre de Lépine",
-            "Laissez-passer"
-          ],
           "texts": [
             "Quelle poisse ! Tu as manqué un indice essentiel au début de ton enquête ! Tu n’as plus aucune chance de déjouer le complot de l’homme en gris... Tu vas finir tes jours prisonnier de cet univers cauchemardesque. Avec un peu de chance et beaucoup d’entraînement, tu pourras peut-être trouver un emploi à la Manufacture royale des reflets... — Reprends ton enquête au 27. Que de chemin parcouru pour rien !"
           ],
@@ -3967,11 +3956,6 @@
         },
         {
           "identifier": "222",
-          "removeItems": [
-            "Épée de l'homme de pique",
-            "Épée de l'homme de cœur",
-            "Épée de l'homme de carreau"
-          ],
           "texts": [
             "Le chevalier de cœur assène un coup violent au Jabberwock. Aussitôt, il se dégonfle comme un ballon de baudruche et rend l’âme en poussant une longue plainte déchirante. La reine ne se sent plus de joie.",
             "« Mon bon chevalier ! Ne vous arrêtez pas en si bon chemin ! Coupez la tête des ces deux impertinents !",
