@@ -19,10 +19,10 @@ const App = () => {
       <Container maxWidth="lg">
         <main className="App">
           <Routes>
-            <Route path="/:series/:title/:character" element={<Paragraph></Paragraph>} />
-            <Route path="/:series/:title" element={<List></List>} />
-            <Route path="/:series" element={<List></List>} />
-            <Route path="/" element={<List></List>} />
+            <Route path="/:series/:title/:character" element={<Paragraph/>} />
+            <Route path="/:series/:title" element={<List/>} />
+            <Route path="/:series" element={<List/>} />
+            <Route path="/" element={<List/>} />
           </Routes>
         </main>
       </Container>
