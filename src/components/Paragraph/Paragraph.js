@@ -19,8 +19,10 @@ import IconButton from '@mui/material/IconButton';
 import Close from '@mui/icons-material/Close';
 import ListItem from '@mui/material/ListItem';
 import ListItemText from '@mui/material/ListItemText';
+import Icon from '@mui/material/Icon';
 
-import Selector from "../Selector/index"
+import Number from "../Number/index";
+import Selector from "../Selector/index";
 import Item from "../Item/index"
 
 import { addItem, addItems, removeItems, getInventory } from "../../core/ItemManager";
@@ -70,25 +72,23 @@ const Paragraph = () => {
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const theme = useTheme();
-  const [open, setOpen] = React.useState(false);
 
   const book = require(`../../core/books/${series}/${title}.json`);
 
-  const id = params.get("id");
+  const key = `/${series}/${title}/${character}`;
+  const id = params.get("id") || "1";
   const paragraph = getParagraphById(book, id);
 
+  const [openDrawer, setOpenDrawer] = React.useState(false);
   const handleDrawerOpen = () => {
-    setOpen(true);
+    setOpenDrawer(true);
   };
-
   const handleDrawerClose = () => {
-    setOpen(false);
+    setOpenDrawer(false);
   };
 
-  const key = `/${series}/${title}/${character}`;
 
   const [openSelector, setOpenSelector] = React.useState(false);
-
   const handleCloseSelector = (value) => {
     if (value) {
       setOpenSelector(false);
@@ -97,9 +97,20 @@ const Paragraph = () => {
     }
   };
 
+
+  const [openNumber, setOpenNumber] = React.useState(false);
+  const handleCloseNumber = (value) => {
+    setOpenNumber(false);
+    if (value) {
+      goToNext(openNumber);
+    }
+  };
+
+
   const [openItem, setOpenItem] = React.useState("");
   const handleClickItem = (item) => setOpenItem(item);
   const handleCloseItem = () => setOpenItem("");
+
 
   const goToNext = (newId) => {
     if (newId) {
@@ -112,24 +123,20 @@ const Paragraph = () => {
     window.scrollTo(0, 0);
   };
 
+
   React.useEffect(() => {
-    if (id === "1") {
+    if (!params.get("id")) {
       const progress = getProgress(key);
-      if (progress !== "1") {
-        goToNext(progress);
-      }
+      goToNext(progress);
     }
   });
 
-  if (paragraph.addItems) {
-    addItems(key, paragraph.addItems);
-  }
-  if (paragraph.chooseItems) {
-    removeItems(key, paragraph.chooseItems);
-  }
-  if (paragraph.removeItems) {
-    removeItems(key, paragraph.removeItems);
-  }
+
+  paragraph.addItems && addItems(key, paragraph.addItems);
+  paragraph.chooseItems && removeItems(key, paragraph.chooseItems);
+  paragraph.removeItems && removeItems(key, paragraph.removeItems);
+
+
   const inventory = getInventory(key);
 
   const nextParagraphs = [...paragraph.nextParagraphs
@@ -138,7 +145,6 @@ const Paragraph = () => {
     || nextParagraph.condition === "hidden"
     || inventory.includes(nextParagraph.condition)
   )].map((nextParagraph) => {
-
     return {
       ...nextParagraph,
       "label": nextParagraph.condition === "hidden" ? "N° ?" : nextParagraph.identifier
@@ -151,10 +157,13 @@ const Paragraph = () => {
     Object.assign(nextParagraphs[0], { "label": ">" });
   }
 
+
   const selectParagraph = (newId) => {
-    if (paragraph.nextParagraphs.find(p => p.identifier ===  newId).condition === "hidden") {
-      //todo https://mui.com/components/text-fields/
-      console.log(newId);
+    if (!newId) {
+      goToNext(newId);
+    }
+    else if (paragraph.nextParagraphs.find(p => p.identifier ===  newId).condition === "hidden") {
+      setOpenNumber(newId);
     } else if (paragraph.chooseItems) {
       if (paragraph.chooseItems.length === 1) {
         addItem(key, paragraph.chooseItems[0]);
@@ -167,6 +176,7 @@ const Paragraph = () => {
       goToNext(newId);
     }
   };
+
 
   return (
     <Grid item xs={12} md={12}>
@@ -181,7 +191,7 @@ const Paragraph = () => {
         }}
         variant="persistent"
         anchor="left"
-        open={open}
+        open={openDrawer}
       >
         <DrawerHeader>
           <IconButton onClick={handleDrawerClose}>
@@ -198,7 +208,7 @@ const Paragraph = () => {
           </div>))}
         </List>
       </Drawer>
-      <Card open={open}
+      <Card open={openDrawer}
         sx={{
           display: 'flex',
           flexDirection: {
@@ -264,25 +274,36 @@ const Paragraph = () => {
         openSelector={Boolean(openSelector)}
         onCloseSelector={handleCloseSelector}
       />
+      <Number
+        hidden={openNumber}
+        openNumber={Boolean(openNumber)}
+        onCloseNumber={handleCloseNumber}
+      />
       <Item
         item={openItem}
         openItem={Boolean(openItem)}
         onCloseItem={handleCloseItem}
       />
       <Paper sx={{ position: 'fixed', bottom: 0, left: 0, right: 0 }} elevation={3}>
-        <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={open}>
+        <AppBar position="static" style={{ backgroundColor: "#989898", bottom: 0 }} open={openDrawer}>
           <Toolbar>
             <Button
               color="inherit"
-              style={{ margin: -10, backgroundColor: "#340029", position: "absolute" }}
+              style={{ left: 0, height: "100%", backgroundColor: "#340029", position: "absolute" }}
               aria-label="open drawer"
               onClick={handleDrawerOpen}
               edge="start"
-              sx={{ mr: 2, ...(open && { display: 'none' }) }}
+              sx={{
+                mr: 2,
+                '& .MuiIcon-root': { height: '100%', width: '100%' },
+                ...(openDrawer && { display: 'none' })
+              }}
             >
-              Inv.
+              <Icon>
+                <img src="/logo-weekend.svg" style={{ height: "100%", width: "100%" }} alt="" />
+              </Icon>
             </Button>
-            <div style={{ textAlign: "center", width: "100%", visibility: open ? "hidden" : "visible" }}>
+            <div style={{ textAlign: "center", width: "100%", visibility: openDrawer ? "hidden" : "visible" }}>
               {nextParagraphs.map(({ identifier, label }, id) =>
               (<Button style={{ margin: 2, backgroundColor: "#340029" }} key={id} variant="contained" onClick={() => selectParagraph(identifier)}>
                 {label}
