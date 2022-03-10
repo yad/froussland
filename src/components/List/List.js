@@ -32,7 +32,7 @@ const List = () => {
         if (character) {
             // not used
         } else if (title) {
-            navigate(`/${series}/${title}/${item.title}?id=1`);
+            navigate(`/${series}/${title}/${item.title}`);
         } else if (series) {
             navigate(`/${series}/${item.title}`);
         } else {
