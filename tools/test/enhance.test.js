@@ -98,3 +98,10 @@ test('les règles utilisées sont enregistrées pour repérer les règles périm
   assert.deepEqual([...usage].sort(), ['dead:6', 'hidden:6']);
   assert.deepEqual(listRuleKeys(rules).filter((key) => !usage.has(key)), ['inventory:3']);
 });
+
+test('« va au paragraphe correspondant » exige une règle hidden', () => {
+  const lines = ['Si tu connais le numéro, va au paragraphe correspondant.', 'Sinon, va au 4.'];
+  assert.throws(() => run({}, '9', lines), /hidden/);
+  const p = run({ hidden: { 9: [{ identifier: '185', condition: HIDDEN }] } }, '9', lines);
+  assert.deepEqual(p.nextParagraphs, [{ identifier: '4' }, { identifier: '185', condition: HIDDEN }]);
+});

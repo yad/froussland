@@ -82,6 +82,10 @@ export default {
 
   // Suite à saisir au clavier : le numéro n'est pas écrit dans le livre.
   hidden: {
+    // Même énigme (numéro de la borne de l'attaque) aux quatre endroits où le livre la pose.
     173: [{ identifier: '185', condition: HIDDEN }],
+    175: [{ identifier: '185', condition: HIDDEN }],
+    184: [{ identifier: '185', condition: HIDDEN }],
+    186: [{ identifier: '185', condition: HIDDEN }],
   },
 };

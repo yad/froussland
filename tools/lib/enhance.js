@@ -68,6 +68,12 @@ export const enhanceParagraph = (rules, paragraph, lines, log, usage = new Set()
   }
 
   const hidden = rules.hidden?.[paragraph.identifier];
+  if (!hidden && /paragraphe correspondant/i.test(allLines)) {
+    throw new GeneratorError(
+      `${where} : le texte renvoie à un numéro que le lecteur doit trouver lui-même ` +
+        `(« paragraphe correspondant ») : déclarer une règle « hidden » : ${allLines}`,
+    );
+  }
   if (hidden) usage.add(`hidden:${paragraph.identifier}`);
   hidden?.forEach((next) => nexts.push({ ...next }));
 
