@@ -1,70 +1,57 @@
-# Getting Started with Create React App
+# Frouss' Land
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Des livres dont tu es le héros (Week-End d'Enfer, bientôt Timothy Maclean), à lire sur téléphone.
+La progression et le sac à dos sont enregistrés dans le navigateur (par livre et par personnage).
 
-## Available Scripts
+## Stack
 
-In the project directory, you can run:
+React 19 · React Router 8 · Material UI 9 · Vite 8 · Vitest · ESLint 10 (Node ≥ 22.22)
 
-### `npm start`
+## Commandes
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm run dev       # serveur de développement
+npm run build     # build de production dans /build
+npm run preview   # sert le build
+npm test          # tests (logique du jeu + parcours dans le lecteur)
+npm run lint
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Organisation
 
-### `npm test`
+- `src/core/game.js` : règles du livre-jeu (choix conditionnels, objets, numéros cachés), pures et testées.
+- `src/core/library.js` : séries, livres, personnages ; chaque livre est chargé à la demande.
+- `src/core/inventory.js`, `progress.js`, `storage.js` : sauvegarde (localStorage, tolérant aux erreurs).
+- `src/components/` : écrans (`Library`, `Reader`) et boîtes de dialogue.
+- `src/core/books/` : le contenu des livres en JSON.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Ajouter un livre
 
-### `npm run build`
+1. Générer `src/core/books/<Série>/<Titre>.json` depuis l'epub (voir ci-dessous).
+2. Déclarer le livre dans `src/core/books/books.json` avec `"enabled": true`.
+3. Mettre les images dans `public/images/` et les couvertures dans `public/covers/`.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Générer les livres depuis les epub (`tools/`)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Les JSON de `src/core/books/<Série>/` sont **générés** : ne les modifiez pas à la main, corrigez
+la source ou les règles du livre puis régénérez. Le générateur (ancien projet .NET
+`froussland-generator`, porté en Node) lit les chapitres XHTML des epub, en déduit les suites
+(« va au 53 »), les objets, les morts et les numéros cachés, et vérifie que tous les renvois existent.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run tools:install     # une seule fois (installe cheerio dans tools/)
+npm run generate          # écrit src/core/books/**/*.json
+npm run generate:check    # ne rien écrire, échoue si un JSON diffère de la génération
+npm run tools:test
+```
 
-### `npm run eject`
+- `tools/data/<epub>/` : chapitres `*_cNN.xhtml` de chaque epub (un epub extrait tel quel, avec son
+  dossier `OEBPS`, est accepté). Les images ne sont pas nécessaires : seul leur chemin est repris.
+- `tools/lib/books/` : règles de chaque livre (objets à ramasser, « si tu possèdes », paragraphes
+  où l'on meurt, écrans d'ordinateur, coquilles à corriger). Un livre se déclare dans `index.js`.
+- Options : `npm run generate -- --book Reflets`, `--data <dossier>`, `--out <dossier>`.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Déploiement
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+`public/_redirects` redirige toutes les routes vers `index.html` (Netlify). Le build reste dans `build/`.

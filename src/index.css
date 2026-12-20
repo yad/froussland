@@ -1,13 +1,20 @@
-body {
-  margin: 0;
-  padding: 0;
-
-  background-image: url(../public/background.jpg);
-  background-size: cover;
-  background-attachment: fixed;
-  background-position: center;
+html {
+  -webkit-text-size-adjust: 100%;
+  hyphens: auto;
 }
 
-.css-m9glnp-MuiPaper-root-MuiDialog-paper {
-  background-color: #CECDC8!important;
+body {
+  margin: 0;
+  background-color: #cecdc8;
+  background-image: url(/background.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  overscroll-behavior-y: none;
+}
+
+/* Les textes sont en français : césure et alignement à gauche, plus lisibles sur écran étroit. */
+.story-text {
+  text-align: left;
+  overflow-wrap: anywhere;
 }

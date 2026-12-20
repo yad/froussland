@@ -1,0 +1,18 @@
+{
+  "name": "froussland-tools",
+  "version": "1.0.0",
+  "description": "Outils de Frouss' Land : génération des livres JSON à partir des epub.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "epub2json": "node epub2json.js",
+    "check": "node epub2json.js --check",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

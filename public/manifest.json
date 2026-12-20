@@ -1,6 +1,14 @@
 {
-  "short_name": "Frouss' Land",
   "name": "Frouss' Land",
+  "short_name": "Frouss' Land",
+  "description": "Des livres dont tu es le héros, à lire sur ton téléphone.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#340029",
+  "background_color": "#340029",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -8,13 +16,14 @@
       "type": "image/png"
     },
     {
+      "src": "/android-chrome-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
       "src": "/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
-  ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  ]
 }

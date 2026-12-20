@@ -99,7 +99,7 @@
             "Tout à coup, M. Marteau devient livide.",
             "« C’était une créature abominable ! Démentielle !",
             "Une espèce d’énorme masse gluante hérissée de tentacules qui roulait sur elle-même ! Bon sang, j’espère bien ne jamais la revoir de ma vie ! »",
-            " — Si tu demandes « Qu’y avait-il dans votre hangar ? », va au 11. i tu préfères observer ce qui reste du hangar, va au 43. Tu peux également dire au revoir à M. Marteau et rejoindre le garage au 18."
+            " — Si tu demandes « Qu’y avait-il dans votre hangar ? », va au 11. Si tu préfères observer ce qui reste du hangar, va au 43. Tu peux également dire au revoir à M. Marteau et rejoindre le garage au 18."
           ],
           "nextParagraphs": [
             {
@@ -3677,7 +3677,7 @@
             "Vous rejoignez en toute hâte la capitainerie, un bâtiment ancien construit à l’entrée du port. Derrière un guichet se tient un homme à l’air digne vêtu d’un uniforme blanc.",
             "« Que puis-je pour vous, moussaillons ? vous demande-t-il sur un ton amical.",
             " — Avez-vous déjà entendu parler d’un bateau nommé Santa Dolores ?",
-            " — Bien sûr ! C’est une vedette qui mouille actuellement dans le port, juste en face de l’entrepôt de la société Poupy &amp; Sons.",
+            " — Bien sûr ! C’est une vedette qui mouille actuellement dans le port, juste en face de l’entrepôt de la société Poupy & Sons.",
             " — Merci, monsieur ! Vous ne pouvez pas savoir à quel point ce renseignement nous est précieux ! » Vous regagnez le garage. — Va au 198.",
             "Choisis un nom de personne ou de lieu sur ta fiche d’enquête et cherche-le dans la liste alphabétique ci-dessous. Ensuite, rends-toi au numéro indiqué dans l’adresse."
           ],
