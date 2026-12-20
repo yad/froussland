@@ -49,7 +49,6 @@ export default {
     76: { choose: [TUBE_A_ESSAI] },
     121: { choose: [TROUSSEAU_DE_CLEFS] },
     135: { choose: [LETTRE_DU_BUREAU] },
-    144: { choose: [BOITE_A_OUTILS] },
     146: { choose: [BOITE_A_OUTILS] },
     152: { choose: [BLANQUETTE_DE_VEAU] },
     159: { choose: [CROCHET_DE_FER] },

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { enhanceParagraph, ERIC, HIDDEN, MIMI } from '../lib/enhance.js';
+import { enhanceParagraph, ERIC, HIDDEN, listRuleKeys, MIMI } from '../lib/enhance.js';
 import { silentLogger } from '../lib/errors.js';
 import { createParagraph } from '../lib/model.js';
 
@@ -65,4 +65,36 @@ test('une image d\'ordinateur ne remplace jamais une image existante', () => {
     () => enhanceParagraph(rules, paragraph, ['Consulte l’ordinateur p. 45'], silentLogger),
     /remplacerait une image/,
   );
+});
+
+test('« réveiller Mimi, va au 89 » : Mimi est un complément, pas une condition', () => {
+  const p = run({}, '84', ['— Si tu essaies de réveiller Mimi, va au 89. Si tu attends, va au 94.']);
+  assert.deepEqual(p.nextParagraphs, [{ identifier: '89' }, { identifier: '94' }]);
+
+  const eric = run({}, '240', ['Si tu essaies de délivrer Éric, va au 225. Si tu utilises ton Tazer, va au 219.']);
+  assert.deepEqual(eric.nextParagraphs, [{ identifier: '225' }, { identifier: '219' }]);
+
+  const phone = run({}, '85', ['Si tu composes le numéro du téléphone portable de Mimi, va au 101.']);
+  assert.deepEqual(phone.nextParagraphs, [{ identifier: '101' }]);
+});
+
+test('« Mimi, va au » ouvre bien une phrase : au début, après un point ou un tiret', () => {
+  assert.deepEqual(run({}, '1', ['Mimi, va au 8. Éric, va au 15.']).nextParagraphs, [
+    { identifier: '8', condition: MIMI },
+    { identifier: '15', condition: ERIC },
+  ]);
+  assert.deepEqual(run({}, '1', ['Tu rentres chez toi. — Mimi, va au 8. — Éric, va au 15.']).nextParagraphs, [
+    { identifier: '8', condition: MIMI },
+    { identifier: '15', condition: ERIC },
+  ]);
+  assert.deepEqual(run({}, '1', ['Eric, va au 3.']).nextParagraphs, [{ identifier: '3', condition: ERIC }]);
+});
+
+test('les règles utilisées sont enregistrées pour repérer les règles périmées', () => {
+  const rules = { inventory: { 3: { choose: ['A'] } }, dead: ['6'], hidden: { 6: [{ identifier: '9', condition: HIDDEN }] } };
+  const usage = new Set();
+  const paragraph = createParagraph('6');
+  enhanceParagraph(rules, paragraph, ['Perdu. Recommence au 1.'], silentLogger, usage);
+  assert.deepEqual([...usage].sort(), ['dead:6', 'hidden:6']);
+  assert.deepEqual(listRuleKeys(rules).filter((key) => !usage.has(key)), ['inventory:3']);
 });

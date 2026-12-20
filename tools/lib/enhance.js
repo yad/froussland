@@ -7,6 +7,22 @@ export const HIDDEN = 'hidden';
 
 const isInteger = (text) => /^[+-]?\d+$/.test(text);
 
+const hasWord = (token) => /[\p{L}\p{N}]/u.test(token);
+
+/**
+ * Le renvoi « Mimi, va au 8 » ne vaut que pour Mimi quand le prénom ouvre la phrase.
+ * Dans « Si tu réveilles Mimi, va au 89 », Mimi est un complément : le lecteur
+ * (Éric) peut suivre ce renvoi. `parts` = texte coupé sur espaces, points et virgules,
+ * `i` = position du « au » ; la forme attendue est « <avant> mimi _ va au N ».
+ */
+const characterOf = (parts, i) => {
+  const name = parts[i - 3];
+  if (name !== 'mimi' && name !== 'éric' && name !== 'eric') return undefined;
+  const before = parts[i - 4];
+  if (before !== undefined && hasWord(before)) return undefined;
+  return name === 'mimi' ? MIMI : ERIC;
+};
+
 const findComputerRule = (rules, allLines) =>
   rules.computer?.find(({ match }) => allLines.includes(match));
 
@@ -19,7 +35,7 @@ const findComputerRule = (rules, allLines) =>
  * @param {string[]} lines lignes de texte du paragraphe, légendes d'images comprises
  * @param log { log, warn }
  */
-export const enhanceParagraph = (rules, paragraph, lines, log) => {
+export const enhanceParagraph = (rules, paragraph, lines, log, usage = new Set()) => {
   const where = `paragraphe ${paragraph.identifier}`;
   const nexts = [];
   const allLines = lines.join(' ');
@@ -36,28 +52,28 @@ export const enhanceParagraph = (rules, paragraph, lines, log) => {
 
       if (isInteger(nextPart)) {
         const next = Number.parseInt(nextPart, 10);
-        const character = parts[i - 3];
-        if (character === 'mimi') {
-          nexts.push(createNext(next, MIMI));
-        } else if (character === 'éric') {
-          nexts.push(createNext(next, ERIC));
+        const character = characterOf(parts, i);
+        if (character) {
+          nexts.push(createNext(next, character));
         } else if (allLines.includes('possèdes')) {
-          handleOwns(rules, paragraph, next, nexts, log);
+          handleOwns(rules, paragraph, next, nexts, log, usage);
         } else {
           nexts.push(createNext(next));
         }
       }
     }
 
-    if (part === 'inventaire') handleInventory(rules, paragraph, allLines);
-    if (part === 'recommence' || part === 'reprends') handleDead(rules, paragraph, log);
+    if (part === 'inventaire') handleInventory(rules, paragraph, allLines, usage);
+    if (part === 'recommence' || part === 'reprends') handleDead(rules, paragraph, log, usage);
   }
 
-  rules.hidden?.[paragraph.identifier]?.forEach((next) => nexts.push({ ...next }));
+  const hidden = rules.hidden?.[paragraph.identifier];
+  if (hidden) usage.add(`hidden:${paragraph.identifier}`);
+  hidden?.forEach((next) => nexts.push({ ...next }));
 
   let image;
   if (allLines.toLowerCase().includes('consulte l’ordinateur')) {
-    image = handleComputer(rules, paragraph, allLines, nexts);
+    image = handleComputer(rules, paragraph, allLines, nexts, usage);
   } else if (allLines.endsWith(' FIN')) {
     // Fin de l'aventure : aucune suite, c'est normal.
   } else if (nexts.length === 0 && /^[+-]?\d+$/.test(paragraph.identifier.trim())) {
@@ -77,41 +93,57 @@ export const enhanceParagraph = (rules, paragraph, lines, log) => {
 };
 
 /** « Si tu possèdes X, va au N » : la suite N n'est proposée que si le lecteur a l'objet. */
-const handleOwns = (rules, paragraph, next, nexts, log) => {
+const handleOwns = (rules, paragraph, next, nexts, log, usage) => {
   const conditions = rules.owns?.[paragraph.identifier];
   if (!conditions) {
     log.warn(`Owns (${paragraph.identifier}) : suite ${next} ignorée, aucune règle « owns » pour ce paragraphe.`);
     return;
   }
+  usage.add(`owns:${paragraph.identifier}`);
   nexts.push(createNext(next, conditions[next]));
 };
 
-const handleInventory = (rules, paragraph, allLines) => {
+const handleInventory = (rules, paragraph, allLines, usage) => {
   const entry = rules.inventory?.[paragraph.identifier];
   if (!entry) {
     throw new GeneratorError(
       `paragraphe ${paragraph.identifier} : mention de l'inventaire sans règle « inventory » : ${allLines}`,
     );
   }
+  usage.add(`inventory:${paragraph.identifier}`);
   if (entry.choose) paragraph.chooseItems = [...entry.choose];
   if (entry.remove) paragraph.removeItems = [...entry.remove];
 };
 
-const handleDead = (rules, paragraph, log) => {
+const handleDead = (rules, paragraph, log, usage) => {
   if (rules.dead?.includes(paragraph.identifier)) {
+    usage.add(`dead:${paragraph.identifier}`);
     paragraph.isDead = true;
-  } else if (!rules.notDead?.includes(paragraph.identifier)) {
+  } else if (rules.notDead?.includes(paragraph.identifier)) {
+    usage.add(`notDead:${paragraph.identifier}`);
+  } else {
     log.warn(`Dead (${paragraph.identifier}) : mention de recommencer sans règle « dead ».`);
   }
 };
 
-const handleComputer = (rules, paragraph, allLines, nexts) => {
+const handleComputer = (rules, paragraph, allLines, nexts, usage) => {
   const rule = findComputerRule(rules, allLines);
   if (!rule) {
     throw new GeneratorError(
       `paragraphe ${paragraph.identifier} : consultation de l'ordinateur sans règle « computer » : ${allLines}`,
     );
   }
+  usage.add(`computer:${rule.match}`);
   nexts.unshift(...rule.nexts.map(({ identifier, condition }) => createNext(identifier, condition)));
   return rule.image;
 };
+
+/** Règles déclarées dans le livre, sous la même forme que le suivi d'usage ci-dessus. */
+export const listRuleKeys = (rules) => [
+  ...Object.keys(rules.inventory ?? {}).map((id) => `inventory:${id}`),
+  ...Object.keys(rules.owns ?? {}).map((id) => `owns:${id}`),
+  ...(rules.dead ?? []).map((id) => `dead:${id}`),
+  ...(rules.notDead ?? []).map((id) => `notDead:${id}`),
+  ...Object.keys(rules.hidden ?? {}).map((id) => `hidden:${id}`),
+  ...(rules.computer ?? []).map(({ match }) => `computer:${match}`),
+];

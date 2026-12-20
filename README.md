@@ -37,7 +37,11 @@ npm run lint
 Les JSON de `src/core/books/<Série>/` sont **générés** : ne les modifiez pas à la main, corrigez
 la source ou les règles du livre puis régénérez. Le générateur (ancien projet .NET
 `froussland-generator`, porté en Node) lit les chapitres XHTML des epub, en déduit les suites
-(« va au 53 »), les objets, les morts et les numéros cachés, et vérifie que tous les renvois existent.
+(« va au 53 »), les objets, les morts et les numéros cachés. Il vérifie que tous les renvois existent,
+puis **joue le livre** avec les règles de l'application, pour Mimi et pour Éric, avec tous les contenus
+de sac possibles : la génération échoue si un personnage ne peut pas atteindre la fin (le message
+indique les suites qui lui sont fermées), et signale les paragraphes inaccessibles et les règles
+du livre qui ne servent plus.
 
 ```bash
 npm run tools:install     # une seule fois (installe cheerio dans tools/)

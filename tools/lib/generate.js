@@ -1,9 +1,9 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
-import { enhanceParagraph, ERIC, MIMI } from './enhance.js';
+import { enhanceParagraph, ERIC, listRuleKeys, MIMI } from './enhance.js';
 import { GeneratorError } from './errors.js';
-import { browseBook, findOrphans, solveBook } from './graph.js';
+import { checkBook, checkConditions, explainBlocked, playBook } from './graph.js';
 import { createBook, createNext, toJson } from './model.js';
 import { parseChapter } from './parser.js';
 
@@ -81,7 +81,40 @@ const createTextFixer = (fixes = []) => {
   return { fixText, unused };
 };
 
-const formatPath = (way) => (way ? way.join('.') : 'aucun chemin trouvé');
+const CHARACTERS = [MIMI, ERIC];
+
+/** Joue le livre pour chaque personnage : il doit pouvoir être terminé, avec les objets réellement obtenus. */
+const verifyPlayable = (book, paragraphs, log) => {
+  const reachedBy = new Set();
+  for (const character of CHARACTERS) {
+    const { visited, path, states } = playBook(paragraphs, character);
+    visited.forEach((id) => reachedBy.add(id));
+
+    if (!path) {
+      const blocked = explainBlocked(paragraphs, visited)
+        .slice(0, 6)
+        .map(({ from, to, condition }) => `§${from} → §${to} réservé à « ${condition} »`);
+      throw new GeneratorError(
+        `${book.title} : « ${character} » ne peut pas terminer le livre (${visited.size} paragraphes atteints, ` +
+          `${states} états explorés).` +
+          (blocked.length ? `\n  Suites fermées à ce lecteur : ${blocked.join(' ; ')}` : ''),
+      );
+    }
+    log.log(`[${character} solution, ${path.length} étapes] : ${path.join('.')}`);
+  }
+
+  for (const { identifier } of paragraphs) {
+    if (!reachedBy.has(identifier)) log.warn(`Orphan (${identifier}) : aucun personnage ne peut y arriver.`);
+  }
+};
+
+/** Prévient des règles du livre qui n'ont servi à rien (numéro erroné, source qui a changé). */
+const warnUnusedRules = (rules, usage, log) => {
+  for (const key of listRuleKeys(rules)) {
+    if (!usage.has(key)) log.warn(`Règle inutilisée « ${key} » : le texte du livre ne la déclenche pas.`);
+  }
+};
+
 
 /**
  * Génère le JSON d'un livre à partir de ses chapitres epub.
@@ -93,6 +126,7 @@ export const generateBook = ({ dataDir, dir, title, rules }, log) => {
 
   const book = createBook(title);
   const { fixText, unused } = createTextFixer(rules?.textFixes);
+  const usage = new Set();
   const files = readChapterFiles(path.join(dataDir, dir));
 
   for (const file of files) {
@@ -102,7 +136,7 @@ export const generateBook = ({ dataDir, dir, title, rules }, log) => {
       book.chapters.length + 1,
       {
         fixText,
-        onParagraph: rules ? (paragraph, lines) => enhanceParagraph(rules, paragraph, lines, log) : undefined,
+        onParagraph: rules ? (paragraph, lines) => enhanceParagraph(rules, paragraph, lines, log, usage) : undefined,
       },
     );
     book.chapters.push(chapter);
@@ -115,17 +149,13 @@ export const generateBook = ({ dataDir, dir, title, rules }, log) => {
   if (!rules) {
     linkSequentially(book);
   } else {
-    const { paragraphs, edges } = browseBook(book);
-
-    for (const orphan of findOrphans(paragraphs, edges)) {
-      log.warn(`Orphan (${orphan}) : aucun paragraphe n'y mène.`);
-    }
-
-    const solutions = solveBook(paragraphs, edges);
-    log.log(`[${MIMI} solution] : ${formatPath(solutions[MIMI])}`);
-    log.log(`[${ERIC} solution] : ${formatPath(solutions[ERIC])}`);
-
+    warnUnusedRules(rules, usage, log);
     applyItemRules(book, rules);
+
+    // Vérifié après les objets de départ et les objets à choisir (paragraphe 1, chooseItems).
+    const { paragraphs } = checkBook(book);
+    checkConditions(book, paragraphs, CHARACTERS);
+    verifyPlayable(book, paragraphs, log);
   }
 
   const separator = ' - ';
